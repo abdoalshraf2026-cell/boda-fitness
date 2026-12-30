@@ -1,0 +1,102 @@
+[
+ {
+  "slug": "sleep-for-athletes",
+  "category": "recovery",
+  "titleAr": "أهمية النوم للرياضيين",
+  "titleEn": "Why sleep matters for athletes",
+  "excerptAr": "النوم هو أرخص وأقوى وسيلة تعافي. لو ناقص، التمرين بيبقى أصعب والنتيجة أبطأ.",
+  "excerptEn": "Sleep is the cheapest and strongest recovery tool. Cut it and training feels harder and progress slows.",
+  "bodyAr": "## إيه اللي بيحصل في النوم\nفي النوم العميق الجسم بيصلّح الأنسجة ويفرز هرمون النمو، وفي نوم الـREM بيتثبت التعلم الحركي — يعني الحركة اللي اتعلمتها في التمرين بتتحسن وانت نايم.\n## قد إيه محتاج\nمعظم البالغين 7-9 ساعات. اللي بيتدرب بقوة أو بيعمل مجهود بدني شاق بيحتاج الطرف الأعلى من الرقم.\n## حاجات عملية\n- ثبّت وقت النوم والاستيقاظ حتى في الويك إند.\n- قلّل الشاشات الساطعة نص ساعة قبل النوم.\n- خلي الغرفة مظلمة وباردة شوية.\n- قلّل الكافيين بعد العصر، لأنه بيفضل في الجسم ساعات.\n## لو نومك وحش\nالنوم الناقص المزمن مش حاجة تعوّضها بالكافيين. لو بقالك أسابيع بتنام بصعوبة أو بتصحى متعب، دي حاجة تستاهل مراجعة طبيب.",
+  "bodyEn": "## What happens while you sleep\nDeep sleep is when tissue repair and growth-hormone release peak, and REM sleep consolidates motor learning, so the movement you practised gets better while you sleep.\n## How much\nThe usual range for adults is 7-9 hours. If you train hard or do physical work, aim for the upper end.\n## Practical habits\n- Keep bedtime and wake time steady, weekends included.\n- Cut bright screens half an hour before bed.\n- Keep the room dark and slightly cool.\n- Reduce caffeine after the afternoon; it stays in the body for hours.\n## If sleep is bad\nChronic short sleep is not fixed with caffeine. If you have struggled for weeks, or wake up tired, that is worth a doctor visit."
+ },
+ {
+  "slug": "water-and-hydration",
+  "category": "nutrition",
+  "titleAr": "أهمية شرب المياه",
+  "titleEn": "Why hydration matters",
+  "excerptAr": "المياه بتنظّم حرارة الجسم والمفاصل والتركيز. النقص البسيط بيقلل الأداء قبل ما تحس بالعطش.",
+  "excerptEn": "Water regulates temperature, joints and focus. Mild dehydration cuts performance before you feel thirsty.",
+  "bodyAr": "## ليه المياه مهمة في التمرين\nالعضلات أكتر من 70% مياه، والعرق هو طريقة الجسم لتبريد نفسه. لو النقص كبير، القلب بيشتغل أكتر والتركيز بيقل.\n## قد إيه تشرب\nتقدير عملي: 30-35 مل لكل كجم من وزنك في اليوم، وأكتر في الجو الحار أو أيام التمرين الطويلة. اللون الفاتح للبول مؤشر بسيط كويس.\n## قبل وأثناء وبعد\n- كوب مياه قبل التمرين بنص ساعة.\n- رشفات كل 15-20 دقيقة أثناء التمرين.\n- مياه بعد التمرين، ولو التمرين طويل جدًا ضيف القليل من الملح للأكل.\n## تحذير\nشرب مياه زيادة عن الحد بشكل متطرف مش مفيد، وممكن يضر. اشرب على مدار اليوم، مش كمية كبيرة مرة واحدة.",
+  "bodyEn": "## Why it matters in training\nMuscle is mostly water and sweat is how the body cools itself. With a real deficit the heart works harder and focus drops.\n## How much\nA practical estimate is 30-35 ml per kg of bodyweight per day, more in heat or on long training days. Pale urine is a simple useful signal.\n## Before, during, after\n- A glass of water half an hour before training.\n- Sips every 15-20 minutes during.\n- Water afterwards; if the session was very long, add a little salt to your food.\n## A caution\nExtreme over-drinking is not helpful and can be harmful. Spread water through the day rather than one huge amount."
+ },
+ {
+  "slug": "warm-up-guide",
+  "category": "training",
+  "titleAr": "كيفية الإحماء قبل التمرين",
+  "titleEn": "How to warm up properly",
+  "excerptAr": "الإحماء مش تمطيط ساكن. الهدف ترفع حرارة الجسم وتجرّب الحركة اللي هتعملها بأوزان خفيفة.",
+  "excerptEn": "A warm-up is not static stretching. The aim is raising body temperature and rehearsing the movement light.",
+  "bodyAr": "## الفرق بين الإحماء والتمطيط\nالتمطيط الساكن الطويل قبل التمرين ممكن يقلل القوة لحظيًا. الإحماء الديناميكي — حركة في المدى الكامل — بجهّز المفاصل والأعصاب.\n## هيكل 8-10 دقايق\n- 3-4 دقايق حركة عامة: مشي سريع أو دراجة.\n- 3 دقايق حركة للمفاصل: دوران كتف، ورك، ركبة.\n- مجموعتين خفيفين من نفس التمرين الأساسي بـ 40-50% من وزنك.\n## بعد التمرين\nهنا مكان التمطيط الساكن: 5-10 دقايق تمطيط هادي للعضلات اللي اشتغلت.\n## علامة إن الإحماء كفاية\nحرارة جسمك ارتفعت، نفسك بقى أسرع شوية، وحسّيت الحركة مألوفة.",
+  "bodyEn": "## Warm-up versus stretching\nLong static stretching before training can temporarily reduce force. A dynamic warm-up, moving through the full range, primes joints and the nervous system.\n## An 8-10 minute structure\n- 3-4 minutes of general movement: brisk walk or bike.\n- 3 minutes of joint motion: shoulders, hips, knees.\n- Two light sets of the main lift at 40-50% of your working weight.\n## Afterwards\nThat is when static stretching belongs: 5-10 calm minutes for the muscles you used.\n## Signs it was enough\nBody temperature up, breathing slightly faster, and the movement feels familiar."
+ },
+ {
+  "slug": "rest-days",
+  "category": "recovery",
+  "titleAr": "أهمية أيام الراحة",
+  "titleEn": "The value of rest days",
+  "excerptAr": "العضلة مش بتتقوى وانت بتتمرن، بتتقوى وانت بترتاح. أيام الراحة جزء من البرنامج مش استثناء منه.",
+  "excerptEn": "Muscle does not get stronger while you train; it gets stronger while you recover. Rest days are part of the program, not an exception.",
+  "bodyAr": "## ليه الراحة مهمة\nالتمرين بيعمل إجهاد للعضلة، والتعافي هو اللي بيبنيها أقوى. لو مش بتدي وقت للتعافي، الأداء بينزل والإصابة بترتفع.\n## قد إيه\n- نفس العضلة: 48 ساعة على الأقل بين الجلسات الثقيلة.\n- أسبوع تخفيف كل 6-8 أسابيع.\n## علامات إنك محتاج راحة\nألم مستمر في مفصل، نوم وحش، نبض راحة أعلى من المعتاد، وإحساس إن الأوزان بقت تقيلة بشكل غريب.\n## الراحة النشطة\nمشي، تمدد، حركة خفيفة. مش معناها إنك تقعد بدون حركة، ولا معناها تمرين تاني شاق.",
+  "bodyEn": "## Why it matters\nTraining stresses muscle; recovery is what makes it stronger. Without recovery, performance drops and injury risk climbs.\n## How much\n- The same muscle: at least 48 hours between hard sessions.\n- A lighter week every 6-8 weeks.\n## Signs you need rest\nA joint that keeps hurting, poor sleep, a higher resting heart rate, and weights that suddenly feel strangely heavy.\n## Active rest\nWalking, stretching, light movement. It does not mean sitting still, and it does not mean another hard session."
+ },
+ {
+  "slug": "protein-sources",
+  "category": "nutrition",
+  "titleAr": "مصادر البروتين الطبيعية",
+  "titleEn": "Natural protein sources",
+  "excerptAr": "البروتين مش بس مكملات. الأكل العادي بيغطي احتياجك لو وزّعته على وجباتك.",
+  "excerptEn": "Protein is not only supplements. Ordinary food covers your needs if you spread it across meals.",
+  "bodyAr": "## مصادر حيوانية\nبيض، فراخ، سمك، لبن وزبادي، جبن قريش، ولحم أحمر باعتدال (مرة-مرتين أسبوعيًا).\n## مصادر نباتية\nعدس، فول، حمص، فاصوليا، توفو، وبذور. الحبوب لوحدها ناقصة في حمض أميني، لكن الحبوب مع البقول (أرز مع عدس مثلًا) بتكمل بعضها.\n## قد إيه\nتقدير عام للرياضي: 1.4-1.8 جم لكل كجم من وزن الجسم. لغير الرياضي 1-1.2 جم كفاية في معظم الحالات.\n## التوزيع أهم من الإجمالي\nوزّع البروتين على 3-4 وجبات، كل وجبة فيها 20-35 جم، بدل ما تحطه كله في وجبة واحدة.\n## ملاحظة\nالكمية الزيادة عن احتياجك مش بتبني عضل أكتر، وبتتحول لطاقة. والمكمل مش ضروري لو أكلك كفاية.",
+  "bodyEn": "## Animal sources\nEggs, chicken, fish, milk and yoghurt, cottage cheese, and red meat in moderation (once or twice a week).\n## Plant sources\nLentils, fava beans, chickpeas, beans, tofu and seeds. Grains alone are low in one amino acid, but grains with legumes (rice with lentils, for example) complete each other.\n## How much\nA general estimate for athletes is 1.4-1.8 g per kg of bodyweight. For non-athletes, 1-1.2 g is enough in most cases.\n## Distribution beats total\nSpread protein over 3-4 meals, 20-35 g each, instead of loading it into one meal.\n## A note\nMore than you need does not build more muscle; it becomes energy. A supplement is not required if your food is enough."
+ },
+ {
+  "slug": "vegetables-and-fruit",
+  "category": "nutrition",
+  "titleAr": "أهمية الخضروات والفواكه",
+  "titleEn": "Vegetables and fruit",
+  "excerptAr": "الألياف والفيتامينات والمعادن مش رفاهية: بتدعم الهضم والمناعة والتعافي.",
+  "excerptEn": "Fibre, vitamins and minerals are not a luxury: they support digestion, immunity and recovery.",
+  "bodyAr": "## ليه مهمة\nالخضار والفاكهة مصدر أساسي للألياف، فيتامين C، البوتاسيوم، ومضادات الأكسدة. الألياف بتنظّم الهضم وبتساعدك تحس بالشبع.\n## قد إيه\nحاول توصل لـ 5 حصص في اليوم: 3 خضار و2 فاكهة. الحصة = كف إيد أو حبة فاكهة متوسطة.\n## حاجات عملية\n- حط خضار في كل وجبة رئيسية، حتى لو مقطعة على الجنب.\n- الفاكهة بدل الحلويات السكرية كسناك.\n- الخضار الملونة بتدي فيتامينات مختلفة، نوّع.\n## مع الحديد\nالحديد النباتي (من البقول والخضار الورقية) بيتمتص أحسن مع فيتامين C — يعني عدس مع ليمون أو فلفل ألوان.\n## ملاحظة\nالعصائر مش بديل كامل عن الفاكهة، لأن الألياف بتقل فيها.",
+  "bodyEn": "## Why they matter\nVegetables and fruit are the main source of fibre, vitamin C, potassium and antioxidants. Fibre regulates digestion and helps you feel full.\n## How much\nAim for five portions a day: three vegetables and two fruits. A portion is about a palmful or one medium fruit.\n## Practical habits\n- Put vegetables in every main meal, even on the side.\n- Use fruit instead of sugary sweets as a snack.\n- Different colours carry different vitamins, so vary them.\n## With iron\nPlant iron (from legumes and leafy greens) absorbs better with vitamin C, so lentils with lemon or bell pepper.\n## A note\nJuice is not a full substitute for fruit, because much of the fibre is lost."
+ },
+ {
+  "slug": "progressive-fitness",
+  "category": "training",
+  "titleAr": "كيفية تحسين اللياقة تدريجيًا",
+  "titleEn": "Improving fitness gradually",
+  "excerptAr": "التحسن بيجي من زيادة صغيرة منتظمة، مش من قفزة كبيرة مرة واحدة.",
+  "excerptEn": "Progress comes from small regular increases, not one huge jump.",
+  "bodyAr": "## مبدأ الحمل التدريجي\nالجسم بيتأقلم على الحمل اللي بتديهوله. لو الحمل ثابت، التحسن بيقف. لو زاد بسرعة، الإصابة بترتفع.\n## إزاي تزوّد\n- زوّد الوزن 2.5-5% لما تقدر تعمل كل التكرارات بتحكم مرتين متتاليتين.\n- أو زوّد تكرار واحد في كل مجموعة.\n- أو زوّد مجموعة واحدة.\n- اختار حاجة واحدة كل أسبوعين، مش كلهم مع بعض.\n## للكارديو\nقاعدة بسيطة: متزوّدش المسافة أو الوقت أكتر من 10% في الأسبوع.\n## تسجيل التقدم\nاكتب الأوزان والتكرارات. اللي مش مكتوب بيتنسى، والتحسن بيبقى واضح في الورقة قبل ما يبان في المراية.\n## الصبر\n4-6 أسابيع هي أقل مدة تشوف فيها فرق حقيقي في القوة، وده طبيعي.",
+  "bodyEn": "## The progressive overload idea\nThe body adapts to the load you give it. Hold the load steady and progress stalls; raise it too fast and injury risk climbs.\n## Ways to progress\n- Add 2.5-5% weight once you complete all reps with control twice in a row.\n- Or add one rep per set.\n- Or add one set.\n- Change one variable every couple of weeks, not all at once.\n## For cardio\nA simple rule: do not increase distance or time by more than 10% a week.\n## Track it\nWrite down weights and reps. What is not written is forgotten, and progress shows on paper before it shows in the mirror.\n## Patience\n4-6 weeks is the shortest window for a real strength change, and that is normal."
+ },
+ {
+  "slug": "choosing-exercises",
+  "category": "training",
+  "titleAr": "طريقة اختيار التمارين المناسبة",
+  "titleEn": "Choosing the right exercises",
+  "excerptAr": "التمرين المناسب هو اللي يناسب مستواك ومعداتك ومفاصلك، مش اللي بيعمله حد تاني.",
+  "excerptEn": "The right exercise fits your level, your equipment and your joints, not what someone else is doing.",
+  "bodyAr": "## ابدأ من هدفك\nقوة؟ ركّز على الحركات الأساسية (سكوات، دفع، سحب، رفعة). لياقة؟ زوّد كارديو ومقاومة متوسطة. صحة عامة؟ التنويع والاستمرار أهم من الوزن.\n## راعي مستواك\nالمبتدئ محتاج حركة بسيطة ومدى كامل. التمارين المعقدة زي الرفعة الميتة بتحتاج تعلم صحيح قبل الوزن.\n## راعي جسمك\nلو عندك ألم في الكتف، فيه بدائل لكل تمرين دفع. كل صفحة تمرين فيها قسم بدائل — استخدمه بدل ما تكمّل بالألم.\n## المعدات\nمش لازم جيم كامل. دمبل واحد أو وزن الجسم بيكفي لبرنامج كامل.\n## القاعدة الذهبية\nالتمرين اللي بتعمله بانتظام أحسن من التمرين المثالي اللي مش بتعمله.",
+  "bodyEn": "## Start from your goal\nStrength? Focus on the basics (squat, press, pull, hinge). Fitness? Add cardio and moderate resistance. General health? Variety and consistency matter more than load.\n## Match your level\nA beginner needs simple movement through a full range. Complex lifts like the deadlift need proper coaching before weight.\n## Match your body\nWith shoulder pain there is an alternative to every press. Each exercise page has an alternatives section; use it instead of pushing through pain.\n## Equipment\nYou do not need a full gym. One dumbbell or bodyweight is enough for a complete program.\n## The golden rule\nThe exercise you actually do beats the perfect one you skip."
+ },
+ {
+  "slug": "avoiding-injuries",
+  "category": "health",
+  "titleAr": "كيفية تجنب الإصابات",
+  "titleEn": "Avoiding injuries",
+  "excerptAr": "معظم الإصابات في الجيم بتيجي من زيادة الوزن بسرعة، أو شكل أداء غلط، أو إهمال إشارات الألم.",
+  "excerptEn": "Most gym injuries come from loading too fast, poor technique, or ignoring pain signals.",
+  "bodyAr": "## الأسباب الشائعة\n- زيادة الوزن أسرع من تأقلم الجسم.\n- مدى حركة أكبر من مرونتك.\n- إهمال الإحماء.\n- تكرار نفس الحركة كل يوم بدون راحة.\n## علامات لازم توقف عندها\nألم حاد في مفصل، طقطقة مع ألم، تورم، أو ألم بيفضل أكتر من أسبوع.\n## الوقاية\n- اتعلم الحركة بوزن خفيف الأول.\n- زوّد الحمل تدريجيًا.\n- نام كفاية وكُل بروتين كفاية.\n- خُد أيام راحة.\n## الفرق بين الإجهاد والإصابة\nشد العضلة بعد تمرين جديد إحساس طبيعي بيخف في 48 ساعة. ألم في مفصل، أو ألم بيزيد، مش طبيعي.\n## مهم\nلو الألم مستمر أو بيزيد، راجع طبيب أو أخصائي علاج طبيعي. مفيش تمرين يستاهل تخسر مفصل.",
+  "bodyEn": "## Common causes\n- Adding weight faster than the body adapts.\n- Using a range of motion beyond your mobility.\n- Skipping the warm-up.\n- Repeating the same movement daily with no rest.\n## Signs to stop\nSharp joint pain, clicking with pain, swelling, or pain lasting more than a week.\n## Prevention\n- Learn the movement light first.\n- Increase load gradually.\n- Sleep enough and eat enough protein.\n- Take rest days.\n## Soreness versus injury\nMuscle soreness after a new session is normal and eases in 48 hours. Joint pain, or pain that increases, is not normal.\n## Important\nIf pain persists or worsens, see a doctor or physiotherapist. No exercise is worth losing a joint over."
+ },
+ {
+  "slug": "supplements",
+  "category": "health",
+  "titleAr": "المكملات الغذائية ومخاطرها",
+  "titleEn": "Supplements and their risks",
+  "excerptAr": "المكمل مش سحر، ومش بديل عن أكل متوازن. بعض المكملات ليها تفاعلات وأضرار حقيقية.",
+  "excerptEn": "A supplement is not magic and not a substitute for balanced food. Some have real interactions and harms.",
+  "bodyAr": "## الحقيقة الأساسية\nلو أكلك بيغطي احتياجك من البروتين والسعرات، المكمل مش هيضيف عضل زيادة. الأولوية دايمًا للأكل والنوم والتدريب.\n## فين المكمل ممكن يكون مفيد\nفي حالات محددة وبعد تحليل: نقص فيتامين D أو B12 أو حديد، وحتى ساعتها الجرعة لازم تكون بإشراف مختص.\n## المخاطر\n- منتجات مش مراقبة ممكن تحتوي مواد مش مكتوبة على العلبة.\n- جرعات عالية من بعض الفيتامينات بتضر الكبد أو الكلى.\n- تفاعلات مع أدوية.\n- بودرة البروتين مش ضرورية، وممكن تكون غالية بدون فايدة إضافية.\n## اللي لازم تعمله\nقبل أي مكمل: اسأل مختص، اقرأ المكونات، وابعد عن أي منتج بيوعد بنتائج سريعة أو بيعتمد على إعلانات مش علم.\n## ملاحظة\nالمنصة مش بتبيع مكملات ومش بتوصي بمنتج معين.",
+  "bodyEn": "## The basic truth\nIf your food covers your protein and calories, a supplement will not add extra muscle. Food, sleep and training come first.\n## Where a supplement can help\nIn specific cases and after testing: vitamin D, B12 or iron deficiency, and even then the dose belongs with a professional.\n## The risks\n- Unregulated products can contain substances not listed on the label.\n- High doses of some vitamins harm the liver or kidneys.\n- Interactions with medication.\n- Protein powder is not necessary, and can be expensive with no added benefit.\n## What to do\nBefore any supplement: ask a professional, read the ingredients, and avoid anything promising fast results or relying on marketing rather than evidence.\n## A note\nThe platform does not sell supplements and does not recommend a specific product."
+ }
+]

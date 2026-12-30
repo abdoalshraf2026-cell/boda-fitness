@@ -1,0 +1,1146 @@
+[
+ {
+  "slug": "beginner-full-body",
+  "nameAr": "جدول المبتدئين — جسم كامل",
+  "nameEn": "Beginner full body",
+  "level": "beginner",
+  "daysPerWeek": 3,
+  "place": "both",
+  "goal": "fitness",
+  "descriptionAr": "3 أيام في الأسبوع، جسم كامل في كل يوم، بأوزان خفيفة وتكرارات متوسطة. الهدف تعلم الحركة قبل زيادة الوزن، مع يوم راحة بين كل تمرينين.",
+  "descriptionEn": "Three days a week, full body each session, light weights and moderate reps. The aim is learning the movements before adding load, with a rest day between sessions.",
+  "days": [
+   {
+    "dayIndex": 1,
+    "titleAr": "جسم كامل أ",
+    "titleEn": "Full body A",
+    "items": [
+     {
+      "nameAr": "سكوات بوزن الجسم",
+      "nameEn": "Bodyweight squat",
+      "slug": "squats",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "تمرين الضغط الأرضي",
+      "nameEn": "Push-ups",
+      "slug": "push-ups",
+      "sets": "3",
+      "reps": "8",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "سحب أمامي",
+      "nameEn": "Lat pulldown",
+      "slug": "lat-pulldown",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "جسر الجلوتس",
+      "nameEn": "Glute bridge",
+      "slug": "glute-bridge",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "بلانك",
+      "nameEn": "Plank",
+      "slug": "plank",
+      "sets": "3",
+      "reps": "30 ثانية",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 2,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true,
+    "noteAr": "مشي خفيف 20 دقيقة لو حابب.",
+    "noteEn": "An easy 20-minute walk if you like."
+   },
+   {
+    "dayIndex": 3,
+    "titleAr": "جسم كامل ب",
+    "titleEn": "Full body B",
+    "items": [
+     {
+      "nameAr": "طعن",
+      "nameEn": "Lunges",
+      "slug": "lunges",
+      "sets": "3",
+      "reps": "10 لكل رجل",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "ضغط دمبل مستوي",
+      "nameEn": "Dumbbell press",
+      "slug": "chest-fly",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "سحب أرضي بالكابل",
+      "nameEn": "Seated cable row",
+      "slug": "seated-row",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "رفع السمانة",
+      "nameEn": "Calf raises",
+      "slug": "calf-raises",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "ديد باج",
+      "nameEn": "Dead bug",
+      "slug": "dead-bug",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 4,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 5,
+    "titleAr": "جسم كامل ج",
+    "titleEn": "Full body C",
+    "items": [
+     {
+      "nameAr": "قرفصاء جوبليت",
+      "nameEn": "Goblet squat",
+      "slug": "squats",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "75"
+     },
+     {
+      "nameAr": "ضغط كتف بدمبل",
+      "nameEn": "Dumbbell shoulder press",
+      "slug": "shoulder-press",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "75"
+     },
+     {
+      "nameAr": "مرجحة البايسبس",
+      "nameEn": "Biceps curl",
+      "slug": "biceps-curl",
+      "sets": "2",
+      "reps": "12",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "دفع الترايسبس بالكابل",
+      "nameEn": "Triceps pushdown",
+      "slug": "triceps-pushdown",
+      "sets": "2",
+      "reps": "12",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "بلانك جانبي",
+      "nameEn": "Side plank",
+      "slug": "plank",
+      "sets": "2",
+      "reps": "20 ثانية",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 6,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 7,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true,
+    "noteAr": "نوم كافي ومياه.",
+    "noteEn": "Enough sleep and water."
+   }
+  ]
+ },
+ {
+  "slug": "full-body-3",
+  "nameAr": "جدول الجسم الكامل (متوسط)",
+  "nameEn": "Full body intermediate",
+  "level": "intermediate",
+  "daysPerWeek": 3,
+  "place": "gym",
+  "goal": "strength",
+  "descriptionAr": "3 أيام جسم كامل بأوزان حرة، مع تركيز على الحركات الأساسية: سكوات، دفع، سحب، ورفعة.",
+  "descriptionEn": "Three full-body days with free weights, focused on the basics: squat, press, pull and hinge.",
+  "days": [
+   {
+    "dayIndex": 1,
+    "titleAr": "قوة أ",
+    "titleEn": "Strength A",
+    "items": [
+     {
+      "nameAr": "القرفصاء بالبار",
+      "nameEn": "Barbell squat",
+      "slug": "squats",
+      "sets": "4",
+      "reps": "8",
+      "restSec": "120"
+     },
+     {
+      "nameAr": "ضغط البار المستوي",
+      "nameEn": "Bench press",
+      "slug": "bench-press",
+      "sets": "4",
+      "reps": "8",
+      "restSec": "120"
+     },
+     {
+      "nameAr": "سحب أمامي",
+      "nameEn": "Lat pulldown",
+      "slug": "lat-pulldown",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "رفع السمانة",
+      "nameEn": "Calf raises",
+      "slug": "calf-raises",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 2,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 3,
+    "titleAr": "قوة ب",
+    "titleEn": "Strength B",
+    "items": [
+     {
+      "nameAr": "الرفعة الميتة",
+      "nameEn": "Deadlift",
+      "slug": "deadlift",
+      "sets": "3",
+      "reps": "5",
+      "restSec": "180"
+     },
+     {
+      "nameAr": "ضغط الكتف بالبار",
+      "nameEn": "Barbell shoulder press",
+      "slug": "shoulder-press",
+      "sets": "4",
+      "reps": "8",
+      "restSec": "120"
+     },
+     {
+      "nameAr": "سحب أرضي",
+      "nameEn": "Seated row",
+      "slug": "seated-row",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "بلانك",
+      "nameEn": "Plank",
+      "slug": "plank",
+      "sets": "3",
+      "reps": "40 ثانية",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 4,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 5,
+    "titleAr": "قوة ج",
+    "titleEn": "Strength C",
+    "items": [
+     {
+      "nameAr": "ضغط البار المائل",
+      "nameEn": "Incline press",
+      "slug": "incline-bench-press",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "طعن بدمبل",
+      "nameEn": "Dumbbell lunges",
+      "slug": "lunges",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "75"
+     },
+     {
+      "nameAr": "سحب بدمبل بيد واحدة",
+      "nameEn": "Dumbbell row",
+      "slug": "seated-row",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "75"
+     },
+     {
+      "nameAr": "مرجحة المطرقة",
+      "nameEn": "Hammer curl",
+      "slug": "hammer-curl",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 6,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 7,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   }
+  ]
+ },
+ {
+  "slug": "resistance",
+  "nameAr": "جدول تمارين المقاومة",
+  "nameEn": "Resistance training plan",
+  "level": "intermediate",
+  "daysPerWeek": 4,
+  "place": "both",
+  "goal": "muscle",
+  "descriptionAr": "4 أيام مقسمة دفع/سحب، بتركيز على المقاومة التدريجية وزيادة الوزن كل أسبوعين لو التكرارات سهلة.",
+  "descriptionEn": "Four days split push/pull, built on progressive overload: add weight every couple of weeks when the reps feel easy.",
+  "days": [
+   {
+    "dayIndex": 1,
+    "titleAr": "دفع",
+    "titleEn": "Push",
+    "items": [
+     {
+      "nameAr": "ضغط البار المستوي",
+      "nameEn": "Bench press",
+      "slug": "bench-press",
+      "sets": "4",
+      "reps": "8",
+      "restSec": "120"
+     },
+     {
+      "nameAr": "ضغط الكتف",
+      "nameEn": "Shoulder press",
+      "slug": "shoulder-press",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "تفريغ الصدر",
+      "nameEn": "Chest fly",
+      "slug": "chest-fly",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "دفع الترايسبس",
+      "nameEn": "Triceps pushdown",
+      "slug": "triceps-pushdown",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 2,
+    "titleAr": "سحب",
+    "titleEn": "Pull",
+    "items": [
+     {
+      "nameAr": "سحب أمامي",
+      "nameEn": "Lat pulldown",
+      "slug": "lat-pulldown",
+      "sets": "4",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "سحب أرضي",
+      "nameEn": "Seated row",
+      "slug": "seated-row",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "رفرفة خلفية",
+      "nameEn": "Reverse fly",
+      "slug": "reverse-fly",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "مرجحة البايسبس",
+      "nameEn": "Biceps curl",
+      "slug": "biceps-curl",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 3,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 4,
+    "titleAr": "رجل",
+    "titleEn": "Legs",
+    "items": [
+     {
+      "nameAr": "القرفصاء",
+      "nameEn": "Squat",
+      "slug": "squats",
+      "sets": "4",
+      "reps": "8",
+      "restSec": "120"
+     },
+     {
+      "nameAr": "دفع الرجل",
+      "nameEn": "Leg press",
+      "slug": "leg-press",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "ثني الرجل",
+      "nameEn": "Leg curl",
+      "slug": "leg-curl",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "رفع السمانة",
+      "nameEn": "Calf raises",
+      "slug": "calf-raises",
+      "sets": "4",
+      "reps": "15",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 5,
+    "titleAr": "جسم كامل خفيف",
+    "titleEn": "Light full body",
+    "items": [
+     {
+      "nameAr": "ضغط أرضي",
+      "nameEn": "Push-ups",
+      "slug": "push-ups",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "جسر الجلوتس",
+      "nameEn": "Glute bridge",
+      "slug": "glute-bridge",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "بلانك",
+      "nameEn": "Plank",
+      "slug": "plank",
+      "sets": "3",
+      "reps": "40 ثانية",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 6,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 7,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   }
+  ]
+ },
+ {
+  "slug": "home-plan",
+  "nameAr": "جدول تمارين المنزل",
+  "nameEn": "Home training plan",
+  "level": "beginner",
+  "daysPerWeek": 3,
+  "place": "home",
+  "goal": "fitness",
+  "descriptionAr": "3 أيام في المنزل بدون أي أدوات، بوزن الجسم، وتمارين قلب خفيفة. مناسب لو مش بتقدر تروح جيم.",
+  "descriptionEn": "Three home days with no equipment, using bodyweight and light cardio. Good if you cannot get to a gym.",
+  "days": [
+   {
+    "dayIndex": 1,
+    "titleAr": "منزل أ",
+    "titleEn": "Home A",
+    "items": [
+     {
+      "nameAr": "سكوات بوزن الجسم",
+      "nameEn": "Bodyweight squat",
+      "slug": "squats",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "تمرين الضغط الأرضي",
+      "nameEn": "Push-ups",
+      "slug": "push-ups",
+      "sets": "3",
+      "reps": "8",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "جسر الجلوتس",
+      "nameEn": "Glute bridge",
+      "slug": "glute-bridge",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "بلانك",
+      "nameEn": "Plank",
+      "slug": "plank",
+      "sets": "3",
+      "reps": "30 ثانية",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 2,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 3,
+    "titleAr": "منزل ب",
+    "titleEn": "Home B",
+    "items": [
+     {
+      "nameAr": "طعن",
+      "nameEn": "Lunges",
+      "slug": "lunges",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "ماونتن كلايمبر",
+      "nameEn": "Mountain climbers",
+      "slug": "mountain-climbers",
+      "sets": "3",
+      "reps": "30 ثانية",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "الجلوس على الحائط",
+      "nameEn": "Wall sit",
+      "slug": "wall-sit",
+      "sets": "3",
+      "reps": "30 ثانية",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "ديد باج",
+      "nameEn": "Dead bug",
+      "slug": "dead-bug",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 4,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 5,
+    "titleAr": "منزل ج",
+    "titleEn": "Home C",
+    "items": [
+     {
+      "nameAr": "رفع الركبة العالي",
+      "nameEn": "High knees",
+      "slug": "high-knees",
+      "sets": "3",
+      "reps": "30 ثانية",
+      "restSec": "30"
+     },
+     {
+      "nameAr": "تمرين الضغط الأرضي",
+      "nameEn": "Push-ups",
+      "slug": "push-ups",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "رفع السمانة",
+      "nameEn": "Calf raises",
+      "slug": "calf-raises",
+      "sets": "3",
+      "reps": "20",
+      "restSec": "30"
+     },
+     {
+      "nameAr": "بلانك جانبي",
+      "nameEn": "Side plank",
+      "slug": "plank",
+      "sets": "2",
+      "reps": "20 ثانية",
+      "restSec": "30"
+     }
+    ]
+   },
+   {
+    "dayIndex": 6,
+    "titleAr": "مشي",
+    "titleEn": "Walk",
+    "items": [
+     {
+      "nameAr": "مشي",
+      "nameEn": "Walking",
+      "slug": "walking",
+      "sets": "1",
+      "reps": "30 دقيقة",
+      "restSec": "0"
+     }
+    ]
+   },
+   {
+    "dayIndex": 7,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   }
+  ]
+ },
+ {
+  "slug": "gym-plan",
+  "nameAr": "جدول تمارين الجيم",
+  "nameEn": "Gym training plan",
+  "level": "intermediate",
+  "daysPerWeek": 5,
+  "place": "gym",
+  "goal": "muscle",
+  "descriptionAr": "5 أيام تقسيم عضلي: صدر وترايسبس، ظهر وبايسبس، رجل، كتف، ثم يوم جسم كامل خفيف. مناسب لو عندك وقت 60-75 دقيقة لكل يوم.",
+  "descriptionEn": "A five-day split: chest and triceps, back and biceps, legs, shoulders, then a light full-body day. Fits 60-75 minute sessions.",
+  "days": [
+   {
+    "dayIndex": 1,
+    "titleAr": "صدر وترايسبس",
+    "titleEn": "Chest & triceps",
+    "items": [
+     {
+      "nameAr": "ضغط البار المستوي",
+      "nameEn": "Bench press",
+      "slug": "bench-press",
+      "sets": "4",
+      "reps": "8",
+      "restSec": "120"
+     },
+     {
+      "nameAr": "ضغط مائل",
+      "nameEn": "Incline press",
+      "slug": "incline-bench-press",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "كابل كروس",
+      "nameEn": "Cable crossover",
+      "slug": "cable-crossover",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "فرد الترايسبس",
+      "nameEn": "Triceps extension",
+      "slug": "triceps-extension",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 2,
+    "titleAr": "ظهر وبايسبس",
+    "titleEn": "Back & biceps",
+    "items": [
+     {
+      "nameAr": "سحب أمامي",
+      "nameEn": "Lat pulldown",
+      "slug": "lat-pulldown",
+      "sets": "4",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "سحب أرضي",
+      "nameEn": "Seated row",
+      "slug": "seated-row",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "العقلة",
+      "nameEn": "Pull-ups",
+      "slug": "pull-ups",
+      "sets": "3",
+      "reps": "5",
+      "restSec": "120"
+     },
+     {
+      "nameAr": "مرجحة البايسبس",
+      "nameEn": "Biceps curl",
+      "slug": "biceps-curl",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 3,
+    "titleAr": "رجل",
+    "titleEn": "Legs",
+    "items": [
+     {
+      "nameAr": "القرفصاء",
+      "nameEn": "Squat",
+      "slug": "squats",
+      "sets": "4",
+      "reps": "8",
+      "restSec": "120"
+     },
+     {
+      "nameAr": "دفع الرجل",
+      "nameEn": "Leg press",
+      "slug": "leg-press",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "ثني الرجل",
+      "nameEn": "Leg curl",
+      "slug": "leg-curl",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "رفع السمانة",
+      "nameEn": "Calf raises",
+      "slug": "calf-raises",
+      "sets": "4",
+      "reps": "15",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 4,
+    "titleAr": "كتف وبطن",
+    "titleEn": "Shoulders & core",
+    "items": [
+     {
+      "nameAr": "ضغط الكتف",
+      "nameEn": "Shoulder press",
+      "slug": "shoulder-press",
+      "sets": "4",
+      "reps": "10",
+      "restSec": "90"
+     },
+     {
+      "nameAr": "رفرفة جانبية",
+      "nameEn": "Lateral raise",
+      "slug": "lateral-raises",
+      "sets": "4",
+      "reps": "15",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "رفرفة خلفية",
+      "nameEn": "Reverse fly",
+      "slug": "reverse-fly",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "رفع الرجلين",
+      "nameEn": "Leg raises",
+      "slug": "leg-raises",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 5,
+    "titleAr": "جسم كامل خفيف",
+    "titleEn": "Light full body",
+    "items": [
+     {
+      "nameAr": "جسر الجلوتس",
+      "nameEn": "Glute bridge",
+      "slug": "glute-bridge",
+      "sets": "3",
+      "reps": "15",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "ماونتن كلايمبر",
+      "nameEn": "Mountain climbers",
+      "slug": "mountain-climbers",
+      "sets": "3",
+      "reps": "30 ثانية",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "بلانك",
+      "nameEn": "Plank",
+      "slug": "plank",
+      "sets": "3",
+      "reps": "40 ثانية",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 6,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 7,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   }
+  ]
+ },
+ {
+  "slug": "fitness-improve",
+  "nameAr": "جدول تحسين اللياقة",
+  "nameEn": "Fitness improvement plan",
+  "level": "beginner",
+  "daysPerWeek": 4,
+  "place": "both",
+  "goal": "fitness",
+  "descriptionAr": "بيخلط كارديو خفيف مع مقاومة بسيطة، لتحسين اللياقة والتنفس بدون إجهاد. مناسب للبداية أو للرجوع بعد انقطاع.",
+  "descriptionEn": "Mixes easy cardio with simple resistance to improve fitness and breathing without overreaching. Good for starting or returning after a break.",
+  "days": [
+   {
+    "dayIndex": 1,
+    "titleAr": "كارديو خفيف",
+    "titleEn": "Easy cardio",
+    "items": [
+     {
+      "nameAr": "مشي",
+      "nameEn": "Walking",
+      "slug": "walking",
+      "sets": "1",
+      "reps": "30 دقيقة",
+      "restSec": "0"
+     }
+    ]
+   },
+   {
+    "dayIndex": 2,
+    "titleAr": "مقاومة خفيفة",
+    "titleEn": "Light resistance",
+    "items": [
+     {
+      "nameAr": "سكوات بوزن الجسم",
+      "nameEn": "Bodyweight squat",
+      "slug": "squats",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "تمرين الضغط الأرضي",
+      "nameEn": "Push-ups",
+      "slug": "push-ups",
+      "sets": "3",
+      "reps": "8",
+      "restSec": "60"
+     },
+     {
+      "nameAr": "جسر الجلوتس",
+      "nameEn": "Glute bridge",
+      "slug": "glute-bridge",
+      "sets": "3",
+      "reps": "12",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 3,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 4,
+    "titleAr": "دراجة",
+    "titleEn": "Cycling",
+    "items": [
+     {
+      "nameAr": "ركوب الدراجة",
+      "nameEn": "Cycling",
+      "slug": "cycling",
+      "sets": "1",
+      "reps": "25 دقيقة",
+      "restSec": "0"
+     }
+    ]
+   },
+   {
+    "dayIndex": 5,
+    "titleAr": "جسم كامل خفيف",
+    "titleEn": "Light full body",
+    "items": [
+     {
+      "nameAr": "طعن",
+      "nameEn": "Lunges",
+      "slug": "lunges",
+      "sets": "3",
+      "reps": "10",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "ماونتن كلايمبر",
+      "nameEn": "Mountain climbers",
+      "slug": "mountain-climbers",
+      "sets": "2",
+      "reps": "20 ثانية",
+      "restSec": "45"
+     },
+     {
+      "nameAr": "بلانك",
+      "nameEn": "Plank",
+      "slug": "plank",
+      "sets": "3",
+      "reps": "20 ثانية",
+      "restSec": "45"
+     }
+    ]
+   },
+   {
+    "dayIndex": 6,
+    "titleAr": "مشي",
+    "titleEn": "Walk",
+    "items": [
+     {
+      "nameAr": "مشي",
+      "nameEn": "Walking",
+      "slug": "walking",
+      "sets": "1",
+      "reps": "40 دقيقة",
+      "restSec": "0"
+     }
+    ]
+   },
+   {
+    "dayIndex": 7,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   }
+  ]
+ },
+ {
+  "slug": "mobility",
+  "nameAr": "جدول المرونة والحركة",
+  "nameEn": "Mobility & flexibility plan",
+  "level": "beginner",
+  "daysPerWeek": 3,
+  "place": "both",
+  "goal": "health",
+  "descriptionAr": "3 جلسات قصيرة (15-20 دقيقة) للحركة والمرونة، تنفع أيام الراحة أو بعد التمرين.",
+  "descriptionEn": "Three short sessions (15-20 minutes) for mobility and flexibility, good on rest days or after training.",
+  "days": [
+   {
+    "dayIndex": 1,
+    "titleAr": "حركة عامة",
+    "titleEn": "General mobility",
+    "items": [
+     {
+      "nameAr": "جسر الجلوتس",
+      "nameEn": "Glute bridge",
+      "slug": "glute-bridge",
+      "sets": "2",
+      "reps": "12",
+      "restSec": "30"
+     },
+     {
+      "nameAr": "ديد باج",
+      "nameEn": "Dead bug",
+      "slug": "dead-bug",
+      "sets": "2",
+      "reps": "10",
+      "restSec": "30"
+     },
+     {
+      "nameAr": "الجلوس على الحائط",
+      "nameEn": "Wall sit",
+      "slug": "wall-sit",
+      "sets": "2",
+      "reps": "20 ثانية",
+      "restSec": "30"
+     }
+    ]
+   },
+   {
+    "dayIndex": 2,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 3,
+    "titleAr": "حركة وثبات",
+    "titleEn": "Mobility & stability",
+    "items": [
+     {
+      "nameAr": "بلانك",
+      "nameEn": "Plank",
+      "slug": "plank",
+      "sets": "3",
+      "reps": "25 ثانية",
+      "restSec": "30"
+     },
+     {
+      "nameAr": "طعن بمدى قصير",
+      "nameEn": "Short-range lunge",
+      "slug": "lunges",
+      "sets": "2",
+      "reps": "8",
+      "restSec": "30"
+     },
+     {
+      "nameAr": "رفع السمانة",
+      "nameEn": "Calf raises",
+      "slug": "calf-raises",
+      "sets": "2",
+      "reps": "15",
+      "restSec": "30"
+     }
+    ]
+   },
+   {
+    "dayIndex": 4,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 5,
+    "titleAr": "هدوء",
+    "titleEn": "Easy session",
+    "items": [
+     {
+      "nameAr": "مشي",
+      "nameEn": "Walking",
+      "slug": "walking",
+      "sets": "1",
+      "reps": "20 دقيقة",
+      "restSec": "0"
+     },
+     {
+      "nameAr": "جسر الجلوتس",
+      "nameEn": "Glute bridge",
+      "slug": "glute-bridge",
+      "sets": "2",
+      "reps": "12",
+      "restSec": "30"
+     }
+    ]
+   },
+   {
+    "dayIndex": 6,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   },
+   {
+    "dayIndex": 7,
+    "titleAr": "راحة",
+    "titleEn": "Rest",
+    "isRest": true
+   }
+  ]
+ }
+]

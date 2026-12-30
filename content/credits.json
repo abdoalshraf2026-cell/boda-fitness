@@ -1,0 +1,100 @@
+{
+ "ex/cable-crossover": {
+  "title": "File:Cable-crossover-1.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "Everkinetic",
+  "page": "https://commons.wikimedia.org/wiki/File:Cable-crossover-1.png",
+  "file": "/img/ex/cable-crossover.jpg"
+ },
+ "ex/lat-pulldown": {
+  "title": "File:Lat Pull down Machine.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "SAgbley",
+  "page": "https://commons.wikimedia.org/wiki/File:Lat_Pull_down_Machine.jpg",
+  "file": "/img/ex/lat-pulldown.jpg"
+ },
+ "ex/pull-ups": {
+  "title": "File:Marine Pull-ups.jpg",
+  "license": "Public domain",
+  "artist": "Cpl. C.J. Yard, USMC",
+  "page": "https://commons.wikimedia.org/wiki/File:Marine_Pull-ups.jpg",
+  "file": "/img/ex/pull-ups.jpg"
+ },
+ "ex/lateral-raises": {
+  "title": "File:Dumbbell-lateral-raises-1.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "Everkinetic",
+  "page": "https://commons.wikimedia.org/wiki/File:Dumbbell-lateral-raises-1.png",
+  "file": "/img/ex/lateral-raises.jpg"
+ },
+ "ex/front-raises": {
+  "title": "File:Girl exercising with front dumbbell raises.jpg",
+  "license": "CC BY 2.0",
+  "artist": "PTPioneer",
+  "page": "https://commons.wikimedia.org/wiki/File:Girl_exercising_with_front_dumbbell_raises.jpg",
+  "file": "/img/ex/front-raises.jpg"
+ },
+ "ex/biceps-curl": {
+  "title": "File:First Lt. Jennifer Silvers does bicep curls at Air Station Fitness Center USMC-110816-F-2786W-001.jpg",
+  "license": "Public domain",
+  "artist": "Cpl. Courtney C. White",
+  "page": "https://commons.wikimedia.org/wiki/File:First_Lt._Jennifer_Silvers_does_bicep_curls_at_Air_Station_Fitness_Center_USMC-110816-F-2786W-001.jpg",
+  "file": "/img/ex/biceps-curl.jpg"
+ },
+ "ex/lunges": {
+  "title": "File:Dumbbell lunges.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Tyler  Read",
+  "page": "https://commons.wikimedia.org/wiki/File:Dumbbell_lunges.jpg",
+  "file": "/img/ex/lunges.jpg"
+ },
+ "ex/walking": {
+  "title": "File:One form of exercise social distancing Tottenham style Covid-19 pandemic 7.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Acabashi",
+  "page": "https://commons.wikimedia.org/wiki/File:One_form_of_exercise_social_distancing_Tottenham_style_Covid-19_pandemic_7.jpg",
+  "file": "/img/ex/walking.jpg"
+ },
+ "ex/running": {
+  "title": "File:The Man in the Orange Shoes (7123721879).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Chris Hunkeler from Carlsbad, California, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Man_in_the_Orange_Shoes_(7123721879).jpg",
+  "file": "/img/ex/running.jpg"
+ },
+ "ex/jump-rope": {
+  "title": "File:BeadedRope.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:BeadedRope.jpg",
+  "file": "/img/ex/jump-rope.jpg"
+ },
+ "ex/wall-sit": {
+  "title": "File:130620-M-FJ247-033 - Flickr - NZ Defence Force.jpg",
+  "license": "CC BY 2.0",
+  "artist": "New Zealand Defence Force from Wellington, New Zealand",
+  "page": "https://commons.wikimedia.org/wiki/File:130620-M-FJ247-033_-_Flickr_-_NZ_Defence_Force.jpg",
+  "file": "/img/ex/wall-sit.jpg"
+ },
+ "ex/cat-cow": {
+  "title": "File:Yoga at Your Park (1fe0c5d7-4c1d-48c5-a121-fddc1b3961de).jpg",
+  "license": "Public domain",
+  "artist": "Mary O'Neill",
+  "page": "https://commons.wikimedia.org/wiki/File:Yoga_at_Your_Park_(1fe0c5d7-4c1d-48c5-a121-fddc1b3961de).jpg",
+  "file": "/img/ex/cat-cow.jpg"
+ },
+ "ex/hamstring-stretch": {
+  "title": "File:Roy Wilkins Park td (2019-01-13) 026 - Outdoor Fitness Equipment.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tdorante10",
+  "page": "https://commons.wikimedia.org/wiki/File:Roy_Wilkins_Park_td_(2019-01-13)_026_-_Outdoor_Fitness_Equipment.jpg",
+  "file": "/img/ex/hamstring-stretch.jpg"
+ },
+ "atmo/meal": {
+  "title": "File:Healthy meal planning with fresh fruits and vegetables in a bright kitchen setting.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Shixart1985",
+  "page": "https://commons.wikimedia.org/wiki/File:Healthy_meal_planning_with_fresh_fruits_and_vegetables_in_a_bright_kitchen_setting.jpg",
+  "file": "/img/meal.jpg"
+ }
+}

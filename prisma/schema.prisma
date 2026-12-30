@@ -1,0 +1,317 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String
+  passwordHash  String
+  role          String    @default("USER")
+  age           Int?
+  gender        String?
+  heightCm      Int?
+  weightKg      Float?
+  activityLevel String?
+  experience    String?
+  workoutPlace  String?
+  daysPerWeek   Int?
+  goal          String?
+  preferredTypes String[] @default([])
+  dietaryNotes  String?
+  locale        String    @default("ar")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  sessions      Session[]
+  favorites     Favorite[]
+  activities    Activity[]
+  notifications Notification[]
+  resetTokens   PasswordReset[]
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model PasswordReset {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  expiresAt DateTime
+  used      Boolean  @default(false)
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Exercise {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  nameAr       String
+  nameEn       String
+  group        String
+  equipment    String
+  place        String
+  level        String
+  summaryAr    String
+  summaryEn    String
+  startAr      String[] @default([])
+  startEn      String[] @default([])
+  stepsAr      String[] @default([])
+  stepsEn      String[] @default([])
+  breathingAr  String[] @default([])
+  breathingEn  String[] @default([])
+  mistakesAr   String[] @default([])
+  mistakesEn   String[] @default([])
+  safetyAr     String[] @default([])
+  safetyEn     String[] @default([])
+  alternativesAr String[] @default([])
+  alternativesEn String[] @default([])
+  beginnerAr   String[] @default([])
+  beginnerEn   String[] @default([])
+  musclesAr    String[] @default([])
+  musclesEn    String[] @default([])
+  setsReps     String   @default("3 × 10")
+  restSeconds  Int      @default(60)
+  imageUrl     String?
+  videoUrl     String?
+  art          String?
+  featured     Boolean  @default(false)
+  published    Boolean  @default(true)
+  views        Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  images       ExerciseImage[]
+
+  @@index([group])
+  @@index([place])
+}
+
+model ExerciseImage {
+  id         String   @id @default(cuid())
+  exerciseId String
+  kind       String   @default("extra")
+  angle      String?
+  athlete    String   @default("male")
+  url        String
+  altAr      String?
+  altEn      String?
+  order      Int      @default(0)
+  createdAt  DateTime @default(now())
+  exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+  @@index([exerciseId])
+}
+
+model DietPlan {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  nameAr        String
+  nameEn        String
+  goalAr        String
+  goalEn        String
+  descriptionAr String
+  descriptionEn String
+  proteinAr     String[] @default([])
+  proteinEn     String[] @default([])
+  carbsAr       String[] @default([])
+  carbsEn       String[] @default([])
+  fatsAr        String[] @default([])
+  fatsEn        String[] @default([])
+  produceAr     String[] @default([])
+  produceEn     String[] @default([])
+  swapsAr       String[] @default([])
+  swapsEn       String[] @default([])
+  hydrationAr   String[] @default([])
+  hydrationEn   String[] @default([])
+  audience      String   @default("all")
+  budget        String   @default("medium")
+  activity      String   @default("moderate")
+  imageUrl      String?
+  published     Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  meals         Meal[]
+
+  @@index([audience])
+}
+
+model Meal {
+  id         String   @id @default(cuid())
+  dietPlanId String
+  slot       String
+  order      Int      @default(0)
+  nameAr     String
+  nameEn     String
+  itemsAr    String[] @default([])
+  itemsEn    String[] @default([])
+  kcal       Int?
+  proteinG   Int?
+  carbsG     Int?
+  fatsG      Int?
+  imageUrl   String?
+  plan       DietPlan @relation(fields: [dietPlanId], references: [id], onDelete: Cascade)
+
+  @@index([dietPlanId])
+}
+
+model Program {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  nameAr        String
+  nameEn        String
+  level         String
+  daysPerWeek   Int
+  place         String
+  goal          String
+  descriptionAr String
+  descriptionEn String
+  imageUrl      String?
+  published     Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  days          ProgramDay[]
+}
+
+model ProgramDay {
+  id        String   @id @default(cuid())
+  programId String
+  dayIndex  Int
+  titleAr   String
+  titleEn   String
+  isRest    Boolean  @default(false)
+  noteAr    String?
+  noteEn    String?
+  program   Program  @relation(fields: [programId], references: [id], onDelete: Cascade)
+  items     ProgramItem[]
+
+  @@index([programId])
+}
+
+model ProgramItem {
+  id       String     @id @default(cuid())
+  dayId    String
+  order    Int        @default(0)
+  nameAr   String
+  nameEn   String
+  slug     String?
+  sets     String     @default("3")
+  reps     String     @default("10")
+  restSec  Int        @default(60)
+  day      ProgramDay @relation(fields: [dayId], references: [id], onDelete: Cascade)
+
+  @@index([dayId])
+}
+
+model Article {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  titleAr     String
+  titleEn     String
+  excerptAr   String
+  excerptEn   String
+  bodyAr      String
+  bodyEn      String
+  category    String
+  imageUrl    String?
+  publishedAt DateTime @default(now())
+  published   Boolean  @default(true)
+  views       Int      @default(0)
+}
+
+model Video {
+  id        String   @id @default(cuid())
+  titleAr   String
+  titleEn   String
+  category  String
+  url       String
+  posterUrl String?
+  durationSeconds Int?
+  published Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model Category {
+  id     String @id @default(cuid())
+  slug   String @unique
+  nameAr String
+  nameEn String
+  kind   String
+  order  Int    @default(0)
+}
+
+model Favorite {
+  id        String   @id @default(cuid())
+  userId    String
+  kind      String
+  itemId    String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, kind, itemId])
+  @@index([userId])
+}
+
+model Activity {
+  id        String   @id @default(cuid())
+  userId    String
+  date      DateTime @default(now())
+  kind      String
+  minutes   Int      @default(0)
+  noteAr    String?
+  noteEn    String?
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String?
+  titleAr   String
+  titleEn   String
+  bodyAr    String
+  bodyEn    String
+  kind      String   @default("info")
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+  user      User?    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  subject   String
+  body      String
+  handled   Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model Media {
+  id        String   @id @default(cuid())
+  filename  String
+  mimeType  String
+  byteSize  Int
+  data      Bytes
+  createdAt DateTime @default(now())
+}
+
+model Setting {
+  key   String @id
+  value String
+}

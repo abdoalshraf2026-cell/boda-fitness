@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #101114;
+  --surface: #202329;
+  --line: #2c3038;
+  --neon: #39d98a;
+  --amber: #ff9f43;
+}
+
+* { -webkit-tap-highlight-color: transparent; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(57, 217, 138, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 0% 10%, rgba(255, 159, 67, 0.06), transparent 55%),
+    #101114;
+  color: #ffffff;
+  font-feature-settings: "kern";
+}
+
+[dir="rtl"] body { letter-spacing: 0; }
+
+::selection { background: rgba(57, 217, 138, 0.28); }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8; }
+
+  .card {
+    @apply rounded-2xl border border-[#2c3038] bg-[#191b20]/90 backdrop-blur-sm;
+  }
+
+  .card-hover { @apply transition duration-300 hover:border-[#39d98a]/50 hover:bg-[#202329]; }
+
+  .label {
+    @apply text-[11px] font-semibold uppercase tracking-[0.16em] text-[#9aa3af];
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition duration-200;
+  }
+  .btn-primary { @apply btn bg-[#39d98a] text-[#0b0c0e] hover:bg-[#2fc47b] hover:shadow-glow; }
+  .btn-secondary { @apply btn border border-[#2c3038] bg-[#202329] text-white hover:border-[#39d98a]/60; }
+  .btn-amber { @apply btn bg-[#ff9f43] text-[#1a1206] hover:bg-[#f08f33]; }
+  .btn-ghost { @apply btn text-[#9aa3af] hover:text-white; }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-[#2c3038] px-3 py-1.5 text-xs font-medium text-[#c7ccd4] transition hover:border-[#39d98a]/50 hover:text-white;
+  }
+  .chip-active { @apply border-[#39d98a] bg-[#39d98a]/10 text-[#39d98a]; }
+
+  .input {
+    @apply w-full rounded-xl border border-[#2c3038] bg-[#15171b] px-4 py-3 text-sm text-white placeholder:text-[#6b7280] focus:border-[#39d98a] focus:outline-none;
+  }
+
+  .section-title { @apply font-display text-2xl font-bold sm:text-3xl; }
+
+  .prose-ar p { @apply mb-4 leading-8 text-[#c7ccd4]; }
+  .prose-ar h2 { @apply mb-3 mt-8 text-xl font-bold text-white; }
+  .prose-ar h3 { @apply mb-2 mt-6 text-lg font-semibold text-white; }
+  .prose-ar ul { @apply mb-4 list-disc space-y-2 ps-6 text-[#c7ccd4]; }
+  .prose-ar strong { @apply text-white; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 3px 3px;
+}

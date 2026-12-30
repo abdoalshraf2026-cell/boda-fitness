@@ -1,0 +1,3188 @@
+{
+ "keys": [
+  "slug",
+  "nameAr",
+  "nameEn",
+  "group",
+  "equipment",
+  "place",
+  "level",
+  "summaryAr",
+  "summaryEn",
+  "startAr",
+  "startEn",
+  "stepsAr",
+  "stepsEn",
+  "breathingAr",
+  "breathingEn",
+  "mistakesAr",
+  "mistakesEn",
+  "safetyAr",
+  "safetyEn",
+  "alternativesAr",
+  "alternativesEn",
+  "beginnerAr",
+  "beginnerEn",
+  "musclesAr",
+  "musclesEn",
+  "setsReps",
+  "restSeconds",
+  "featured"
+ ],
+ "rows": [
+  [
+   "bench-press",
+   "ضغط البار المستوي",
+   "Bench Press",
+   "chest",
+   "barbell",
+   "gym",
+   "intermediate",
+   "أهم تمرين دفع للصدر: بتنام على بنش مستوي وبتنزل البار للصدر وترفع لحد ما الكوع يقرب من الفرد.",
+   "The main horizontal press: lie on a flat bench, lower the bar to the chest and press up until the elbows are nearly straight.",
+   [
+    "اضبط البنش مستوي والبار في مستوى عينك.",
+    "المسافة بين اليدين أوسع شوية من الكتف، والقبضة كاملة حوالين البار."
+   ],
+   [
+    "Set the bench flat and the bar at eye level.",
+    "Grip slightly wider than shoulders, full grip around the bar."
+   ],
+   [
+    "اسحب لوح الكتف لتحت وثبّته، والصدر مرفوع والرجلين ثابتة على الأرض.",
+    "فك البار واعمل نزول متحكم فيه لحد ما البار يلمس منتصف الصدر.",
+    "ادفع البار لفوق ولورا شوية لحد ما الكوع يقرب من الفرد بدون قفل عنيف.",
+    "خُد نفس وثبّت البار فوق، وكرّر بنفس المسار."
+   ],
+   [
+    "Pull the shoulder blades down and set them, chest up, feet planted.",
+    "Unrack and lower under control until the bar touches mid-chest.",
+    "Press up and slightly back until the elbows are nearly straight without slamming into lockout.",
+    "Breathe, hold the bar steady, and repeat the same path."
+   ],
+   [
+    "شهيق في النزول، وزفير مع الدفع.",
+    "حبس النفس في التكرار الثقيل مسموح لثانية واحدة بس، مش طول المجموعة."
+   ],
+   [
+    "Inhale on the way down, exhale as you press.",
+    "A short breath hold on a heavy rep is fine, not for the whole set."
+   ],
+   [
+    "فتح الكوع للجنب 90 درجة، وده بيحمّل الكتف.",
+    "رفع الظهر لدرجة كبيرة لتفادي المجهود.",
+    "الارتداد بالبار على الصدر.",
+    "رفع الأرداف عن البنش."
+   ],
+   [
+    "Flaring the elbows to 90 degrees, which loads the shoulder.",
+    "Over-arching the lower back to avoid the effort.",
+    "Bouncing the bar off the chest.",
+    "Lifting the hips off the bench."
+   ],
+   [
+    "ابدأ بأوزان خفيفة وأوزان على البار مضمونة.",
+    "استخدم قوائم الأمان أو مساعد أول مرة، وده مهم لو بتتدرب لوحدك.",
+    "متزوّدش الوزن قبل ما المسار يبقى ثابت في كل تكرار."
+   ],
+   [
+    "Start light and always use collars.",
+    "Use safety pins or a spotter the first time, especially training alone.",
+    "Do not add weight until the bar path is stable on every rep."
+   ],
+   [
+    "ضغط دمبل مستوي",
+    "ضغط أرضي بالبار",
+    "ضغط بالآلة"
+   ],
+   [
+    "Dumbbell press",
+    "Floor press",
+    "Machine chest press"
+   ],
+   [
+    "ابدأ بالبار الفاضي واتعلم المسار.",
+    "قلّل المدى شوية واشتغل على 3×8 بوزن خفيف."
+   ],
+   [
+    "Start with the empty bar and learn the path.",
+    "Shorten the range slightly and work 3×8 light."
+   ],
+   [
+    "الصدر",
+    "الترايسبس",
+    "الكتف الأمامي"
+   ],
+   [
+    "Chest",
+    "Triceps",
+    "Front delts"
+   ],
+   "3 × 6-10",
+   120,
+   true
+  ],
+  [
+   "incline-bench-press",
+   "ضغط البار المائل",
+   "Incline Bench Press",
+   "chest",
+   "barbell",
+   "gym",
+   "intermediate",
+   "ضغط على بنش مائل 30-45 درجة، بيركّز على أعلى الصدر.",
+   "A press on a 30-45 degree incline that emphasises the upper chest.",
+   [
+    "اضبط البنش على 30-45 درجة، أعلى من كده بيحوّل الشغل للكتف.",
+    "البار في مستوى أعلى الصدر، والقبضة أوسع من الكتف شوية."
+   ],
+   [
+    "Set the bench to 30-45 degrees; higher shifts the work to the shoulders.",
+    "Bar over the upper chest, grip slightly wider than shoulders."
+   ],
+   [
+    "ثبّت لوح الكتف لتحت والصدر مرفوع.",
+    "نزّل البار لحد أعلى الصدر بتحكم.",
+    "ادفع لفوق مع الحفاظ على الكوع تحت البار.",
+    "اثبت فوق لحظة قبل التكرار التالي."
+   ],
+   [
+    "Set the shoulder blades down, chest up.",
+    "Lower the bar to the upper chest with control.",
+    "Press up keeping the elbows under the bar.",
+    "Pause briefly at the top before the next rep."
+   ],
+   [
+    "شهيق في النزول، زفير في الدفع.",
+    "متكتمش نفسك طول المجموعة."
+   ],
+   [
+    "Inhale down, exhale up.",
+    "Do not hold your breath through the whole set."
+   ],
+   [
+    "ميل زيادة تحوّل التمرين لضغط كتف.",
+    "نزول البار على الرقبة أو أعلى من الصدر.",
+    "فتح الكوع للجنب."
+   ],
+   [
+    "Too much incline turns it into a shoulder press.",
+    "Lowering the bar to the neck or above the chest line.",
+    "Flaring the elbows out."
+   ],
+   [
+    "وزن أقل من المستوي بحوالي 20-30%.",
+    "تأكد إن البار مقفول والبنش ثابت."
+   ],
+   [
+    "Use about 20-30% less weight than flat.",
+    "Check the bar is collared and the bench is stable."
+   ],
+   [
+    "ضغط دمبل مائل",
+    "ضغط آلة مائل",
+    "ضغط أرضي"
+   ],
+   [
+    "Incline dumbbell press",
+    "Incline machine press",
+    "Floor press"
+   ],
+   [
+    "دمبل أخف ومدى أقصر.",
+    "3×10 بوزن خفيف مع وقفة فوق."
+   ],
+   [
+    "Lighter dumbbells and a shorter range.",
+    "3×10 light with a pause at the top."
+   ],
+   [
+    "أعلى الصدر",
+    "الكتف الأمامي",
+    "الترايسبس"
+   ],
+   [
+    "Upper chest",
+    "Front delts",
+    "Triceps"
+   ],
+   "3 × 8-10",
+   120,
+   false
+  ],
+  [
+   "chest-fly",
+   "تفريغ الصدر بالدمبل",
+   "Dumbbell Chest Fly",
+   "chest",
+   "dumbbell",
+   "both",
+   "intermediate",
+   "حركة فرد للصدر بالدمبل على بنش أو أرض مستوية، بتمدّ الصدر وتقرّب الوزن فوق.",
+   "A fly with dumbbells on a bench or the floor: open the chest wide, then bring the weights together above.",
+   [
+    "نام على بنش مستوي أو على الأرض، والدمبل فوق الصدر والكوع مثني خفيف.",
+    "ابدأ بوزن خفيف، التمرين ده مش للوزن الثقيل."
+   ],
+   [
+    "Lie on a flat bench or the floor, dumbbells above the chest with a slight elbow bend.",
+    "Start light; this is not a heavy-load exercise."
+   ],
+   [
+    "افتح الدراعين للجنب بقوس واسع لحد ما تحس بتمدد في الصدر.",
+    "اثبت لحظة بدون ما تنزل أكتر من مستوى الكتف.",
+    "رجّع الدمبل فوق في نفس القوس وقرّبهم.",
+    "اضغط الصدر فوق لحظة قبل التكرار التالي."
+   ],
+   [
+    "Open the arms wide until you feel a chest stretch.",
+    "Pause without going below shoulder level.",
+    "Bring the dumbbells back on the same arc and squeeze them together.",
+    "Squeeze the chest at the top before the next rep."
+   ],
+   [
+    "شهيق وانت بتفتح، زفير وانت بتقرّب.",
+    "نفس هادي ومتقطعش النفس في أوسع نقطة."
+   ],
+   [
+    "Inhale as you open, exhale as you close.",
+    "Keep the breath calm; do not hold at the widest point."
+   ],
+   [
+    "ثني الكوع بدرجة كبيرة يحوّله لضغط.",
+    "النزول تحت مستوى الكتف بيحمّل الكتف.",
+    "وزن ثقيل بيقلل المدى."
+   ],
+   [
+    "Bending the elbows a lot turns it into a press.",
+    "Going below shoulder level loads the joint.",
+    "Heavy weight cuts the range short."
+   ],
+   [
+    "على الأرض المدى أقصر وأأمن لو الكتف حساس.",
+    "لو حسّيت شد في مقدمة الكتف قلّل المدى."
+   ],
+   [
+    "On the floor the range is shorter and safer for sensitive shoulders.",
+    "If you feel a pinch at the front of the shoulder, shorten the range."
+   ],
+   [
+    "كابل كروس",
+    "ضغط دمبل",
+    "ضغط آلة"
+   ],
+   [
+    "Cable crossover",
+    "Dumbbell press",
+    "Machine press"
+   ],
+   [
+    "مدى أقصر ووزن أخف بكتير.",
+    "استخدم دمبل 2-4 كجم في البداية."
+   ],
+   [
+    "Shorter range and much lighter weight.",
+    "Start with 2-4 kg dumbbells."
+   ],
+   [
+    "الصدر",
+    "الكتف الأمامي"
+   ],
+   [
+    "Chest",
+    "Front delts"
+   ],
+   "3 × 12-15",
+   60,
+   false
+  ],
+  [
+   "push-ups",
+   "تمرين الضغط الأرضي",
+   "Push-ups",
+   "chest",
+   "bodyweight",
+   "both",
+   "beginner",
+   "تمرين دفع بوزن الجسم: ثبات الجسم في خط واحد والنزول والصعود بالصدر والترايسبس.",
+   "A bodyweight press: hold the body in one line and lower and press with chest and triceps.",
+   [
+    "الكفين على الأرض أوسع شوية من الكتف، والصوابع مفتوحة.",
+    "الجسم في خط واحد من الراس لكعب القدم، والبطن مشدود."
+   ],
+   [
+    "Hands slightly wider than shoulders, fingers spread.",
+    "Body in one line from head to heels, core braced."
+   ],
+   [
+    "نزّل الصدر ناحية الأرض والكوع مائل للخلف 45 درجة.",
+    "انزل لحد ما الصدر يقرب من الأرض أو لمس خفيف.",
+    "ادفع الأرض وارجع لفوق بدون ما ترفع الأرداف.",
+    "ثبّت فوق لحظة وكّرر."
+   ],
+   [
+    "Lower the chest toward the floor with elbows at about 45 degrees.",
+    "Go down until the chest is close to or lightly touching.",
+    "Push the floor away and come up without lifting the hips.",
+    "Hold the top briefly and repeat."
+   ],
+   [
+    "شهيق في النزول، زفير في الدفع.",
+    "لو حسّيت إن نفسك بيتقطع، خُد نفس في أعلى نقطة."
+   ],
+   [
+    "Inhale down, exhale as you push.",
+    "If your breath breaks, take one at the top."
+   ],
+   [
+    "رفع الأرداف أو نزولها لدرجة تكسر الخط.",
+    "فتح الكوع 90 درجة للجنب.",
+    "نزول نصفي سريع بدون تحكم."
+   ],
+   [
+    "Hips lifting or sagging out of line.",
+    "Elbows flared at 90 degrees.",
+    "Fast half reps with no control."
+   ],
+   [
+    "لو حسّيت ألم في الرسغ، استخدم قبضة على دمبل.",
+    "متعملش التمرين لو عندك ألم في الكتف أو الكوع."
+   ],
+   [
+    "If your wrist hurts, use dumbbell handles for grip.",
+    "Skip it with shoulder or elbow pain."
+   ],
+   [
+    "ضغط على الرُكب",
+    "ضغط بالبار",
+    "ضغط آلة"
+   ],
+   [
+    "Knee push-ups",
+    "Bench press",
+    "Machine press"
+   ],
+   [
+    "ابدأ على الرُكب أو على حافة عالية.",
+    "3×8 بمدى كامل بدل 15 بمدى نصفي."
+   ],
+   [
+    "Start on the knees or with hands elevated.",
+    "3×8 through full range beats 15 half reps."
+   ],
+   [
+    "الصدر",
+    "الترايسبس",
+    "البطن"
+   ],
+   [
+    "Chest",
+    "Triceps",
+    "Core"
+   ],
+   "3 × 8-15",
+   60,
+   true
+  ],
+  [
+   "cable-crossover",
+   "كابل كروس",
+   "Cable Crossover",
+   "chest",
+   "cable",
+   "gym",
+   "intermediate",
+   "فرد الصدر بالكابل من أعلى: شد مستمر على الصدر في كل المدى.",
+   "A high-cable fly: constant tension on the chest through the whole range.",
+   [
+    "اضبط البكرتين فوق مستوى الكتف، وامسك المقبضين.",
+    "خطوة واحدة لقدام، وجسمك مائل خفيف لقدام."
+   ],
+   [
+    "Set both pulleys above shoulder height and take the handles.",
+    "One step forward with a slight forward lean."
+   ],
+   [
+    "افتح الدراعين بقوس واسع والكوع مثني خفيف ثابت.",
+    "قرّب اليدين قدام الجسم في قوس، وحاول تحس إنك بتضم الصدر.",
+    "ارجع ببطء لنقطة التمدد بدون ما تسيب الشد.",
+    "اعمل التكرارات بتحكم، مش بسرعة."
+   ],
+   [
+    "Open the arms wide with a fixed slight elbow bend.",
+    "Bring the hands together in front of the body, thinking about squeezing the chest.",
+    "Return slowly to the stretch without losing tension.",
+    "Control every rep; do not rush."
+   ],
+   [
+    "زفير وانت بتقرّب، شهيق وانت بترجع.",
+    "نفس منتظم ومتوازي مع الحركة."
+   ],
+   [
+    "Exhale as you bring the hands together, inhale as you return.",
+    "Keep the breath even with the movement."
+   ],
+   [
+    "استخدام جسمك للدفع بدل الصدر.",
+    "مدى واسع جدا بيحمّل الكتف.",
+    "وزن كبير بيمنع التحكم."
+   ],
+   [
+    "Pushing with the body instead of the chest.",
+    "A very wide range that loads the shoulder.",
+    "Too much weight to control."
+   ],
+   [
+    "ابدأ بأخف وزن على الماكينة.",
+    "اختار ارتفاع البكرة اللي مش بيضايق كتفك."
+   ],
+   [
+    "Start with the lightest setting.",
+    "Pick the pulley height that does not bother your shoulder."
+   ],
+   [
+    "تفريغ بالدمبل",
+    "ضغط كابل",
+    "ضغط دمبل"
+   ],
+   [
+    "Dumbbell fly",
+    "Cable press",
+    "Dumbbell press"
+   ],
+   [
+    "بكرة في مستوى الصدر بدل فوق.",
+    "وزن أخف ومدى أقصر."
+   ],
+   [
+    "Use a chest-height pulley instead of high.",
+    "Lighter weight, shorter range."
+   ],
+   [
+    "الصدر",
+    "الكتف الأمامي"
+   ],
+   [
+    "Chest",
+    "Front delts"
+   ],
+   "3 × 12-15",
+   60,
+   false
+  ],
+  [
+   "lat-pulldown",
+   "سحب أمامي (لات بول داون)",
+   "Lat Pulldown",
+   "back",
+   "machine",
+   "gym",
+   "beginner",
+   "سحب البار من فوق للصدر لتقوية أعرض الظهر، وبديل عملي للعقلة.",
+   "Pull the bar from overhead to the chest to build the lats; a practical pull-up alternative.",
+   [
+    "اضبط مقعد الآلة بحيث الكوع يبقى تحت البار شوية.",
+    "امسك البار أوسع من الكتف، والحزام لو موجود."
+   ],
+   [
+    "Adjust the seat so the elbows are slightly below the bar.",
+    "Grip wider than shoulders; use the thigh pad."
+   ],
+   [
+    "اسحب لوح الكتف لتحت الأول قبل ما تثني الكوع.",
+    "اسحب البار للصدر العلوي والكوع نازل للجنب.",
+    "اضغط الظهر لحظة وارجع البار لفوق ببطء.",
+    "سيب الدراعين يتمددوا بالكامل في أعلى نقطة."
+   ],
+   [
+    "Pull the shoulder blades down before bending the elbows.",
+    "Pull the bar to the upper chest with the elbows driving down.",
+    "Squeeze the back briefly, then return the bar slowly.",
+    "Let the arms fully extend at the top."
+   ],
+   [
+    "زفير وانت بتسحب، شهيق وانت بترجع.",
+    "متكتمش نفسك في أطول نقطة."
+   ],
+   [
+    "Exhale as you pull, inhale on the return.",
+    "Do not hold your breath at the top."
+   ],
+   [
+    "السحب خلف الرقبة (خطر على الكتف).",
+    "استخدام تمايل الجسم للسحب.",
+    "عدم فرد الدراعين بالكامل."
+   ],
+   [
+    "Pulling behind the neck, which is risky for the shoulder.",
+    "Leaning and swinging to move the weight.",
+    "Never fully extending the arms."
+   ],
+   [
+    "وزن يسمح بـ 10-12 تكرار بتحكم.",
+    "لو حسّيت شد في الكتف قلّل الوزن أو غيّر القبضة."
+   ],
+   [
+    "Use a weight that allows 10-12 controlled reps.",
+    "If your shoulder pinches, reduce the weight or change grip."
+   ],
+   [
+    "عقلة بمساعدة",
+    "سحب أرضي",
+    "سحب كابل عالي واقف"
+   ],
+   [
+    "Assisted pull-up",
+    "Seated row",
+    "Standing high cable pull"
+   ],
+   [
+    "وزن أخف ومدى كامل.",
+    "قبضة محايدة أسهل على الكتف."
+   ],
+   [
+    "Lighter weight, full range.",
+    "A neutral grip is easier on the shoulder."
+   ],
+   [
+    "أعرض الظهر",
+    "البايسبس",
+    "منتصف الظهر"
+   ],
+   [
+    "Lats",
+    "Biceps",
+    "Mid-back"
+   ],
+   "3 × 10-12",
+   90,
+   true
+  ],
+  [
+   "seated-row",
+   "سحب أرضي بالكابل",
+   "Seated Cable Row",
+   "back",
+   "cable",
+   "gym",
+   "beginner",
+   "سحب أفقي للكابل وانت قاعد، بيشتغل على منتصف الظهر وتوازن الكتف.",
+   "A horizontal cable pull from a seated position, working the mid-back and shoulder balance.",
+   [
+    "اضبط المقعد بحيث الكابل في مستوى منتصف البطن.",
+    "الرجلين مثبتة، والظهر مستقيم بدون تقويس."
+   ],
+   [
+    "Set the seat so the cable is level with mid-abdomen.",
+    "Feet planted, back straight without arching."
+   ],
+   [
+    "اسحب المقبض ناحية البطن مع تثبيت الكتف لتحت.",
+    "اضغط لوح الكتف مع بعض في نهاية السحب.",
+    "ارجع ببطء وخلّي الكتف تتحرك لقدام شوية في التمدد.",
+    "متخليش الجسم يتحرك مع السحب."
+   ],
+   [
+    "Pull the handle toward the abdomen with the shoulders set down.",
+    "Squeeze the shoulder blades together at the end of the pull.",
+    "Return slowly and let the shoulder travel forward slightly in the stretch.",
+    "Do not let the torso swing with the pull."
+   ],
+   [
+    "زفير في السحب، شهيق في الرجوع.",
+    "نفس منتظم وثابت."
+   ],
+   [
+    "Exhale on the pull, inhale on the return.",
+    "Keep the breath steady."
+   ],
+   [
+    "تقويس الظهر لتحت في التمدد.",
+    "شد الجسم كله لورا لتحريك الوزن.",
+    "السحب بمقدمة الكتف."
+   ],
+   [
+    "Rounding the lower back in the stretch.",
+    "Leaning the whole body back to move the weight.",
+    "Pulling with the front of the shoulder."
+   ],
+   [
+    "وزن متوسط يسمح بالتحكم.",
+    "لو عندك ألم أسفل الظهر، ثبّت الحوض وقلّل المدى."
+   ],
+   [
+    "Moderate weight that you can control.",
+    "With low-back pain, brace the pelvis and shorten the range."
+   ],
+   [
+    "سحب أمامي",
+    "سحب بدمبل بيد واحدة",
+    "سحب بجهاز"
+   ],
+   [
+    "Lat pulldown",
+    "Single-arm dumbbell row",
+    "Machine row"
+   ],
+   [
+    "وزن أخف ومدى أقصر.",
+    "استخدم مقبض قريب للجسم."
+   ],
+   [
+    "Lighter weight and a shorter range.",
+    "Use a close handle held near the body."
+   ],
+   [
+    "منتصف الظهر",
+    "أعرض الظهر",
+    "البايسبس"
+   ],
+   [
+    "Mid-back",
+    "Lats",
+    "Biceps"
+   ],
+   "3 × 10-12",
+   90,
+   false
+  ],
+  [
+   "pull-ups",
+   "العقلة",
+   "Pull-ups",
+   "back",
+   "bodyweight",
+   "both",
+   "advanced",
+   "سحب الجسم من بار ثابت لحد ما الذقن تعدي البار، من أقوى تمارين الظهر.",
+   "Pulling your body up to a fixed bar until the chin clears it: one of the strongest back exercises.",
+   [
+    "امسك البار بقبضة أوسع من الكتف، والكف للخارج.",
+    "ابدأ من تعليق كامل والدراعين ممدودين."
+   ],
+   [
+    "Grip the bar wider than shoulders, palms away.",
+    "Start from a full hang with the arms extended."
+   ],
+   [
+    "اسحب لوح الكتف لتحت قبل ما تثني الكوع.",
+    "اسحب جسمك لفوق لحد ما الذقن تعدي البار.",
+    "انزل ببطء لحد التعليق الكامل بدون ما تسقط.",
+    "لو مش قادر، استخدم سير مساعد أو آلة مساعدة."
+   ],
+   [
+    "Pull the shoulder blades down before bending the elbows.",
+    "Pull until the chin clears the bar.",
+    "Lower slowly to a full hang without dropping.",
+    "If you cannot yet, use a band or an assisted machine."
+   ],
+   [
+    "زفير في السحب لفوق، شهيق في النزول.",
+    "نفس ثابت ومتوازي مع الحركة."
+   ],
+   [
+    "Exhale on the way up, inhale on the way down.",
+    "Keep the breath even with the movement."
+   ],
+   [
+    "التأرجح والرجلين بتساعد.",
+    "مدى نصفي بدون تعليق كامل.",
+    "القبضة خلف الرقبة."
+   ],
+   [
+    "Swinging with the legs to help.",
+    "Half reps without a full hang.",
+    "Pulling behind the neck."
+   ],
+   [
+    "متستخدمش العقلة لو عندك ألم في الكتف أو الكوع.",
+    "البار لازم يكون ثابت ومتحمل وزنك."
+   ],
+   [
+    "Avoid if you have shoulder or elbow pain.",
+    "The bar must be fixed and rated for your weight."
+   ],
+   [
+    "عقلة بمساعدة",
+    "سحب أمامي",
+    "سحب أرضي"
+   ],
+   [
+    "Assisted pull-up",
+    "Lat pulldown",
+    "Seated row"
+   ],
+   [
+    "استخدم سير مقاومة تحت الركبة.",
+    "ابدأ بالتعليق السلبي (نزول بطيء) 3×5."
+   ],
+   [
+    "Use a resistance band under the knee.",
+    "Start with slow negative-only reps, 3×5."
+   ],
+   [
+    "أعرض الظهر",
+    "البايسبس",
+    "منتصف الظهر"
+   ],
+   [
+    "Lats",
+    "Biceps",
+    "Mid-back"
+   ],
+   "3 × 5-8",
+   120,
+   false
+  ],
+  [
+   "deadlift",
+   "الرفعة الميتة",
+   "Deadlift",
+   "back",
+   "barbell",
+   "gym",
+   "advanced",
+   "تمرين كامل الجسم: رفع البار من الأرض بالورك والرجل، ويحتاج شروط أداء آمنة صارمة.",
+   "A full-body lift: drive the bar off the floor with hips and legs. It demands strict, safe technique.",
+   [
+    "البار فوق منتصف القدم، والقدمين بعرض الحوض.",
+    "القبضة خارج الرجلين، والظهر محايد والصدر مفتوح."
+   ],
+   [
+    "Bar over mid-foot, feet hip-width.",
+    "Grip outside the legs, spine neutral, chest open."
+   ],
+   [
+    "خُد نفس عميق وثبّت البطن (bracing) قبل أي حركة.",
+    "ادفع الأرض بالرجل وارفع البار ملاصق للساق.",
+    "افرد الورك والركبة مع بعض، والبار مش بعيد عن الجسم.",
+    "انزل بنفس المسار: ورك لورا ثم ركبة، والظهر محايد."
+   ],
+   [
+    "Take a deep breath and brace the trunk before moving.",
+    "Push the floor away and drag the bar close to the shin.",
+    "Extend hips and knees together, keeping the bar close.",
+    "Lower on the same path: hips back, then knees, spine neutral."
+   ],
+   [
+    "شهيق عميق قبل الرفع، وزفير بعد ما البار يرجع الأرض.",
+    "متكتمش نفسك وانت بتحاول تكرار تاني."
+   ],
+   [
+    "Deep inhale before the lift, exhale after the bar is back down.",
+    "Do not hold your breath between reps."
+   ],
+   [
+    "تقويس الظهر لتحت أو تدويره.",
+    "البار بعيد عن الجسم.",
+    "الرفع بالظهر مش بالرجل والورك.",
+    "وزن أكبر من اللي تقدر تحافظ بيه على المسار."
+   ],
+   [
+    "Rounding or twisting the lower back.",
+    "Letting the bar drift away from the body.",
+    "Lifting with the back instead of legs and hips.",
+    "Weight heavier than you can keep on path."
+   ],
+   [
+    "ده تمرين متقدم: اتعلمه ببار فاضي أو بمدرب.",
+    "متعملهوش لو عندك مشكلة في أسفل الظهر أو الركبة.",
+    "استخدم قوائم أمان أو منصة مناسبة."
+   ],
+   [
+    "An advanced lift: learn it with an empty bar or a coach.",
+    "Do not do it with low-back or knee problems.",
+    "Use safety pins or a proper platform."
+   ],
+   [
+    "رفعة رومانية بدمبل",
+    "رفع من صناديق",
+    "سحب أرضي"
+   ],
+   [
+    "Romanian deadlift",
+    "Rack pull",
+    "Cable pull-through"
+   ],
+   [
+    "ابدأ بالرفعة الرومانية بوزن خفيف.",
+    "اتعلم الهينج (ميل الورك) قبل البار."
+   ],
+   [
+    "Start with a light Romanian deadlift.",
+    "Learn the hip hinge before loading a bar."
+   ],
+   [
+    "أوتار الركبة",
+    "الجلوتس",
+    "أسفل الظهر",
+    "الفخد الخلفي"
+   ],
+   [
+    "Hamstrings",
+    "Glutes",
+    "Lower back",
+    "Traps"
+   ],
+   "3 × 5",
+   180,
+   true
+  ],
+  [
+   "shoulder-press",
+   "ضغط الكتف بالبار",
+   "Barbell Shoulder Press",
+   "shoulders",
+   "barbell",
+   "gym",
+   "intermediate",
+   "دفع البار فوق الراس وانت واقف أو قاعد، لبناء قوة الكتف.",
+   "Press the bar overhead from a standing or seated position to build shoulder strength.",
+   [
+    "البار في مستوى أعلى الصدر، والقبضة أوسع من الكتف شوية.",
+    "القدمين بعرض الكتف، والبطن مشدود."
+   ],
+   [
+    "Bar at upper-chest height, grip slightly wider than shoulders.",
+    "Feet hip-width, core braced."
+   ],
+   [
+    "اسحب لوح الكتف لتحت والصدر مرفوع.",
+    "ادفع البار لفوق لحد ما الدراعين يقربوا من الفرد.",
+    "خلّي راسك يتحرك لورا شوية وانت بتعدي البار.",
+    "انزل البار بتحكم لمستوى الذقن أو أعلى الصدر."
+   ],
+   [
+    "Shoulder blades down, chest up.",
+    "Press the bar up until the arms are nearly straight.",
+    "Move your head back slightly as the bar passes.",
+    "Lower under control to chin or upper-chest level."
+   ],
+   [
+    "شهيق في النزول، زفير في الدفع.",
+    "نفس مشدود ومتوازي."
+   ],
+   [
+    "Inhale down, exhale as you press.",
+    "Keep the breath braced and even."
+   ],
+   [
+    "تقويس أسفل الظهر لتفادي المجهود.",
+    "دفع البار قدام الجسم بدل فوق.",
+    "وزن كبير بدون تحكم في النزول."
+   ],
+   [
+    "Arching the low back to avoid the effort.",
+    "Pressing the bar forward instead of overhead.",
+    "Too much weight to control the descent."
+   ],
+   [
+    "لو عندك ألم في الكتف، جرّب قبضة أضيق أو دمبل.",
+    "ابدأ ببار فاضي لتعلم المسار."
+   ],
+   [
+    "With shoulder pain, try a narrower grip or dumbbells.",
+    "Start with an empty bar to learn the path."
+   ],
+   [
+    "ضغط كتف بدمبل",
+    "ضغط كتف بجهاز",
+    "ضغط كتف قاعد"
+   ],
+   [
+    "Dumbbell shoulder press",
+    "Machine shoulder press",
+    "Seated press"
+   ],
+   [
+    "استخدم دمبل أخف ومدى أقصر.",
+    "3×8 بوزن خفيف."
+   ],
+   [
+    "Use lighter dumbbells and a shorter range.",
+    "3×8 light."
+   ],
+   [
+    "الكتف الأمامي",
+    "الكتف الجانبي",
+    "الترايسبس"
+   ],
+   [
+    "Front delts",
+    "Side delts",
+    "Triceps"
+   ],
+   "3 × 8-10",
+   90,
+   false
+  ],
+  [
+   "lateral-raises",
+   "رفرفة جانبية",
+   "Lateral Raises",
+   "shoulders",
+   "dumbbell",
+   "both",
+   "beginner",
+   "رفع الدمبل للجنب لحد مستوى الكتف لتقوية الكتف الجانبي.",
+   "Raise the dumbbells out to the side to shoulder height for the side delts.",
+   [
+    "قف والدمبل في اليدين على الجنب، الكوع مثني خفيف.",
+    "الجسم مستقيم بدون تمايل."
+   ],
+   [
+    "Stand with dumbbells at your sides, slight elbow bend.",
+    "Body upright, no swinging."
+   ],
+   [
+    "ارفع الدمبل للجنب لحد مستوى الكتف بالظبط.",
+    "خلّي الكوع أعلى شوية من الرسغ زي ما بتحرك كوباية.",
+    "انزل ببطء في نفس المسار.",
+    "متستخدمش تمايل الجسم للرفع."
+   ],
+   [
+    "Raise out to the side exactly to shoulder level.",
+    "Lead slightly with the elbow, as if pouring a jug.",
+    "Lower slowly on the same path.",
+    "Do not swing the body to lift."
+   ],
+   [
+    "زفير في الرفع، شهيق في النزول.",
+    "نفس هادي، متحبسش نفسك."
+   ],
+   [
+    "Exhale as you raise, inhale as you lower.",
+    "Calm breath; do not hold it."
+   ],
+   [
+    "وزن ثقيل بيخليك تتمايل.",
+    "الرفع فوق مستوى الكتف.",
+    "شد الرقبة لتحت."
+   ],
+   [
+    "Weight so heavy you swing.",
+    "Raising above shoulder level.",
+    "Shrugging the neck down into the shoulders."
+   ],
+   [
+    "الوزن الخفيف أهم من الوزن هنا.",
+    "قلّل المدى لو حسّيت شد في الكتف."
+   ],
+   [
+    "Light weight matters more here than load.",
+    "Shorten the range if the shoulder pinches."
+   ],
+   [
+    "رفرفة كابل",
+    "رفرفة بجهاز",
+    "رفع جانبي قاعد"
+   ],
+   [
+    "Cable lateral raise",
+    "Machine lateral raise",
+    "Seated lateral raise"
+   ],
+   [
+    "ابدأ بدمبل 2-3 كجم.",
+    "اعملها قاعد لدعم الجسم."
+   ],
+   [
+    "Start with 2-3 kg dumbbells.",
+    "Do them seated to stop the swing."
+   ],
+   [
+    "الكتف الجانبي",
+    "الفخد العلوي"
+   ],
+   [
+    "Side delts",
+    "Upper traps"
+   ],
+   "3 × 12-15",
+   60,
+   true
+  ],
+  [
+   "front-raises",
+   "رفرفة أمامية",
+   "Front Raises",
+   "shoulders",
+   "dumbbell",
+   "both",
+   "beginner",
+   "رفع الدمبل لقدام لحد مستوى الكتف، للكتف الأمامي.",
+   "Raise the dumbbells forward to shoulder height for the front delts.",
+   [
+    "قف والدمبل قدام الفخد، القبضة في مواجهة الجسم.",
+    "الكوع مثني خفيف ثابت."
+   ],
+   [
+    "Stand with dumbbells in front of the thighs, palms facing you.",
+    "Slight fixed elbow bend."
+   ],
+   [
+    "ارفع دمبل واحد لقدام لحد مستوى الكفت.",
+    "اثبت لحظة وانزل ببطء.",
+    "بدّل اليد، أو ارفع الاثنين مع بعض.",
+    "متستخدمش تمايل الجسم."
+   ],
+   [
+    "Raise one dumbbell forward to shoulder height.",
+    "Pause and lower slowly.",
+    "Alternate arms, or raise both together.",
+    "Do not use body swing."
+   ],
+   [
+    "زفير في الرفع، شهيق في النزول.",
+    "نفس منتظم."
+   ],
+   [
+    "Exhale up, inhale down.",
+    "Keep it steady."
+   ],
+   [
+    "الرفع فوق مستوى الكتف.",
+    "التمايل بالجسم.",
+    "تقويس الظهر لتحمل الوزن."
+   ],
+   [
+    "Raising above shoulder height.",
+    "Swinging the body.",
+    "Arching the back to carry the weight."
+   ],
+   [
+    "وزن خفيف 2-5 كجم.",
+    "لو حسّيت شد في مقدمة الكتف قلّل المدى."
+   ],
+   [
+    "Light, 2-5 kg.",
+    "Shorten the range if the front of the shoulder pinches."
+   ],
+   [
+    "رفرفة كابل أمامية",
+    "ضغط كتف",
+    "رفرفة جانبية"
+   ],
+   [
+    "Cable front raise",
+    "Shoulder press",
+    "Lateral raise"
+   ],
+   [
+    "وزن أخف ومدى أقصر.",
+    "اعملها بالتبديل بدل الاثنين مع بعض."
+   ],
+   [
+    "Lighter weight and a shorter range.",
+    "Alternate arms instead of both together."
+   ],
+   [
+    "الكتف الأمامي",
+    "أعلى الصدر"
+   ],
+   [
+    "Front delts",
+    "Upper chest"
+   ],
+   "3 × 12",
+   60,
+   false
+  ],
+  [
+   "reverse-fly",
+   "رفرفة خلفية",
+   "Reverse Fly",
+   "shoulders",
+   "dumbbell",
+   "both",
+   "beginner",
+   "فرد الدراعين للجنب وانت مائل لقدام، لعضلة الكتف الخلفية وأعلى الظهر.",
+   "Open the arms out while hinged forward, for the rear delts and upper back.",
+   [
+    "ميل بالجسم لقدام حوالين 45 درجة، والظهر مستقيم.",
+    "الدمبل تحت الصدر والكوع مثني خفيف."
+   ],
+   [
+    "Hinge forward about 45 degrees with a straight back.",
+    "Dumbbells below the chest, slight elbow bend."
+   ],
+   [
+    "افتح الدراعين للجنب لحد مستوى الكتف.",
+    "اضغط لوح الكتف مع بعض في النهاية.",
+    "انزل ببطء بدون ما تسيب الشد.",
+    "الراس في خط مع العمود الفقري."
+   ],
+   [
+    "Open the arms out to shoulder level.",
+    "Squeeze the shoulder blades at the end.",
+    "Lower slowly without losing tension.",
+    "Keep the head in line with the spine."
+   ],
+   [
+    "زفير في الفتح، شهيق في الرجوع.",
+    "نفس هادي وثابت."
+   ],
+   [
+    "Exhale as you open, inhale on the return.",
+    "Calm, steady breath."
+   ],
+   [
+    "تقويس الظهر وانت مائل.",
+    "الرفع بسرعة مع تمايل.",
+    "مدى أكبر من مستوى الكتف."
+   ],
+   [
+    "Rounding the back in the hinge.",
+    "Fast reps with swinging.",
+    "Going past shoulder level."
+   ],
+   [
+    "الوزن خفيف جدا (2-5 كجم).",
+    "لو عندك ألم أسفل الظهر، اتعملها وانت قاعد على بنش مائل."
+   ],
+   [
+    "Very light (2-5 kg).",
+    "With low-back pain, do it seated on an incline bench."
+   ],
+   [
+    "كابل",
+    "جهاز",
+    "سحب أرضي"
+   ],
+   [
+    "Cable rear delt fly",
+    "Machine reverse fly",
+    "Seated row"
+   ],
+   [
+    "وزن أخف.",
+    "اعملها بجهاز لو الظهر بيتعب."
+   ],
+   [
+    "Lighter weight.",
+    "Use a machine if your back tires."
+   ],
+   [
+    "الكتف الخلفي",
+    "أعلى الظهر"
+   ],
+   [
+    "Rear delts",
+    "Upper back"
+   ],
+   "3 × 12-15",
+   60,
+   false
+  ],
+  [
+   "biceps-curl",
+   "مرجحة البايسبس",
+   "Biceps Curl",
+   "arms",
+   "dumbbell",
+   "both",
+   "beginner",
+   "ثني الكوع بالدمبل لتقوية البايسبس، مع تثبيت الكوع جانب الجسم.",
+   "Curl the dumbbell by bending the elbow, keeping the elbow pinned to your side.",
+   [
+    "قف والدمبل على الجنب، الكف لقدام.",
+    "الكوع ملاصق للجسم."
+   ],
+   [
+    "Stand with dumbbells at your sides, palms forward.",
+    "Elbows pinned to the body."
+   ],
+   [
+    "اثني الكوع وارفع الدمبل لحد ما يقرب من الكتف.",
+    "اضغط البايسبس لحظة في الأعلى.",
+    "انزل ببطء لحد الفرد الكامل.",
+    "متخليش الكوع يتحرك لقدام."
+   ],
+   [
+    "Bend the elbow and curl the dumbbell toward the shoulder.",
+    "Squeeze the biceps at the top.",
+    "Lower slowly to full extension.",
+    "Do not let the elbow drift forward."
+   ],
+   [
+    "زفير في الرفع، شهيق في النزول.",
+    "متكتمش نفسك."
+   ],
+   [
+    "Exhale up, inhale down.",
+    "Do not hold your breath."
+   ],
+   [
+    "تمايل الجسم لرفع وزن أكبر.",
+    "تحريك الكوع لقدام.",
+    "مدى نصفي."
+   ],
+   [
+    "Swinging the body to lift more.",
+    "Letting the elbow travel forward.",
+    "Half reps."
+   ],
+   [
+    "التحكم أهم من الوزن.",
+    "لو حسّيت ألم في الكوع، قلّل الوزن أو المدى."
+   ],
+   [
+    "Control matters more than load.",
+    "With elbow pain, reduce weight or range."
+   ],
+   [
+    "كابل",
+    "بار",
+    "مطرقة"
+   ],
+   [
+    "Cable curl",
+    "Barbell curl",
+    "Hammer curl"
+   ],
+   [
+    "وزن أخف ومدى كامل.",
+    "اعملها وانت قاعد لتثبيت الجسم."
+   ],
+   [
+    "Lighter weight, full range.",
+    "Do them seated to stop swinging."
+   ],
+   [
+    "البايسبس",
+    "الساعد"
+   ],
+   [
+    "Biceps",
+    "Forearms"
+   ],
+   "3 × 10-12",
+   60,
+   false
+  ],
+  [
+   "hammer-curl",
+   "مرجحة المطرقة",
+   "Hammer Curl",
+   "arms",
+   "dumbbell",
+   "both",
+   "beginner",
+   "ثني الكوع بقبضة محايدة (زي المطرقة)، بيشتغل على البايسبس والساعد.",
+   "A curl with a neutral grip, like holding a hammer, working biceps and forearm.",
+   [
+    "قف والدمبل على الجنب والقبضة محايدة (الكف في مواجهة الجسم).",
+    "الكوع ملاصق للجسم."
+   ],
+   [
+    "Stand with dumbbells at your sides, neutral grip.",
+    "Elbows pinned to the body."
+   ],
+   [
+    "ارفع الدمبل لفوق مع الحفاظ على القبضة المحايدة.",
+    "انزل ببطء لفرد كامل.",
+    "متلفّش الرسغ.",
+    "بدّل اليدين أو ارفع الاثنين."
+   ],
+   [
+    "Curl up keeping the neutral grip.",
+    "Lower slowly to full extension.",
+    "Do not rotate the wrist.",
+    "Alternate arms or lift both."
+   ],
+   [
+    "زفير في الرفع، شهيق في النزول.",
+    "نفس منتظم."
+   ],
+   [
+    "Exhale up, inhale down.",
+    "Steady breath."
+   ],
+   [
+    "تمايل الجسم.",
+    "تحريك الكوع.",
+    "قبضة مش محايدة في النص."
+   ],
+   [
+    "Body swing.",
+    "Elbow drifting.",
+    "Grip drifting away from neutral."
+   ],
+   [
+    "وزن متوسط وتحكم كامل.",
+    "لو الكوع بيتضايق، قلّل الوزن."
+   ],
+   [
+    "Moderate weight with full control.",
+    "If the elbow complains, reduce weight."
+   ],
+   [
+    "مرجحة البايسبس",
+    "كابل",
+    "بار"
+   ],
+   [
+    "Biceps curl",
+    "Cable curl",
+    "Barbell curl"
+   ],
+   [
+    "وزن أخف.",
+    "اعملها بالتبديل."
+   ],
+   [
+    "Lighter weight.",
+    "Alternate arms."
+   ],
+   [
+    "البايسبس",
+    "الساعد",
+    "العضلة العضدية"
+   ],
+   [
+    "Biceps",
+    "Forearms",
+    "Brachialis"
+   ],
+   "3 × 10-12",
+   60,
+   false
+  ],
+  [
+   "triceps-pushdown",
+   "دفع الترايسبس بالكابل",
+   "Triceps Pushdown",
+   "arms",
+   "cable",
+   "gym",
+   "beginner",
+   "فرد الكوع لتحت بالكابل لتقوية الترايسبس، والكوع ثابت جانب الجسم.",
+   "Extend the elbow downward on a cable to train the triceps with the elbow fixed at your side.",
+   [
+    "اضبط البكرة فوق، وامسك البار أو الحبل.",
+    "قف قريب من الآلة والكوع ملاصق للجسم."
+   ],
+   [
+    "Set the pulley high and take the bar or rope.",
+    "Stand close, elbows pinned to your sides."
+   ],
+   [
+    "افرد الكوع لتحت لحد ما الدراع يبقى مستقيم.",
+    "اضغط الترايسبس لحظة.",
+    "ارجع ببطء لحد زاوية 90 درجة في الكوع.",
+    "متخليش الكوع يتحرك لقدام أو للجنب."
+   ],
+   [
+    "Extend the elbow down until the arm is straight.",
+    "Squeeze the triceps briefly.",
+    "Return slowly to about a 90-degree elbow angle.",
+    "Keep the elbow from drifting forward or out."
+   ],
+   [
+    "زفير في الدفع، شهيق في الرجوع.",
+    "نفس ثابت."
+   ],
+   [
+    "Exhale on the push, inhale on the return.",
+    "Steady breath."
+   ],
+   [
+    "استخدام الجسم للضغط.",
+    "فتح الكوع للجنب.",
+    "مدى قصير جدا."
+   ],
+   [
+    "Leaning the body weight onto the bar.",
+    "Flaring the elbows out.",
+    "Very short range."
+   ],
+   [
+    "وزن يسمح بـ 12 تكرار بتحكم.",
+    "لو الكوع بيطقطق، جرّب الحبل بدل البار."
+   ],
+   [
+    "Use a weight that allows 12 controlled reps.",
+    "If the elbow clicks, try the rope instead of the bar."
+   ],
+   [
+    "دفع بدمبل",
+    "ضغط قريب",
+    "فرد فوق الراس"
+   ],
+   [
+    "Dumbbell kickback",
+    "Close-grip press",
+    "Overhead extension"
+   ],
+   [
+    "وزن أخف.",
+    "استخدم الحبل."
+   ],
+   [
+    "Lighter weight.",
+    "Use the rope."
+   ],
+   [
+    "الترايسبس"
+   ],
+   [
+    "Triceps"
+   ],
+   "3 × 12-15",
+   60,
+   false
+  ],
+  [
+   "triceps-extension",
+   "فرد الترايسبس فوق الراس",
+   "Overhead Triceps Extension",
+   "arms",
+   "dumbbell",
+   "both",
+   "intermediate",
+   "فرد الكوع فوق الراس بدمبل، بيمدّ الترايسبس في أطول وضع.",
+   "Extend the elbow overhead with a dumbbell, stretching the triceps in its longest position.",
+   [
+    "امسك دمبل واحد بالاتنين فوق الراس، والدراعين ممدودين.",
+    "الكوع قريب من الراس والجسم مستقيم."
+   ],
+   [
+    "Hold one dumbbell with both hands overhead, arms straight.",
+    "Elbows close to the head, body upright."
+   ],
+   [
+    "اثني الكوع وانزل الدمبل ورا الراس بتحكم.",
+    "ارجع افرد الكوع بدون ما تحركه للجنب.",
+    "ثبّت البطن ومتخليش الظهر يتقوس.",
+    "اعمل التكرارات بنفس المسار."
+   ],
+   [
+    "Bend the elbow and lower the dumbbell behind the head under control.",
+    "Extend the elbow again without letting it flare.",
+    "Brace the abs and keep the back from arching.",
+    "Keep the same path on every rep."
+   ],
+   [
+    "شهيق في النزول، زفير في الفرد.",
+    "نفس ثابت ومتوازي."
+   ],
+   [
+    "Inhale down, exhale as you extend.",
+    "Steady, even breath."
+   ],
+   [
+    "فتح الكوع للجنب.",
+    "تقويس الظهر.",
+    "وزن كبير بيمنع التحكم."
+   ],
+   [
+    "Elbows flaring out.",
+    "Arching the back.",
+    "Too much weight to control."
+   ],
+   [
+    "ابدأ بدمبل خفيف.",
+    "لو الكتف بيتضايق في الوضع ده، استخدم الكابل."
+   ],
+   [
+    "Start with a light dumbbell.",
+    "If the shoulder dislikes the position, use the cable version."
+   ],
+   [
+    "دفع كابل",
+    "فرد بدمبل ممدد",
+    "ضغط قريب"
+   ],
+   [
+    "Cable pushdown",
+    "Lying extension",
+    "Close-grip press"
+   ],
+   [
+    "دمبل أخف أو كابل.",
+    "اعملها وانت قاعد بدعم الظهر."
+   ],
+   [
+    "Lighter dumbbell or cable.",
+    "Do it seated with back support."
+   ],
+   [
+    "الترايسبس"
+   ],
+   [
+    "Triceps"
+   ],
+   "3 × 10-12",
+   60,
+   false
+  ],
+  [
+   "squats",
+   "القرفصاء بالبار",
+   "Barbell Back Squat",
+   "legs",
+   "barbell",
+   "gym",
+   "intermediate",
+   "أهم تمرين للرجل: البار على الظهر والنزول بالقرفصاء والصعود.",
+   "The main leg lift: bar on the upper back, squat down and drive up.",
+   [
+    "البار على أعلى الظهر (مش على الرقبة)، والقدمين بعرض الكتف.",
+    "الصدر مرفوع والبطن مشدود."
+   ],
+   [
+    "Bar on the upper back, not the neck; feet shoulder-width.",
+    "Chest up and core braced."
+   ],
+   [
+    "خُد نفس وثبّت البطن.",
+    "انزل بالورك والركبة مع بعض لحد ما الفخد يقرب من الموازي.",
+    "الركبة في اتجاه الصوابع، والكعب ثابت على الأرض.",
+    "ادفع الأرض واطلع لفوق بدون ما الورك يسبق الكتف."
+   ],
+   [
+    "Take a breath and brace the trunk.",
+    "Sit down with hips and knees together until the thigh nears parallel.",
+    "Knees track over the toes, heels stay down.",
+    "Drive the floor away and stand without the hips shooting up first."
+   ],
+   [
+    "شهيق قبل النزول، وزفير وانت طالع.",
+    "ثبّت النفس في التكرار الثقيل لثانية."
+   ],
+   [
+    "Inhale before descending, exhale as you stand.",
+    "A short brace on a heavy rep is fine."
+   ],
+   [
+    "الركبة بتدخل للداخل.",
+    "رفع الكعب عن الأرض.",
+    "انحناء الظهر لقدام.",
+    "نزول أعمق من مرونتك."
+   ],
+   [
+    "Knees collapsing inward.",
+    "Heels lifting off the floor.",
+    "Rounding the chest forward.",
+    "Going deeper than your mobility allows."
+   ],
+   [
+    "استخدم قوائم أمان أو مساعد.",
+    "ابدأ ببار فاضي أو جوبليت سكوات.",
+    "لو عندك ألم في الركبة أو الظهر، راجع مختص."
+   ],
+   [
+    "Use safety pins or a spotter.",
+    "Start with an empty bar or a goblet squat.",
+    "With knee or back pain, see a professional."
+   ],
+   [
+    "قرفصاء جوبليت",
+    "قرفصاء بجهاز",
+    "سكوات بوزن الجسم"
+   ],
+   [
+    "Goblet squat",
+    "Leg press",
+    "Bodyweight squat"
+   ],
+   [
+    "ابدأ بسكوات بوزن الجسم 3×12.",
+    "بعدها جوبليت بدمبل."
+   ],
+   [
+    "Start with bodyweight squats 3×12.",
+    "Then a goblet squat with one dumbbell."
+   ],
+   [
+    "الفخد الأمامي",
+    "الجلوتس",
+    "أوتار الركبة"
+   ],
+   [
+    "Quads",
+    "Glutes",
+    "Hamstrings"
+   ],
+   "3 × 8-10",
+   120,
+   true
+  ],
+  [
+   "lunges",
+   "الطعن (لانجز)",
+   "Lunges",
+   "legs",
+   "dumbbell",
+   "both",
+   "beginner",
+   "خطوة لقدام ونزول بالركبة الخلفية، لتقوية الرجل والتوازن.",
+   "Step forward and lower the back knee, building leg strength and balance.",
+   [
+    "قف مستقيم والدمبل على الجنب (أو بدون وزن).",
+    "مسافة الخطوة هتحددها اول تجربة."
+   ],
+   [
+    "Stand tall with dumbbells at your sides, or none.",
+    "Find your step distance on the first rep."
+   ],
+   [
+    "خطوة لقدام بمسافة مريحة.",
+    "انزل بالركبة الخلفية ناحية الأرض والركبة الأمامية فوق الكعب.",
+    "ادفع بالرجل الأمامية وارجع لوضع الوقوف.",
+    "بدّل الرجل وكرّر."
+   ],
+   [
+    "Step forward a comfortable distance.",
+    "Lower the back knee toward the floor, front knee over the heel.",
+    "Push through the front leg back to standing.",
+    "Switch legs and repeat."
+   ],
+   [
+    "شهيق في النزول، زفير في الصعود.",
+    "نفس منتظم."
+   ],
+   [
+    "Inhale down, exhale up.",
+    "Steady breath."
+   ],
+   [
+    "الخطوة قصيرة جدا (الركبة تسبق الصوابع).",
+    "الميل بالجسم لقدام.",
+    "عدم التحكم في النزول."
+   ],
+   [
+    "Step too short, knee travelling past the toes.",
+    "Leaning the torso forward.",
+    "Dropping into the rep without control."
+   ],
+   [
+    "لو التوازن ضعيف، امسك حاجة بيدك.",
+    "ابدأ بدون أوزان."
+   ],
+   [
+    "If balance is poor, hold something with one hand.",
+    "Start with no weight."
+   ],
+   [
+    "طعن ثابت",
+    "سكوات",
+    "خطوة على درجة"
+   ],
+   [
+    "Split squat",
+    "Squat",
+    "Step-up"
+   ],
+   [
+    "امسك كرسي للتوازن.",
+    "مدى أقصر وبدون وزن."
+   ],
+   [
+    "Hold a chair for balance.",
+    "Shorter range with no weight."
+   ],
+   [
+    "الفخد الأمامي",
+    "الجلوتس",
+    "أوتار الركبة"
+   ],
+   [
+    "Quads",
+    "Glutes",
+    "Hamstrings"
+   ],
+   "3 × 10 لكل رجل",
+   75,
+   false
+  ],
+  [
+   "leg-press",
+   "دفع الرجل بالجهاز",
+   "Leg Press",
+   "legs",
+   "machine",
+   "gym",
+   "beginner",
+   "دفع الوزن بالرجلين وانت قاعد، بديل آمن نسبيًا للسكوات.",
+   "Press the weight away with both legs from a seated position: a relatively safe squat alternative.",
+   [
+    "اضبط المقعد بحيث أسفل ظهرك مدعوم بالكامل.",
+    "القدمين بعرض الكتف على المنصة."
+   ],
+   [
+    "Set the seat so your lower back is fully supported.",
+    "Feet shoulder-width on the platform."
+   ],
+   [
+    "فك الأمان وابدأ بثني الركبة للنزول بتحكم.",
+    "انزل لحد زاوية 90 درجة أو مرونتك، بدون ما الأرداف ترفع.",
+    "ادفع المنصة لفوق بدون قفل الركبة بعنف.",
+    "رجّع الأمان بعد آخر تكرار."
+   ],
+   [
+    "Release the safeties and bend the knees under control.",
+    "Descend to about 90 degrees or your mobility, without the hips rolling up.",
+    "Press away without slamming the knees into lockout.",
+    "Re-engage the safeties after the last rep."
+   ],
+   [
+    "زفير في الدفع، شهيق في النزول.",
+    "نفس ثابت."
+   ],
+   [
+    "Exhale on the press, inhale on the descent.",
+    "Steady breath."
+   ],
+   [
+    "نزول أعمق من مرونتك (الأرداف ترفع).",
+    "قفل الركبة بعنف.",
+    "القدمين قريبين جدا أو بعيدين جدا."
+   ],
+   [
+    "Descending deeper than your mobility, hips rolling up.",
+    "Snapping the knees into lockout.",
+    "Feet too close together or too wide."
+   ],
+   [
+    "ابدأ بوزن خفيف واتعلم الأمان.",
+    "متستخدمش مدى كامل لو عندك ألم في الركبة."
+   ],
+   [
+    "Start light and learn the safeties.",
+    "Skip the full range with knee pain."
+   ],
+   [
+    "سكوات",
+    "طعن",
+    "دفع رجل واحدة"
+   ],
+   [
+    "Squat",
+    "Lunge",
+    "Single-leg press"
+   ],
+   [
+    "وزن أخف ومدى أقصر.",
+    "استخدم رجل واحدة بوزن خفيف."
+   ],
+   [
+    "Lighter weight and shorter range.",
+    "Single leg with light load."
+   ],
+   [
+    "الفخد الأمامي",
+    "الجلوتس",
+    "الفخد الخلفي"
+   ],
+   [
+    "Quads",
+    "Glutes",
+    "Hamstrings"
+   ],
+   "3 × 10-12",
+   90,
+   false
+  ],
+  [
+   "leg-curl",
+   "ثني الرجل بالجهاز",
+   "Leg Curl",
+   "legs",
+   "machine",
+   "gym",
+   "beginner",
+   "ثني الركبة بالجهاز لتقوية أوتار الركبة، اللي بتدعم الركبة.",
+   "Bend the knee against resistance to train the hamstrings, which support the knee.",
+   [
+    "اضبط الجهاز بحيث محور الدوران في مستوى الركبة.",
+    "الوسادة فوق الكعب شوية."
+   ],
+   [
+    "Set the machine so the pivot lines up with the knee.",
+    "Pad just above the heels."
+   ],
+   [
+    "اثني الركبة بتحكم لحد ما توصل لأقصى انثناء.",
+    "اضغط لحظة.",
+    "ارجع ببطء بدون ما تسيب الوزن يقع.",
+    "حافظ على الحوض ثابت على المقعد."
+   ],
+   [
+    "Curl the knee under control to the end range.",
+    "Squeeze briefly.",
+    "Return slowly without letting the stack drop.",
+    "Keep the pelvis pinned to the pad."
+   ],
+   [
+    "زفير في الثني، شهيق في الرجوع.",
+    "نفس منتظم."
+   ],
+   [
+    "Exhale as you curl, inhale on the return.",
+    "Steady breath."
+   ],
+   [
+    "رفع الحوض لتحريك الوزن.",
+    "سرعة في الرجوع.",
+    "مدى قصير."
+   ],
+   [
+    "Hips lifting to move the weight.",
+    "Fast return phase.",
+    "Short range."
+   ],
+   [
+    "ابدأ بوزن خفيف.",
+    "لو عندك شد في وتر الركبة قلّل الوزن."
+   ],
+   [
+    "Start light.",
+    "With hamstring tightness, reduce the load."
+   ],
+   [
+    "رفعة رومانية",
+    "ثني بدمبل",
+    "ثني واقف"
+   ],
+   [
+    "Romanian deadlift",
+    "Dumbbell leg curl",
+    "Standing leg curl"
+   ],
+   [
+    "وزن أخف.",
+    "اعملها برجل واحدة."
+   ],
+   [
+    "Lighter weight.",
+    "Single leg."
+   ],
+   [
+    "أوتار الركبة",
+    "السمانة"
+   ],
+   [
+    "Hamstrings",
+    "Calves"
+   ],
+   "3 × 12",
+   60,
+   false
+  ],
+  [
+   "calf-raises",
+   "رفع السمانة",
+   "Calf Raises",
+   "legs",
+   "bodyweight",
+   "both",
+   "beginner",
+   "الوقوف على أطراف الصوابع ورفع الكعب، لتقوية السمانة والكاحل.",
+   "Rise onto the balls of your feet to strengthen the calves and ankles.",
+   [
+    "قف على حافة درجة أو على الأرض.",
+    "القدمان بعرض الحوض والجسم مستقيم."
+   ],
+   [
+    "Stand on a step edge or on the floor.",
+    "Feet hip-width, body upright."
+   ],
+   [
+    "ارفع الكعب لفوق لحد أقصى مدى.",
+    "اثبت لحظة في الأعلى.",
+    "انزل ببطء لحد ما تحس بتمدد في السمانة.",
+    "لو على درجة، انزل تحت مستوى الدرجة شوية."
+   ],
+   [
+    "Rise onto the toes as high as possible.",
+    "Pause at the top.",
+    "Lower slowly until you feel a calf stretch.",
+    "On a step, let the heel drop slightly below the step."
+   ],
+   [
+    "زفير في الرفع، شهيق في النزول.",
+    "نفس هادي."
+   ],
+   [
+    "Exhale up, inhale down.",
+    "Calm breath."
+   ],
+   [
+    "ارتداد سريع بدون تحكم.",
+    "مدى قصير جدا.",
+    "الاعتماد على التمايل."
+   ],
+   [
+    "Bouncing without control.",
+    "Very short range.",
+    "Relying on a swing."
+   ],
+   [
+    "اتعلم الحركة على الأرض الأول.",
+    "لو عندك ألم في وتر أخيل، قلّل المدى."
+   ],
+   [
+    "Learn it on the floor first.",
+    "With Achilles pain, shorten the range."
+   ],
+   [
+    "رفع بجهاز",
+    "رفع بدمبل",
+    "رفع برجل واحدة"
+   ],
+   [
+    "Machine calf raise",
+    "Dumbbell calf raise",
+    "Single-leg calf raise"
+   ],
+   [
+    "مدى كامل بدون وزن.",
+    "3×15 على الأرض."
+   ],
+   [
+    "Full range with no weight.",
+    "3×15 on the floor."
+   ],
+   [
+    "السمانة",
+    "الكاحل"
+   ],
+   [
+    "Calves",
+    "Ankles"
+   ],
+   "3 × 15",
+   45,
+   false
+  ],
+  [
+   "plank",
+   "تمرين البلانك",
+   "Plank",
+   "abs",
+   "bodyweight",
+   "both",
+   "beginner",
+   "ثبات الجسم على الكوع والقدمين في خط واحد، لتقوية البطن والظهر.",
+   "Hold the body in one line on forearms and toes to train the core and back.",
+   [
+    "الكوع تحت الكتف بالظبط، والساعد على الأرض.",
+    "الجسم في خط واحد من الراس لكعب القدم."
+   ],
+   [
+    "Elbows directly under the shoulders, forearms on the floor.",
+    "Body in one line from head to heels."
+   ],
+   [
+    "شد البطن والأرداف، ومتسيبش الوسط ينزل.",
+    "متكتمش نفسك، خُد نفس هادي.",
+    "اثبت للمدة المطلوبة، وبعدها ارتاح.",
+    "لو الوسط نزل، وقف المجموعة."
+   ],
+   [
+    "Brace the abs and glutes; do not let the hips sag.",
+    "Breathe calmly instead of holding your breath.",
+    "Hold for the target time, then rest.",
+    "End the set if the hips drop."
+   ],
+   [
+    "نفس عادي وهادي طول الثبات.",
+    "متحبسش النفس."
+   ],
+   [
+    "Normal, calm breathing throughout.",
+    "Do not hold your breath."
+   ],
+   [
+    "رفع الأرداف لفوق (زي خيمة).",
+    "نزول الوسط.",
+    "حبس النفس.",
+    "رفع الراس لفوق."
+   ],
+   [
+    "Hips lifted like a tent.",
+    "Sagging through the middle.",
+    "Holding the breath.",
+    "Cranking the head up."
+   ],
+   [
+    "مدة المجموعة تبدأ من 20 ثانية.",
+    "لو حسّيت ألم أسفل الظهر، وقف فورًا."
+   ],
+   [
+    "Start with 20-second holds.",
+    "Stop immediately with low-back pain."
+   ],
+   [
+    "بلانك جانبي",
+    "بلانك على الرُكب",
+    "ديد باج"
+   ],
+   [
+    "Side plank",
+    "Knee plank",
+    "Dead bug"
+   ],
+   [
+    "اعملها على الرُكب.",
+    "20 ثانية × 3."
+   ],
+   [
+    "Do it on the knees.",
+    "3 × 20 seconds."
+   ],
+   [
+    "البطن",
+    "أسفل الظهر",
+    "الكتف"
+   ],
+   [
+    "Core",
+    "Lower back",
+    "Shoulders"
+   ],
+   "3 × 30 ثانية",
+   45,
+   true
+  ],
+  [
+   "crunches",
+   "تمرين البطن (كرنش)",
+   "Crunches",
+   "abs",
+   "bodyweight",
+   "both",
+   "beginner",
+   "رفع أعلى الظهر عن الأرض بثني البطن، مش بسحب الرقبة.",
+   "Lift the upper back off the floor by curling the abs, not by pulling the neck.",
+   [
+    "نام على ضهرك والركبة مثنية والقدمين على الأرض.",
+    "الكفين على الصدر أو جانب الراس بدون شد."
+   ],
+   [
+    "Lie on your back, knees bent, feet on the floor.",
+    "Hands on the chest or beside the head without pulling."
+   ],
+   [
+    "ارفع أعلى الظهر عن الأرض بثني البطن.",
+    "حركة قصيرة ومنتظمة، مش رفع كامل للجسم.",
+    "انزل ببطء بدون ما تسيب البطن.",
+    "متشدّش الرقبة."
+   ],
+   [
+    "Lift the upper back off the floor by curling the abs.",
+    "Short, controlled range; no full sit-up.",
+    "Lower slowly without relaxing the abs completely.",
+    "Never pull on the neck."
+   ],
+   [
+    "زفير في الرفع، شهيق في النزول.",
+    "متكتمش نفسك."
+   ],
+   [
+    "Exhale as you curl up, inhale down.",
+    "Do not hold the breath."
+   ],
+   [
+    "سحب الرقبة بالكفين.",
+    "حركة سريعة بالزخم.",
+    "رفع الجسم كله (بقى سيت أب)."
+   ],
+   [
+    "Pulling the neck with the hands.",
+    "Fast reps using momentum.",
+    "Turning it into a full sit-up."
+   ],
+   [
+    "لو عندك ألم في الرقبة، حط لسان تحت الراس للدعم.",
+    "البطن بتتقوى بالتحكم مش بعدد كبير."
+   ],
+   [
+    "With neck pain, support the head with a rolled towel.",
+    "The core gets stronger through control, not big numbers."
+   ],
+   [
+    "ديد باج",
+    "بلانك",
+    "رفع رجل"
+   ],
+   [
+    "Dead bug",
+    "Plank",
+    "Leg raises"
+   ],
+   [
+    "مدى أقصر وعدد أقل.",
+    "3×10 بتحكم."
+   ],
+   [
+    "Shorter range, fewer reps.",
+    "3×10 with control."
+   ],
+   [
+    "البطن",
+    "أعلى البطن"
+   ],
+   [
+    "Core",
+    "Upper abs"
+   ],
+   "3 × 12-15",
+   45,
+   false
+  ],
+  [
+   "dead-bug",
+   "الديد باج",
+   "Dead Bug",
+   "abs",
+   "bodyweight",
+   "both",
+   "beginner",
+   "فرد اليد والرجل المعاكس وانت على ضهرك، لثبات الوسط بدون تحميل الظهر.",
+   "Extend the opposite arm and leg while on your back, training core stability without loading the spine.",
+   [
+    "نام على ضهرك، ارفع الرجلين بزاوية 90 والكوع لفوق.",
+    "أسفل ظهرك ملاصق للأرض."
+   ],
+   [
+    "Lie on your back, legs at 90 degrees, arms up.",
+    "Lower back pressed into the floor."
+   ],
+   [
+    "افرد يد واحدة ورا الراس وفرد الرجل المعاكسة ببطء.",
+    "خلّي أسفل ظهرك ملاصق للأرض طول الحركة.",
+    "ارجع للوضع الأول وبدّل.",
+    "لو الظهر اتقوس، قلّل المدى."
+   ],
+   [
+    "Slowly extend one arm behind the head and the opposite leg.",
+    "Keep the lower back on the floor throughout.",
+    "Return to the start and switch sides.",
+    "If the back arches, shorten the range."
+   ],
+   [
+    "زفير وانت بتفرد، شهيق وانت بترجع.",
+    "نفس هادي ومتحبسش."
+   ],
+   [
+    "Exhale as you extend, inhale as you return.",
+    "Calm breath, never held."
+   ],
+   [
+    "تقويس أسفل الظهر.",
+    "سرعة في الحركة.",
+    "حبس النفس."
+   ],
+   [
+    "Arching the lower back.",
+    "Rushing the movement.",
+    "Holding the breath."
+   ],
+   [
+    "ابدأ بمدى قصير.",
+    "لو حسّيت شد في الظهر وقف وقلّل المدى."
+   ],
+   [
+    "Start with a short range.",
+    "Stop and shorten it if the back complains."
+   ],
+   [
+    "بلانك",
+    "كرنش",
+    "رفع رجل"
+   ],
+   [
+    "Plank",
+    "Crunch",
+    "Leg raises"
+   ],
+   [
+    "مدى أقصر جدا.",
+    "حركة رجل واحدة بس."
+   ],
+   [
+    "Very short range.",
+    "One limb at a time."
+   ],
+   [
+    "البطن",
+    "أسفل البطن",
+    "أسفل الظهر"
+   ],
+   [
+    "Core",
+    "Lower abs",
+    "Lower back"
+   ],
+   "3 × 10 لكل جهة",
+   45,
+   false
+  ],
+  [
+   "leg-raises",
+   "رفع الرجلين",
+   "Leg Raises",
+   "abs",
+   "bodyweight",
+   "both",
+   "intermediate",
+   "رفع الرجلين الممدودين وانت على ضهرك، لأسفل البطن.",
+   "Raise straight legs while lying on your back, targeting the lower abs.",
+   [
+    "نام على ضهرك والكفين تحت الأرداف للدعم.",
+    "الرجلين ممدودين وأسفل ظهرك ملاصق للأرض."
+   ],
+   [
+    "Lie on your back with hands under the hips for support.",
+    "Legs straight, lower back pressed down."
+   ],
+   [
+    "ارفع الرجلين لفوق ببطء لحد 90 درجة.",
+    "انزل ببطء من غير ما أسفل ظهرك يتقوس.",
+    "لو الوسط بيتقوس، وقف النزول عند الزاوية اللي تقدر عليها.",
+    "متستخدمش زخم."
+   ],
+   [
+    "Raise the legs slowly to about 90 degrees.",
+    "Lower slowly without letting the lower back arch.",
+    "If the back arches, stop the descent at the angle you can hold.",
+    "No momentum."
+   ],
+   [
+    "زفير في الرفع، شهيق في النزول.",
+    "نفس ثابت."
+   ],
+   [
+    "Exhale up, inhale down.",
+    "Steady breath."
+   ],
+   [
+    "تقويس أسفل الظهر.",
+    "الاعتماد على الزخم.",
+    "رفع الراس والرقبة."
+   ],
+   [
+    "Arching the lower back.",
+    "Using momentum.",
+    "Lifting the head and neck."
+   ],
+   [
+    "ابدأ برجلين مثنية شوية.",
+    "لو الظهر بيتقوس، اعملها بثني الركبة."
+   ],
+   [
+    "Start with slightly bent knees.",
+    "If the back arches, keep the knees bent."
+   ],
+   [
+    "ديد باج",
+    "بلانك",
+    "رفع رجل قاعد"
+   ],
+   [
+    "Dead bug",
+    "Plank",
+    "Seated knee raise"
+   ],
+   [
+    "ثني الركبة 90 درجة.",
+    "مدى أقصر."
+   ],
+   [
+    "Keep knees at 90 degrees.",
+    "Shorter range."
+   ],
+   [
+    "أسفل البطن",
+    "البطن",
+    "أوتار الركبة"
+   ],
+   [
+    "Lower abs",
+    "Core",
+    "Hip flexors"
+   ],
+   "3 × 10-12",
+   45,
+   false
+  ],
+  [
+   "walking",
+   "المشي",
+   "Walking",
+   "cardio",
+   "cardio",
+   "both",
+   "beginner",
+   "أبسط وأأمن نشاط للقلب: مشي منتظم بمدة قابلة للزيادة تدريجيًا.",
+   "The simplest safe cardio: regular walking with a duration you build up gradually.",
+   [
+    "حذاء مريح ووضع جسم مستقيم.",
+    "ابدأ بمدة تقدر عليها (10-20 دقيقة)."
+   ],
+   [
+    "Comfortable shoes and upright posture.",
+    "Start with a duration you can manage, 10-20 minutes."
+   ],
+   [
+    "امشي بسرعة تسمحلك تتكلم بس مش تغني.",
+    "الدراعين بتتحرك طبيعي.",
+    "خلّي الخطوة منتظمة.",
+    "زوّد 5 دقايق كل أسبوع لو مرتاح."
+   ],
+   [
+    "Walk at a pace where you can talk but not sing.",
+    "Let the arms swing naturally.",
+    "Keep the stride even.",
+    "Add 5 minutes a week if comfortable."
+   ],
+   [
+    "نفس طبيعي، ولو حسّيت ضيق نفس قلّل السرعة.",
+    "متحاولش تكتم نفسك."
+   ],
+   [
+    "Normal breathing; slow down if you get breathless.",
+    "Do not try to restrict your breath."
+   ],
+   [
+    "الزيادة السريعة في المدة.",
+    "المشي على أسطح غير مستوية بسرعة.",
+    "تجاهل ألم الركبة أو القدم."
+   ],
+   [
+    "Ramping duration too fast.",
+    "Walking fast on uneven ground.",
+    "Ignoring knee or foot pain."
+   ],
+   [
+    "ابدأ 15 دقيقة ولو مشيت 3 مرات أسبوع كفاية.",
+    "لو عندك ألم في الصدر أو دوخة، وقف واطلب مساعدة."
+   ],
+   [
+    "Start with 15 minutes, three times a week is enough.",
+    "With chest pain or dizziness, stop and get help."
+   ],
+   [
+    "دراجة",
+    "سباحة",
+    "مشي سريع"
+   ],
+   [
+    "Cycling",
+    "Swimming",
+    "Brisk walking"
+   ],
+   [
+    "10 دقايق وزيادة تدريجية.",
+    "مشي داخل البيت لو الجو صعب."
+   ],
+   [
+    "10 minutes, building gradually.",
+    "Walk indoors if the weather is bad."
+   ],
+   [
+    "القلب والرئة",
+    "الرجل"
+   ],
+   [
+    "Heart & lungs",
+    "Legs"
+   ],
+   "20-40 دقيقة",
+   0,
+   true
+  ],
+  [
+   "running",
+   "الجري",
+   "Running",
+   "cardio",
+   "cardio",
+   "both",
+   "intermediate",
+   "جري خفيف لتحسين اللياقة وصحة القلب، مع زيادة تدريجية في المسافة.",
+   "Easy running to improve fitness and heart health, building distance gradually.",
+   [
+    "حذاء جري مناسب، وتسخين 5 دقايق مشي.",
+    "ابدأ بجري خفيف تقدر تتكلم فيه."
+   ],
+   [
+    "Proper running shoes and a 5-minute walking warm-up.",
+    "Start with an easy pace you can talk at."
+   ],
+   [
+    "جري خفيف 1-2 دقيقة ثم مشي 1-2 دقيقة (نظام الفترات).",
+    "حافظ على خطوة قصيرة ووقفة مستقيمة.",
+    "زوّد وقت الجري وقلّل المشي تدريجيًا مع الأسابيع.",
+    "انهِ بتمشي 5 دقايق تهدئة."
+   ],
+   [
+    "Run easy for 1-2 minutes, then walk 1-2 minutes (intervals).",
+    "Keep the stride short and posture upright.",
+    "Over weeks, increase running time and reduce walking.",
+    "Finish with a 5-minute walk to cool down."
+   ],
+   [
+    "نفس منتظم، تقدر تتكلم بجمل قصيرة.",
+    "لو مش قادر تتكلم، السرعة عالية."
+   ],
+   [
+    "Steady breathing; you should manage short sentences.",
+    "If you cannot talk, you are going too fast."
+   ],
+   [
+    "الزيادة السريعة في المسافة (أكتر من 10% أسبوعيًا).",
+    "الجري على أسفلت صلب كل يوم.",
+    "تجاهل ألم الركبة أو الوتر."
+   ],
+   [
+    "Increasing distance too fast, over 10% a week.",
+    "Running on hard surfaces daily.",
+    "Ignoring knee or tendon pain."
+   ],
+   [
+    "لو مبتدئ، ابدأ بالمشي والجري بالتبديل.",
+    "لو عندك ألم في الصدر أو الربو غير مستقر، راجع طبيب."
+   ],
+   [
+    "If new, alternate walking and running.",
+    "With chest pain or unstable asthma, see a doctor."
+   ],
+   [
+    "مشي سريع",
+    "دراجة",
+    "سباحة"
+   ],
+   [
+    "Brisk walking",
+    "Cycling",
+    "Swimming"
+   ],
+   [
+    "ابدأ بالمشي السريع أسبوعين.",
+    "جري 1 دقيقة/مشي 2 دقيقة × 8."
+   ],
+   [
+    "Two weeks of brisk walking first.",
+    "1 minute run / 2 minutes walk × 8."
+   ],
+   [
+    "القلب والرئة",
+    "الرجل",
+    "الجلوتس"
+   ],
+   [
+    "Heart & lungs",
+    "Legs",
+    "Glutes"
+   ],
+   "20-30 دقيقة",
+   0,
+   false
+  ],
+  [
+   "cycling",
+   "ركوب الدراجة",
+   "Cycling",
+   "cardio",
+   "cardio",
+   "both",
+   "beginner",
+   "دراجة ثابتة أو عادية، نشاط منخفض التأثير على المفاصل.",
+   "A stationary or outdoor bike: low-impact cardio for the joints.",
+   [
+    "اضبط ارتفاع المقعد بحيث الركبة تبقى شبه ممدودة في أسفل الحركة.",
+    "المقود في متناول اليد."
+   ],
+   [
+    "Set the saddle so the knee is nearly straight at the bottom of the stroke.",
+    "Handlebars within easy reach."
+   ],
+   [
+    "ابدأ بمقاومة خفيفة وسرعة منتظمة.",
+    "حافظ على ظهر محايد وكتف مسترخي.",
+    "خلّي الدورة منتظمة 70-90 لفة/دقيقة لو تقدر.",
+    "زوّد المقاومة أو الوقت تدريجيًا."
+   ],
+   [
+    "Start with light resistance at a steady cadence.",
+    "Keep the back neutral and shoulders relaxed.",
+    "Aim for a smooth 70-90 rpm if you can.",
+    "Increase resistance or time gradually."
+   ],
+   [
+    "نفس منتظم وتقدر تتكلم.",
+    "متكتمش نفسك."
+   ],
+   [
+    "Steady breathing; you should be able to talk.",
+    "Do not hold your breath."
+   ],
+   [
+    "مقعد منخفض جدا (بيحمّل الركبة).",
+    "مقاومة عالية جدا من البداية.",
+    "ظهور مقوّس لفترة طويلة."
+   ],
+   [
+    "Saddle too low, loading the knee.",
+    "Very high resistance from the start.",
+    "Long periods in an arched back position."
+   ],
+   [
+    "ابدأ 15-20 دقيقة بمقاومة خفيفة.",
+    "لو عندك ألم في الركبة، ارفع المقعد شوية."
+   ],
+   [
+    "Start 15-20 minutes at light resistance.",
+    "With knee pain, raise the saddle slightly."
+   ],
+   [
+    "مشي",
+    "سباحة",
+    "دراجة ثابتة"
+   ],
+   [
+    "Walking",
+    "Swimming",
+    "Stationary bike"
+   ],
+   [
+    "مقاومة خفيفة و15 دقيقة.",
+    "دراجة ثابتة لو الشارع مش آمن."
+   ],
+   [
+    "Light resistance, 15 minutes.",
+    "Use a stationary bike if the road is not safe."
+   ],
+   [
+    "القلب والرئة",
+    "الفخد الأمامي",
+    "السمانة"
+   ],
+   [
+    "Heart & lungs",
+    "Quads",
+    "Calves"
+   ],
+   "20-40 دقيقة",
+   0,
+   false
+  ],
+  [
+   "jump-rope",
+   "نط الحبل",
+   "Jump Rope",
+   "cardio",
+   "cardio",
+   "both",
+   "intermediate",
+   "نط الحبل بنبضات صغيرة، لتحسين اللياقة والتوافق.",
+   "Skipping with small bounces to build fitness and coordination.",
+   [
+    "حبل بطول مناسب: وانت واقف على نصه، المقبضين يوصلوا للإبط.",
+    "حذاء رياضي ومساحة كافية."
+   ],
+   [
+    "Rope length: standing on the middle, the handles reach your armpits.",
+    "Athletic shoes and enough space."
+   ],
+   [
+    "نطات صغيرة من الرسغ، والركبة مرنة خفيفة.",
+    "متنطش عالي، وخلّي الجسم مستقيم.",
+    "ابدأ 30 ثانية نط و30 ثانية راحة.",
+    "زوّد الوقت تدريجيًا."
+   ],
+   [
+    "Small bounces driven from the wrists, knees softly bent.",
+    "Do not jump high; keep the body upright.",
+    "Start with 30 seconds on, 30 seconds off.",
+    "Build the time gradually."
+   ],
+   [
+    "نفس منتظم، ولو اتقطع خُد راحة.",
+    "متكتمش نفسك."
+   ],
+   [
+    "Steady breathing; rest if it breaks.",
+    "Do not hold your breath."
+   ],
+   [
+    "نط عالي على الكعب.",
+    "زيادة الوقت بسرعة.",
+    "نط على أرض صلبة بدون حذاء."
+   ],
+   [
+    "Jumping high and landing on the heels.",
+    "Ramping time up too fast.",
+    "Skipping barefoot on hard floors."
+   ],
+   [
+    "لو عندك ألم في الركبة أو الكاحل، ابدأ بالمشي أو الدراجة.",
+    "ابدأ 30 ثانية × 4."
+   ],
+   [
+    "With knee or ankle pain, choose walking or cycling instead.",
+    "Start with 4 × 30 seconds."
+   ],
+   [
+    "دراجة",
+    "مشي سريع",
+    "هاي نيز"
+   ],
+   [
+    "Cycling",
+    "Brisk walking",
+    "High knees"
+   ],
+   [
+    "ابدأ 30 ثانية × 4 مجموعات.",
+    "لو عندك ألم في الركبة، قلّل الوقت."
+   ],
+   [
+    "Start with 4 × 30 seconds.",
+    "With knee pain, cut the time down."
+   ],
+   [
+    "القلب والرئة",
+    "السمانة",
+    "التوافق"
+   ],
+   [
+    "Heart & lungs",
+    "Calves",
+    "Coordination"
+   ],
+   "4-6 مجموعات × 30 ثانية",
+   30,
+   false
+  ],
+  [
+   "swimming",
+   "السباحة",
+   "Swimming",
+   "cardio",
+   "cardio",
+   "both",
+   "intermediate",
+   "سباحة حرة أو ظهر بمدة تدريجية، نشاط كامل الجسم بدون تحميل المفاصل.",
+   "Freestyle or backstroke with gradually increasing duration: full-body cardio with no joint load.",
+   [
+    "ابدأ في مسبح بعمق مناسب ومهارة سباحة كافية.",
+    "تسخين خارج الماء 5 دقايق."
+   ],
+   [
+    "Start in a pool with suitable depth and enough swimming skill.",
+    "Five minutes of dry warm-up."
+   ],
+   [
+    "ابدأ 4-6 طول راحة بينهم.",
+    "ركّز على نفس منتظم وزفير في الماء.",
+    "زوّد عدد الأطوال تدريجيًا.",
+    "انهِ بتمدد خفيف للكتف."
+   ],
+   [
+    "Start with 4-6 lengths with rests between.",
+    "Focus on steady breathing and exhaling into the water.",
+    "Add lengths gradually.",
+    "Finish with light shoulder stretching."
+   ],
+   [
+    "شهيق سريع من الجنب وزفير في الماء.",
+    "نفس منتظم ومرتبط بعدد الدورات."
+   ],
+   [
+    "Quick side inhale and exhale into the water.",
+    "Steady breath matched to stroke count."
+   ],
+   [
+    "السباحة لوحدك في مكان غير آمن.",
+    "الزيادة السريعة في المسافة.",
+    "تجاهل شد الكتف."
+   ],
+   [
+    "Swimming alone in an unsafe place.",
+    "Ramping distance too fast.",
+    "Ignoring shoulder tightness."
+   ],
+   [
+    "متعملهاش لوحدك في مياه مفتوحة.",
+    "لو عندك ألم في الكتف، قلّل المسافة وراجع مختص."
+   ],
+   [
+    "Do not swim alone in open water.",
+    "With shoulder pain, cut the distance and see a professional."
+   ],
+   [
+    "مشي",
+    "دراجة",
+    "تمارين مقاومة"
+   ],
+   [
+    "Walking",
+    "Cycling",
+    "Resistance training"
+   ],
+   [
+    "4 أطوال مع راحة.",
+    "استخدم لوح طفو للدعم."
+   ],
+   [
+    "4 lengths with rests.",
+    "Use a kickboard for support."
+   ],
+   [
+    "القلب والرئة",
+    "الظهر",
+    "الكتف"
+   ],
+   [
+    "Heart & lungs",
+    "Back",
+    "Shoulders"
+   ],
+   "20-30 دقيقة",
+   0,
+   false
+  ],
+  [
+   "glute-bridge",
+   "جسر الجلوتس",
+   "Glute Bridge",
+   "fullbody",
+   "bodyweight",
+   "home",
+   "beginner",
+   "رفع الحوض وانت على ضهرك لتقوية الجلوتس وأسفل الظهر، تمرين منزلي بدون أدوات.",
+   "Lift the hips while lying on your back to train glutes and lower back: a home move with no equipment.",
+   [
+    "نام على ضهرك والركبة مثنية والقدمين على الأرض بعرض الحوض.",
+    "الكفين على الجنب."
+   ],
+   [
+    "Lie on your back, knees bent, feet hip-width on the floor.",
+    "Arms by your sides."
+   ],
+   [
+    "ادفع الأرض بالكعب وارفع الحوض لفوق.",
+    "اضغط الجلوتس في الأعلى لحظة.",
+    "انزل ببطء بدون ما تسقط الحوض.",
+    "متخليش أسفل ظهرك يتقوس زيادة."
+   ],
+   [
+    "Push the floor with the heels and lift the hips.",
+    "Squeeze the glutes at the top.",
+    "Lower slowly without dropping the hips.",
+    "Do not over-arch the lower back."
+   ],
+   [
+    "زفير في الرفع، شهيق في النزول.",
+    "نفس هادي."
+   ],
+   [
+    "Exhale up, inhale down.",
+    "Calm breath."
+   ],
+   [
+    "تقويس أسفل الظهر في الأعلى.",
+    "الدفع بأطراف الصوابع بدل الكعب.",
+    "مدى كبير بسرعة."
+   ],
+   [
+    "Arching the low back at the top.",
+    "Pushing through the toes instead of the heels.",
+    "Fast, oversized range."
+   ],
+   [
+    "مدى مريح، والتركيز على ضغط الجلوتس.",
+    "لو حسّيت شد أسفل الظهر، قلّل الارتفاع."
+   ],
+   [
+    "Comfortable range; focus on the glute squeeze.",
+    "If the low back tightens, lower the height."
+   ],
+   [
+    "جسر برجل واحدة",
+    "سكوات",
+    "طعن"
+   ],
+   [
+    "Single-leg bridge",
+    "Squat",
+    "Lunge"
+   ],
+   [
+    "مدى أقصر.",
+    "3×12."
+   ],
+   [
+    "Shorter range.",
+    "3×12."
+   ],
+   [
+    "الجلوتس",
+    "أوتار الركبة",
+    "أسفل الظهر"
+   ],
+   [
+    "Glutes",
+    "Hamstrings",
+    "Lower back"
+   ],
+   "3 × 12-15",
+   45,
+   true
+  ],
+  [
+   "mountain-climbers",
+   "ماونتن كلايمبر",
+   "Mountain Climbers",
+   "fullbody",
+   "bodyweight",
+   "home",
+   "intermediate",
+   "جري في وضع البلانك، تمرين منزلي سريع للقلب والبطن.",
+   "Running in a plank position: a fast home move for the heart and core.",
+   [
+    "وضع البلانك على الكفين، والكوع تحت الكتف.",
+    "الجسم في خط واحد."
+   ],
+   [
+    "Plank on the hands, shoulders over the wrists.",
+    "Body in one line."
+   ],
+   [
+    "اسحب ركبة ناحية الصدر وارجعها، وبدّل بسرعة منتظمة.",
+    "حافظ على الحوض ثابت ومن غير ما يرفع.",
+    "ابدأ بسرعة معقولة تقدر تحافظ فيها على الوضع.",
+    "خُد راحة بين المجموعات."
+   ],
+   [
+    "Drive one knee toward the chest and switch at a steady pace.",
+    "Keep the hips level and low.",
+    "Start at a pace where you can hold the position.",
+    "Rest between sets."
+   ],
+   [
+    "نفس سريع بس منتظم، ولو اتقطع خُد راحة.",
+    "متحبسش النفس."
+   ],
+   [
+    "Fast but even breathing; rest if it breaks.",
+    "Do not hold your breath."
+   ],
+   [
+    "رفع الحوض لفوق.",
+    "سرعة تكسر الوضع.",
+    "الاعتماد على الكتف."
+   ],
+   [
+    "Hips riding up.",
+    "Speed that breaks the position.",
+    "Loading the shoulders instead of the core."
+   ],
+   [
+    "ابدأ بسرعة بطيئة.",
+    "لو حسّيت ألم في الرسغ، اعملها على الكوع."
+   ],
+   [
+    "Start slowly.",
+    "With wrist pain, do it on the forearms."
+   ],
+   [
+    "بلانك",
+    "هاي نيز",
+    "جري"
+   ],
+   [
+    "Plank",
+    "High knees",
+    "Running"
+   ],
+   [
+    "بطيء جدا ومدى قصير.",
+    "20 ثانية × 3."
+   ],
+   [
+    "Very slow, short range.",
+    "3 × 20 seconds."
+   ],
+   [
+    "البطن",
+    "القلب والرئة",
+    "الكتف"
+   ],
+   [
+    "Core",
+    "Heart & lungs",
+    "Shoulders"
+   ],
+   "3 × 30 ثانية",
+   45,
+   false
+  ],
+  [
+   "wall-sit",
+   "الجلوس على الحائط",
+   "Wall Sit",
+   "fullbody",
+   "bodyweight",
+   "home",
+   "beginner",
+   "ثبات في وضع نصف قرفصاء على الحائط، لتحمل عضلات الرجل بدون حركة.",
+   "Hold a half-squat against a wall for leg endurance without movement.",
+   [
+    "افرد ظهرك على الحائط والقدمين لقدام شوية.",
+    "انزل لحد ما الركبة تبقى حوالي 90 درجة."
+   ],
+   [
+    "Back flat on the wall, feet slightly forward.",
+    "Slide down until the knees are around 90 degrees."
+   ],
+   [
+    "خلّي الركبة فوق الكعب.",
+    "اثبت للمدة المطلوبة ونفس هادي.",
+    "لو حسّيت ألم في الركبة، اطلع شوية لفوق.",
+    "قف ببطء في النهاية."
+   ],
+   [
+    "Keep the knees over the ankles.",
+    "Hold for the target time and breathe calmly.",
+    "If the knee hurts, come up slightly.",
+    "Stand up slowly at the end."
+   ],
+   [
+    "نفس منتظم طول الثبات.",
+    "متحبسش النفس."
+   ],
+   [
+    "Even breathing through the hold.",
+    "Do not hold your breath."
+   ],
+   [
+    "الركبة تتجاوز الصوابع بكتير.",
+    "حبس النفس.",
+    "الثبات لمدة طويلة من أول مرة."
+   ],
+   [
+    "Knees far past the toes.",
+    "Holding the breath.",
+    "Holding too long the first time."
+   ],
+   [
+    "ابدأ 20-30 ثانية.",
+    "لو عندك ألم في الركبة، قلّل الزاوية."
+   ],
+   [
+    "Start with 20-30 seconds.",
+    "With knee pain, reduce the angle."
+   ],
+   [
+    "سكوات",
+    "جسر الجلوتس",
+    "طعن"
+   ],
+   [
+    "Squat",
+    "Glute bridge",
+    "Lunge"
+   ],
+   [
+    "زاوية أقل.",
+    "20 ثانية × 3."
+   ],
+   [
+    "Shallower angle.",
+    "3 × 20 seconds."
+   ],
+   [
+    "الفخد الأمامي",
+    "الجلوتس"
+   ],
+   [
+    "Quads",
+    "Glutes"
+   ],
+   "3 × 30 ثانية",
+   45,
+   false
+  ],
+  [
+   "burpees",
+   "بيربي",
+   "Burpees",
+   "fullbody",
+   "bodyweight",
+   "home",
+   "advanced",
+   "حركة كاملة: قرفصاء، بلانك، وثبة. بتشتغل على القلب والجسم كله وبتطلب لياقة.",
+   "A full movement: squat, plank and jump. It works the whole body and demands fitness.",
+   [
+    "قف مستقيم والقدمين بعرض الكتف.",
+    "مساحة كافية حوالينك."
+   ],
+   [
+    "Stand upright, feet shoulder-width.",
+    "Enough clear space around you."
+   ],
+   [
+    "انزل بقرفصاء وحط الكفين على الأرض.",
+    "ارمي الرجلين لورا لوضع بلانك.",
+    "اسحب الرجلين تاني للقرفصاء.",
+    "اقفز لفوق، أو اقف عادي لو البداية."
+   ],
+   [
+    "Squat down and place the hands on the floor.",
+    "Kick the legs back to a plank.",
+    "Bring the legs back under you.",
+    "Jump up, or stand up if you are starting out."
+   ],
+   [
+    "نفس منتظم، ولو اتقطع خُد راحة.",
+    "متكتمش نفسك في الحركة السريعة."
+   ],
+   [
+    "Even breathing; rest if it breaks.",
+    "Do not hold your breath at speed."
+   ],
+   [
+    "الظهر بيتقوس في وضع البلانك.",
+    "السرعة على حساب الوضع.",
+    "النزول بقوة على الركبة."
+   ],
+   [
+    "Back arching in the plank.",
+    "Speed at the cost of position.",
+    "Crashing onto the knees."
+   ],
+   [
+    "ابدأ بالنسخة بدون قفز.",
+    "لو عندك ألم في الركبة أو الظهر، اختار تمرين أهدى."
+   ],
+   [
+    "Start with the no-jump version.",
+    "With knee or back pain, choose a gentler option."
+   ],
+   [
+    "ماونتن كلايمبر",
+    "سكوات",
+    "هاي نيز"
+   ],
+   [
+    "Mountain climbers",
+    "Squat",
+    "High knees"
+   ],
+   [
+    "بدون قفز، وخطوة بدل الرمي.",
+    "3×5."
+   ],
+   [
+    "No jump, step back instead of kicking.",
+    "3×5."
+   ],
+   [
+    "الجسم كله",
+    "القلب والرئة",
+    "الرجل"
+   ],
+   [
+    "Full body",
+    "Heart & lungs",
+    "Legs"
+   ],
+   "3 × 8-10",
+   60,
+   false
+  ],
+  [
+   "high-knees",
+   "رفع الركبة العالي",
+   "High Knees",
+   "cardio",
+   "bodyweight",
+   "home",
+   "beginner",
+   "جري في المكان برفع الركبة لمستوى الوسط، لتحسين اللياقة والتوافق.",
+   "Running in place with knees to hip height, improving fitness and coordination.",
+   [
+    "قف مستقيم والمساحة كافية.",
+    "ابدأ بمشي في المكان كتسخين."
+   ],
+   [
+    "Stand tall with clear space.",
+    "Start with marching in place as a warm-up."
+   ],
+   [
+    "ارفع ركبة لمستوى الوسط بالتبديل.",
+    "الدراعين بتتحرك عكس الرجل.",
+    "ابدأ بسرعة معقولة وزوّد تدريجيًا.",
+    "الوقوف على أطراف الصوابع بخفة."
+   ],
+   [
+    "Drive the knees to hip height, alternating.",
+    "Arms swing opposite to the legs.",
+    "Start at a moderate pace and build.",
+    "Stay light on the balls of the feet."
+   ],
+   [
+    "نفس منتظم وتقدر تتكلم.",
+    "لو اتقطع نفسك، قلّل السرعة."
+   ],
+   [
+    "Even breathing; slow down if you cannot talk.",
+    "Reduce the pace if the breath breaks."
+   ],
+   [
+    "الميل لورا.",
+    "الوقوف على الكعب بقوة.",
+    "سرعة من أول ثانية."
+   ],
+   [
+    "Leaning back.",
+    "Landing hard on the heels.",
+    "Full speed from the first second."
+   ],
+   [
+    "ابدأ 20 ثانية.",
+    "لو عندك ألم في الركبة، ارفع الركبة أقل."
+   ],
+   [
+    "Start with 20 seconds.",
+    "With knee pain, raise the knees less."
+   ],
+   [
+    "ماونتن كلايمبر",
+    "مشي سريع",
+    "نط الحبل"
+   ],
+   [
+    "Mountain climbers",
+    "Brisk walking",
+    "Jump rope"
+   ],
+   [
+    "مشي في المكان.",
+    "20 ثانية × 3."
+   ],
+   [
+    "March in place.",
+    "3 × 20 seconds."
+   ],
+   [
+    "القلب والرئة",
+    "الرجل",
+    "البطن"
+   ],
+   [
+    "Heart & lungs",
+    "Legs",
+    "Core"
+   ],
+   "4 × 30 ثانية",
+   30,
+   false
+  ]
+ ]
+}

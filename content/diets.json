@@ -1,0 +1,1258 @@
+[
+ {
+  "slug": "balanced",
+  "nameAr": "النظام المتوازن",
+  "nameEn": "Balanced plan",
+  "goalAr": "تغذية متوازنة تحافظ على الطاقة والوزن",
+  "goalEn": "Balanced eating that keeps energy and weight stable",
+  "descriptionAr": "نظام يومي متوازن بيعتمد على مصادر طبيعية من البروتين والكارب والدهون الصحية، وبيوزّع السعرات على 4 وجبات. مناسب لمعظم الناس كنقطة بداية، ومعمول على أساس 2000 سعرة تقريبًا.",
+  "descriptionEn": "A daily balanced plan built on natural protein, carbs and healthy fats across four meals. A sensible starting point for most people, built around roughly 2000 kcal.",
+  "audience": "all",
+  "budget": "medium",
+  "proteinAr": [
+   "بيض",
+   "فراخ",
+   "سمك",
+   "زبادي يوناني",
+   "عدس",
+   "فول"
+  ],
+  "proteinEn": [
+   "Eggs",
+   "Chicken",
+   "Fish",
+   "Greek yoghurt",
+   "Lentils",
+   "Fava beans"
+  ],
+  "carbsAr": [
+   "أرز",
+   "شوفان",
+   "بطاطس",
+   "خبز بلدي",
+   "مكرونة"
+  ],
+  "carbsEn": [
+   "Rice",
+   "Oats",
+   "Potato",
+   "Baladi bread",
+   "Pasta"
+  ],
+  "fatsAr": [
+   "زيت زيتون",
+   "مكسرات",
+   "أفوكادو",
+   "طحينة"
+  ],
+  "fatsEn": [
+   "Olive oil",
+   "Nuts",
+   "Avocado",
+   "Tahini"
+  ],
+  "produceAr": [
+   "خيار",
+   "طماطم",
+   "سبانخ",
+   "بروكلي",
+   "تفاح",
+   "برتقال"
+  ],
+  "produceEn": [
+   "Cucumber",
+   "Tomato",
+   "Spinach",
+   "Broccoli",
+   "Apple",
+   "Orange"
+  ],
+  "swapsAr": [
+   "الفراخ ↔ سمك أو عدس",
+   "الأرز ↔ بطاطس أو برغل",
+   "الزبادي ↔ لبن أو جبن قريش"
+  ],
+  "swapsEn": [
+   "Chicken ↔ fish or lentils",
+   "Rice ↔ potato or bulgur",
+   "Yoghurt ↔ milk or cottage cheese"
+  ],
+  "hydrationAr": [
+   "2-2.5 لتر مياه على مدار اليوم",
+   "كوب مياه مع كل وجبة"
+  ],
+  "hydrationEn": [
+   "2-2.5 L of water across the day",
+   "A glass of water with each meal"
+  ],
+  "meals": [
+   {
+    "slot": "breakfast",
+    "nameAr": "شوفان بالزبادي والفاكهة",
+    "nameEn": "Oats with yoghurt and fruit",
+    "itemsAr": [
+     "60 جم شوفان",
+     "200 جم زبادي",
+     "موزة أو تفاحة",
+     "10 جم مكسرات"
+    ],
+    "itemsEn": [
+     "60 g oats",
+     "200 g yoghurt",
+     "A banana or apple",
+     "10 g nuts"
+    ],
+    "kcal": 480,
+    "proteinG": 24,
+    "carbsG": 62,
+    "fatsG": 14
+   },
+   {
+    "slot": "lunch",
+    "nameAr": "فراخ مشوية مع أرز وسلطة",
+    "nameEn": "Grilled chicken with rice and salad",
+    "itemsAr": [
+     "150 جم صدر فراخ",
+     "150 جم أرز مطبوخ",
+     "سلطة خضار بزيت زيتون"
+    ],
+    "itemsEn": [
+     "150 g chicken breast",
+     "150 g cooked rice",
+     "Vegetable salad with olive oil"
+    ],
+    "kcal": 640,
+    "proteinG": 45,
+    "carbsG": 70,
+    "fatsG": 16
+   },
+   {
+    "slot": "snack",
+    "nameAr": "زبادي مع فاكهة",
+    "nameEn": "Yoghurt with fruit",
+    "itemsAr": [
+     "150 جم زبادي",
+     "تفاحة",
+     "5 جم عسل (اختياري)"
+    ],
+    "itemsEn": [
+     "150 g yoghurt",
+     "An apple",
+     "5 g honey (optional)"
+    ],
+    "kcal": 220,
+    "proteinG": 12,
+    "carbsG": 28,
+    "fatsG": 5
+   },
+   {
+    "slot": "dinner",
+    "nameAr": "سمك مشوي مع بطاطس وخضار",
+    "nameEn": "Baked fish with potatoes and vegetables",
+    "itemsAr": [
+     "150 جم سمك",
+     "150 جم بطاطس مسلوقة",
+     "خضار سوتيه"
+    ],
+    "itemsEn": [
+     "150 g fish",
+     "150 g boiled potato",
+     "Sautéed vegetables"
+    ],
+    "kcal": 560,
+    "proteinG": 38,
+    "carbsG": 48,
+    "fatsG": 20
+   }
+  ]
+ },
+ {
+  "slug": "vegetarian",
+  "nameAr": "النظام النباتي",
+  "nameEn": "Vegetarian plan",
+  "goalAr": "تغذية نباتية متوازنة بالبروتين النباتي",
+  "goalEn": "Balanced vegetarian eating with plant protein",
+  "descriptionAr": "نظام نباتي كامل بيعتمد على البقول والحبوب ومنتجات الألبان والبيض كمصادر بروتين. بيحتاج اهتمام بالحديد وفيتامين B12 من مصادر مدعمة أو مكمل بعد استشارة مختص.",
+  "descriptionEn": "A vegetarian plan built on legumes, grains, dairy and eggs for protein. It needs attention to iron and B12 from fortified sources or a supplement after professional advice.",
+  "audience": "all",
+  "budget": "low",
+  "proteinAr": [
+   "عدس",
+   "فول",
+   "حمص",
+   "فاصوليا",
+   "بيض",
+   "زبادي"
+  ],
+  "proteinEn": [
+   "Lentils",
+   "Fava beans",
+   "Chickpeas",
+   "Beans",
+   "Eggs",
+   "Yoghurt"
+  ],
+  "carbsAr": [
+   "أرز",
+   "برغل",
+   "شوفان",
+   "خبز بلدي",
+   "بطاطا"
+  ],
+  "carbsEn": [
+   "Rice",
+   "Bulgur",
+   "Oats",
+   "Baladi bread",
+   "Sweet potato"
+  ],
+  "fatsAr": [
+   "زيت زيتون",
+   "طحينة",
+   "مكسرات",
+   "بذور"
+  ],
+  "fatsEn": [
+   "Olive oil",
+   "Tahini",
+   "Nuts",
+   "Seeds"
+  ],
+  "produceAr": [
+   "سبانخ",
+   "بروكلي",
+   "جزر",
+   "طماطم",
+   "برتقال"
+  ],
+  "produceEn": [
+   "Spinach",
+   "Broccoli",
+   "Carrot",
+   "Tomato",
+   "Orange"
+  ],
+  "swapsAr": [
+   "العدس ↔ حمص أو فاصوليا",
+   "البيض ↔ توفو",
+   "اللبن ↔ لبن صويا مدعم"
+  ],
+  "swapsEn": [
+   "Lentils ↔ chickpeas or beans",
+   "Eggs ↔ tofu",
+   "Milk ↔ fortified soy milk"
+  ],
+  "hydrationAr": [
+   "2 لتر مياه يوميًا",
+   "شاي أعشاب بدون سكر مسموح"
+  ],
+  "hydrationEn": [
+   "2 L of water daily",
+   "Unsweetened herbal tea is fine"
+  ],
+  "meals": [
+   {
+    "slot": "breakfast",
+    "nameAr": "فول بزيت زيتون وخبز بلدي",
+    "nameEn": "Fava beans with olive oil and bread",
+    "itemsAr": [
+     "200 جم فول",
+     "خبز بلدي",
+     "خيار وطماطم",
+     "5 جم زيت زيتون"
+    ],
+    "itemsEn": [
+     "200 g fava beans",
+     "Baladi bread",
+     "Cucumber and tomato",
+     "5 g olive oil"
+    ],
+    "kcal": 450,
+    "proteinG": 20,
+    "carbsG": 58,
+    "fatsG": 13
+   },
+   {
+    "slot": "lunch",
+    "nameAr": "عدس مع أرز وسلطة",
+    "nameEn": "Lentils with rice and salad",
+    "itemsAr": [
+     "200 جم عدس مطبوخ",
+     "120 جم أرز",
+     "سلطة خضراء"
+    ],
+    "itemsEn": [
+     "200 g cooked lentils",
+     "120 g rice",
+     "Green salad"
+    ],
+    "kcal": 600,
+    "proteinG": 26,
+    "carbsG": 88,
+    "fatsG": 12
+   },
+   {
+    "slot": "snack",
+    "nameAr": "حمص بالطحينة",
+    "nameEn": "Hummus with tahini",
+    "itemsAr": [
+     "150 جم حمص",
+     "10 جم طحينة",
+     "خضار مقطعة"
+    ],
+    "itemsEn": [
+     "150 g chickpeas",
+     "10 g tahini",
+     "Cut vegetables"
+    ],
+    "kcal": 260,
+    "proteinG": 11,
+    "carbsG": 28,
+    "fatsG": 12
+   },
+   {
+    "slot": "dinner",
+    "nameAr": "بيض مع بطاطا وخضار",
+    "nameEn": "Eggs with sweet potato and vegetables",
+    "itemsAr": [
+     "بيضتين",
+     "150 جم بطاطا مشوية",
+     "بروكلي"
+    ],
+    "itemsEn": [
+     "Two eggs",
+     "150 g roasted sweet potato",
+     "Broccoli"
+    ],
+    "kcal": 520,
+    "proteinG": 24,
+    "carbsG": 44,
+    "fatsG": 24
+   }
+  ]
+ },
+ {
+  "slug": "athlete",
+  "nameAr": "نظام الرياضيين",
+  "nameEn": "Athlete plan",
+  "goalAr": "طاقة وكارب كافي للتدريب اليومي",
+  "goalEn": "Enough energy and carbs for daily training",
+  "descriptionAr": "نظام للي بيتدرب 5-6 أيام في الأسبوع، بيركّز على الكارب قبل وبعد التمرين والبروتين موزّع على مدار اليوم. معمول على أساس 2600-2800 سعرة تقريبًا.",
+  "descriptionEn": "For people training 5-6 days a week: carbs around training and protein spread through the day. Built around roughly 2600-2800 kcal.",
+  "audience": "all",
+  "budget": "medium",
+  "proteinAr": [
+   "فراخ",
+   "سمك",
+   "بيض",
+   "زبادي يوناني",
+   "لحم أحمر مرة أسبوعيًا"
+  ],
+  "proteinEn": [
+   "Chicken",
+   "Fish",
+   "Eggs",
+   "Greek yoghurt",
+   "Red meat once a week"
+  ],
+  "carbsAr": [
+   "أرز",
+   "مكرونة",
+   "شوفان",
+   "بطاطس",
+   "فاكهة"
+  ],
+  "carbsEn": [
+   "Rice",
+   "Pasta",
+   "Oats",
+   "Potato",
+   "Fruit"
+  ],
+  "fatsAr": [
+   "زيت زيتون",
+   "أفوكادو",
+   "مكسرات"
+  ],
+  "fatsEn": [
+   "Olive oil",
+   "Avocado",
+   "Nuts"
+  ],
+  "produceAr": [
+   "خضار ملونة",
+   "موز",
+   "برتقال",
+   "سبانخ"
+  ],
+  "produceEn": [
+   "Colourful vegetables",
+   "Banana",
+   "Orange",
+   "Spinach"
+  ],
+  "swapsAr": [
+   "الفراخ ↔ سمك ↔ لحم خفيف",
+   "المكرونة ↔ أرز ↔ بطاطس"
+  ],
+  "swapsEn": [
+   "Chicken ↔ fish ↔ lean meat",
+   "Pasta ↔ rice ↔ potato"
+  ],
+  "hydrationAr": [
+   "2.5-3 لتر مياه",
+   "كوب مياه وملح خفيف بعد التمرين الطويل"
+  ],
+  "hydrationEn": [
+   "2.5-3 L of water",
+   "Water with a little salt after long sessions"
+  ],
+  "meals": [
+   {
+    "slot": "breakfast",
+    "nameAr": "شوفان بالموز واللبن",
+    "nameEn": "Oats with banana and milk",
+    "itemsAr": [
+     "80 جم شوفان",
+     "250 مل لبن",
+     "موزة",
+     "15 جم عسل"
+    ],
+    "itemsEn": [
+     "80 g oats",
+     "250 ml milk",
+     "A banana",
+     "15 g honey"
+    ],
+    "kcal": 620,
+    "proteinG": 26,
+    "carbsG": 92,
+    "fatsG": 14
+   },
+   {
+    "slot": "lunch",
+    "nameAr": "فراخ مع مكرونة وخضار",
+    "nameEn": "Chicken with pasta and vegetables",
+    "itemsAr": [
+     "180 جم فراخ",
+     "200 جم مكرونة مطبوخة",
+     "خضار"
+    ],
+    "itemsEn": [
+     "180 g chicken",
+     "200 g cooked pasta",
+     "Vegetables"
+    ],
+    "kcal": 820,
+    "proteinG": 55,
+    "carbsG": 92,
+    "fatsG": 22
+   },
+   {
+    "slot": "snack",
+    "nameAr": "ساندوتش جبن قريش وخيار",
+    "nameEn": "Cottage cheese sandwich",
+    "itemsAr": [
+     "100 جم جبن قريش",
+     "خبز بلدي",
+     "خيار"
+    ],
+    "itemsEn": [
+     "100 g cottage cheese",
+     "Baladi bread",
+     "Cucumber"
+    ],
+    "kcal": 380,
+    "proteinG": 24,
+    "carbsG": 42,
+    "fatsG": 10
+   },
+   {
+    "slot": "dinner",
+    "nameAr": "سمك مع بطاطس وسلطة",
+    "nameEn": "Fish with potatoes and salad",
+    "itemsAr": [
+     "180 جم سمك",
+     "200 جم بطاطس",
+     "سلطة"
+    ],
+    "itemsEn": [
+     "180 g fish",
+     "200 g potato",
+     "Salad"
+    ],
+    "kcal": 700,
+    "proteinG": 46,
+    "carbsG": 60,
+    "fatsG": 26
+   }
+  ]
+ },
+ {
+  "slug": "high-protein",
+  "nameAr": "نظام عالي البروتين",
+  "nameEn": "High-protein plan",
+  "goalAr": "بروتين كافي لدعم العضل مع الحفاظ على الطاقة",
+  "goalEn": "Enough protein to support muscle while keeping energy up",
+  "descriptionAr": "بيركّز على توزيع البروتين على 4 وجبات (حوالي 1.6-1.8 جم لكل كجم من وزنك). مش نظام كيتو، وفيه كارب كافي للتدريب.",
+  "descriptionEn": "Spreads protein across four meals (about 1.6-1.8 g per kg of bodyweight). Not keto; there are enough carbs to train.",
+  "audience": "all",
+  "budget": "medium",
+  "proteinAr": [
+   "صدر فراخ",
+   "بيض",
+   "زبادي يوناني",
+   "تونة",
+   "جبن قريش",
+   "عدس"
+  ],
+  "proteinEn": [
+   "Chicken breast",
+   "Eggs",
+   "Greek yoghurt",
+   "Tuna",
+   "Cottage cheese",
+   "Lentils"
+  ],
+  "carbsAr": [
+   "أرز",
+   "شوفان",
+   "بطاطس",
+   "خبز بلدي"
+  ],
+  "carbsEn": [
+   "Rice",
+   "Oats",
+   "Potato",
+   "Baladi bread"
+  ],
+  "fatsAr": [
+   "زيت زيتون",
+   "مكسرات",
+   "أفوكادو"
+  ],
+  "fatsEn": [
+   "Olive oil",
+   "Nuts",
+   "Avocado"
+  ],
+  "produceAr": [
+   "خضار ورقية",
+   "طماطم",
+   "فلفل",
+   "تفاح"
+  ],
+  "produceEn": [
+   "Leafy greens",
+   "Tomato",
+   "Pepper",
+   "Apple"
+  ],
+  "swapsAr": [
+   "الفراخ ↔ تونة أو جمبري",
+   "الزبادي ↔ جبن قريش"
+  ],
+  "swapsEn": [
+   "Chicken ↔ tuna or shrimp",
+   "Yoghurt ↔ cottage cheese"
+  ],
+  "hydrationAr": [
+   "2.5 لتر مياه",
+   "قلّل الكافيين بعد العصر"
+  ],
+  "hydrationEn": [
+   "2.5 L of water",
+   "Cut caffeine after the afternoon"
+  ],
+  "meals": [
+   {
+    "slot": "breakfast",
+    "nameAr": "بيض مع خبز وخضار",
+    "nameEn": "Eggs with bread and vegetables",
+    "itemsAr": [
+     "3 بيضات",
+     "خبز بلدي",
+     "طماطم وخيار"
+    ],
+    "itemsEn": [
+     "3 eggs",
+     "Baladi bread",
+     "Tomato and cucumber"
+    ],
+    "kcal": 520,
+    "proteinG": 32,
+    "carbsG": 40,
+    "fatsG": 24
+   },
+   {
+    "slot": "lunch",
+    "nameAr": "فراخ مشوية مع أرز وسلطة",
+    "nameEn": "Grilled chicken with rice and salad",
+    "itemsAr": [
+     "200 جم فراخ",
+     "150 جم أرز",
+     "سلطة كبيرة"
+    ],
+    "itemsEn": [
+     "200 g chicken",
+     "150 g rice",
+     "A big salad"
+    ],
+    "kcal": 720,
+    "proteinG": 58,
+    "carbsG": 62,
+    "fatsG": 20
+   },
+   {
+    "slot": "snack",
+    "nameAr": "زبادي يوناني مع مكسرات",
+    "nameEn": "Greek yoghurt with nuts",
+    "itemsAr": [
+     "200 جم زبادي يوناني",
+     "15 جم مكسرات"
+    ],
+    "itemsEn": [
+     "200 g Greek yoghurt",
+     "15 g nuts"
+    ],
+    "kcal": 300,
+    "proteinG": 22,
+    "carbsG": 14,
+    "fatsG": 16
+   },
+   {
+    "slot": "dinner",
+    "nameAr": "تونة مع بطاطس وسلطة",
+    "nameEn": "Tuna with potato and salad",
+    "itemsAr": [
+     "علبة تونة في الماء",
+     "150 جم بطاطس",
+     "خضار"
+    ],
+    "itemsEn": [
+     "A tin of tuna in water",
+     "150 g potato",
+     "Vegetables"
+    ],
+    "kcal": 520,
+    "proteinG": 40,
+    "carbsG": 44,
+    "fatsG": 16
+   }
+  ]
+ },
+ {
+  "slug": "men-varied",
+  "nameAr": "نظام متنوع للرجال",
+  "nameEn": "Varied plan for men",
+  "goalAr": "تنويع الأطعمة مع سعرات تناسب النشاط المتوسط",
+  "goalEn": "Food variety with calories suited to moderate activity",
+  "descriptionAr": "نظام متنوع بيدور على أطعمة مختلفة خلال الأسبوع بدل نفس الوجبات. مناسب لنشاط متوسط، ومش مربوط بجنس بشكل صارم — أي حد يقدر يستخدمه.",
+  "descriptionEn": "A varied plan rotating different foods through the week instead of the same meals. Suited to moderate activity and not restricted by sex; anyone can use it.",
+  "audience": "men",
+  "budget": "medium",
+  "proteinAr": [
+   "لحم أحمر خفيف",
+   "فراخ",
+   "سمك",
+   "بيض",
+   "بقول"
+  ],
+  "proteinEn": [
+   "Lean red meat",
+   "Chicken",
+   "Fish",
+   "Eggs",
+   "Legumes"
+  ],
+  "carbsAr": [
+   "أرز",
+   "برغل",
+   "مكرونة",
+   "بطاطس",
+   "خبز"
+  ],
+  "carbsEn": [
+   "Rice",
+   "Bulgur",
+   "Pasta",
+   "Potato",
+   "Bread"
+  ],
+  "fatsAr": [
+   "زيت زيتون",
+   "سمسم",
+   "مكسرات"
+  ],
+  "fatsEn": [
+   "Olive oil",
+   "Sesame",
+   "Nuts"
+  ],
+  "produceAr": [
+   "خضار سوتيه",
+   "سلطة خضراء",
+   "فاكهة موسمية"
+  ],
+  "produceEn": [
+   "Sautéed vegetables",
+   "Green salad",
+   "Seasonal fruit"
+  ],
+  "swapsAr": [
+   "اللحم ↔ فراخ أو سمك",
+   "البرغل ↔ أرز"
+  ],
+  "swapsEn": [
+   "Meat ↔ chicken or fish",
+   "Bulgur ↔ rice"
+  ],
+  "hydrationAr": [
+   "2.5 لتر مياه",
+   "كوب مياه قبل التمرين"
+  ],
+  "hydrationEn": [
+   "2.5 L of water",
+   "A glass before training"
+  ],
+  "meals": [
+   {
+    "slot": "breakfast",
+    "nameAr": "فول وبيض وخبز",
+    "nameEn": "Fava beans, egg and bread",
+    "itemsAr": [
+     "150 جم فول",
+     "بيضة",
+     "خبز بلدي",
+     "خضار"
+    ],
+    "itemsEn": [
+     "150 g fava beans",
+     "An egg",
+     "Baladi bread",
+     "Vegetables"
+    ],
+    "kcal": 520,
+    "proteinG": 26,
+    "carbsG": 58,
+    "fatsG": 16
+   },
+   {
+    "slot": "lunch",
+    "nameAr": "لحم مشوي مع برغل وسلطة",
+    "nameEn": "Grilled meat with bulgur and salad",
+    "itemsAr": [
+     "150 جم لحم خفيف",
+     "150 جم برغل",
+     "سلطة"
+    ],
+    "itemsEn": [
+     "150 g lean meat",
+     "150 g bulgur",
+     "Salad"
+    ],
+    "kcal": 680,
+    "proteinG": 48,
+    "carbsG": 58,
+    "fatsG": 24
+   },
+   {
+    "slot": "snack",
+    "nameAr": "فاكهة ومكسرات",
+    "nameEn": "Fruit and nuts",
+    "itemsAr": [
+     "تفاحة",
+     "15 جم لوز"
+    ],
+    "itemsEn": [
+     "An apple",
+     "15 g almonds"
+    ],
+    "kcal": 220,
+    "proteinG": 6,
+    "carbsG": 24,
+    "fatsG": 12
+   },
+   {
+    "slot": "dinner",
+    "nameAr": "سمك مع بطاطس وخضار",
+    "nameEn": "Fish with potato and vegetables",
+    "itemsAr": [
+     "150 جم سمك",
+     "150 جم بطاطس",
+     "خضار"
+    ],
+    "itemsEn": [
+     "150 g fish",
+     "150 g potato",
+     "Vegetables"
+    ],
+    "kcal": 560,
+    "proteinG": 40,
+    "carbsG": 44,
+    "fatsG": 20
+   }
+  ]
+ },
+ {
+  "slug": "women-varied",
+  "nameAr": "نظام متنوع للبنات",
+  "nameEn": "Varied plan for women",
+  "goalAr": "تغذية متوازنة مع اهتمام بالحديد والكالسيوم",
+  "goalEn": "Balanced eating with attention to iron and calcium",
+  "descriptionAr": "نظام متنوع بيركّز على الحديد (بقول وخضار ورقية مع فيتامين C) والكالسيوم (لبن وزبادي)، وسعرات تناسب نشاط متوسط. مش مربوط بجنس بشكل صارم — أي حد يقدر يستخدمه.",
+  "descriptionEn": "A varied plan focused on iron (legumes and leafy greens with vitamin C) and calcium (milk and yoghurt), with calories for moderate activity. Not restricted by sex; anyone can use it.",
+  "audience": "women",
+  "budget": "medium",
+  "proteinAr": [
+   "عدس",
+   "فراخ",
+   "سمك",
+   "زبادي",
+   "بيض",
+   "جبن قريش"
+  ],
+  "proteinEn": [
+   "Lentils",
+   "Chicken",
+   "Fish",
+   "Yoghurt",
+   "Eggs",
+   "Cottage cheese"
+  ],
+  "carbsAr": [
+   "شوفان",
+   "أرز",
+   "بطاطا",
+   "خبز بلدي"
+  ],
+  "carbsEn": [
+   "Oats",
+   "Rice",
+   "Sweet potato",
+   "Baladi bread"
+  ],
+  "fatsAr": [
+   "زيت زيتون",
+   "مكسرات",
+   "بذور كتان"
+  ],
+  "fatsEn": [
+   "Olive oil",
+   "Nuts",
+   "Flax seeds"
+  ],
+  "produceAr": [
+   "سبانخ",
+   "برتقال",
+   "فلفل ألوان",
+   "فراولة"
+  ],
+  "produceEn": [
+   "Spinach",
+   "Orange",
+   "Bell pepper",
+   "Strawberries"
+  ],
+  "swapsAr": [
+   "العدس ↔ حمص",
+   "الزبادي ↔ لبن مدعم بالكالسيوم"
+  ],
+  "swapsEn": [
+   "Lentils ↔ chickpeas",
+   "Yoghurt ↔ calcium-fortified milk"
+  ],
+  "hydrationAr": [
+   "2-2.5 لتر مياه",
+   "مياه أكتر في أيام التمرين"
+  ],
+  "hydrationEn": [
+   "2-2.5 L of water",
+   "More on training days"
+  ],
+  "meals": [
+   {
+    "slot": "breakfast",
+    "nameAr": "شوفان باللبن والفراولة",
+    "nameEn": "Oats with milk and strawberries",
+    "itemsAr": [
+     "50 جم شوفان",
+     "200 مل لبن",
+     "فراولة",
+     "10 جم بذور كتان"
+    ],
+    "itemsEn": [
+     "50 g oats",
+     "200 ml milk",
+     "Strawberries",
+     "10 g flax seeds"
+    ],
+    "kcal": 420,
+    "proteinG": 20,
+    "carbsG": 54,
+    "fatsG": 13
+   },
+   {
+    "slot": "lunch",
+    "nameAr": "عدس مع أرز وسلطة سبانخ",
+    "nameEn": "Lentils with rice and spinach salad",
+    "itemsAr": [
+     "200 جم عدس",
+     "120 جم أرز",
+     "سلطة سبانخ وبرتقال"
+    ],
+    "itemsEn": [
+     "200 g lentils",
+     "120 g rice",
+     "Spinach and orange salad"
+    ],
+    "kcal": 580,
+    "proteinG": 26,
+    "carbsG": 84,
+    "fatsG": 12
+   },
+   {
+    "slot": "snack",
+    "nameAr": "زبادي مع لوز",
+    "nameEn": "Yoghurt with almonds",
+    "itemsAr": [
+     "150 جم زبادي",
+     "15 جم لوز"
+    ],
+    "itemsEn": [
+     "150 g yoghurt",
+     "15 g almonds"
+    ],
+    "kcal": 230,
+    "proteinG": 13,
+    "carbsG": 16,
+    "fatsG": 12
+   },
+   {
+    "slot": "dinner",
+    "nameAr": "فراخ مع بطاطا وخضار",
+    "nameEn": "Chicken with sweet potato and vegetables",
+    "itemsAr": [
+     "150 جم فراخ",
+     "150 جم بطاطا",
+     "خضار سوتيه"
+    ],
+    "itemsEn": [
+     "150 g chicken",
+     "150 g sweet potato",
+     "Sautéed vegetables"
+    ],
+    "kcal": 560,
+    "proteinG": 42,
+    "carbsG": 48,
+    "fatsG": 18
+   }
+  ]
+ },
+ {
+  "slug": "active",
+  "nameAr": "نظام النشاط العالي",
+  "nameEn": "Active lifestyle plan",
+  "goalAr": "طاقة ثابتة ليوم فيه حركة وتمرين",
+  "goalEn": "Steady energy for an active day",
+  "descriptionAr": "نظام للي بيتحرك كتير خلال اليوم (شغل بيمشي فيه، أو تمرين يومي)، بوجبات صغيرة متكررة عشان الطاقة تفضل ثابتة.",
+  "descriptionEn": "For people moving a lot through the day (an active job or daily training), with smaller repeated meals to keep energy steady.",
+  "audience": "all",
+  "budget": "medium",
+  "proteinAr": [
+   "زبادي يوناني",
+   "فراخ",
+   "بيض",
+   "تونة",
+   "عدس"
+  ],
+  "proteinEn": [
+   "Greek yoghurt",
+   "Chicken",
+   "Eggs",
+   "Tuna",
+   "Lentils"
+  ],
+  "carbsAr": [
+   "شوفان",
+   "أرز",
+   "خبز بلدي",
+   "فاكهة",
+   "بطاطا"
+  ],
+  "carbsEn": [
+   "Oats",
+   "Rice",
+   "Baladi bread",
+   "Fruit",
+   "Sweet potato"
+  ],
+  "fatsAr": [
+   "زيت زيتون",
+   "مكسرات",
+   "أفوكادو"
+  ],
+  "fatsEn": [
+   "Olive oil",
+   "Nuts",
+   "Avocado"
+  ],
+  "produceAr": [
+   "خضار مقطعة",
+   "جزر",
+   "خيار",
+   "فاكهة"
+  ],
+  "produceEn": [
+   "Cut vegetables",
+   "Carrot",
+   "Cucumber",
+   "Fruit"
+  ],
+  "swapsAr": [
+   "التونة ↔ بيض",
+   "الفاكهة ↔ خضار مقطعة"
+  ],
+  "swapsEn": [
+   "Tuna ↔ eggs",
+   "Fruit ↔ cut vegetables"
+  ],
+  "hydrationAr": [
+   "3 لتر مياه موزعة على اليوم",
+   "كوب كل ساعة في الأيام الحارة"
+  ],
+  "hydrationEn": [
+   "3 L of water spread across the day",
+   "A glass an hour on hot days"
+  ],
+  "meals": [
+   {
+    "slot": "breakfast",
+    "nameAr": "شوفان بالزبادي والفاكهة",
+    "nameEn": "Oats with yoghurt and fruit",
+    "itemsAr": [
+     "60 جم شوفان",
+     "200 جم زبادي",
+     "فاكهة"
+    ],
+    "itemsEn": [
+     "60 g oats",
+     "200 g yoghurt",
+     "Fruit"
+    ],
+    "kcal": 480,
+    "proteinG": 24,
+    "carbsG": 62,
+    "fatsG": 12
+   },
+   {
+    "slot": "lunch",
+    "nameAr": "فراخ مع أرز وخضار",
+    "nameEn": "Chicken with rice and vegetables",
+    "itemsAr": [
+     "180 جم فراخ",
+     "180 جم أرز",
+     "خضار"
+    ],
+    "itemsEn": [
+     "180 g chicken",
+     "180 g rice",
+     "Vegetables"
+    ],
+    "kcal": 760,
+    "proteinG": 52,
+    "carbsG": 80,
+    "fatsG": 20
+   },
+   {
+    "slot": "snack",
+    "nameAr": "تونة مع خبز وخيار",
+    "nameEn": "Tuna with bread and cucumber",
+    "itemsAr": [
+     "علبة تونة",
+     "خبز بلدي",
+     "خيار"
+    ],
+    "itemsEn": [
+     "A tin of tuna",
+     "Baladi bread",
+     "Cucumber"
+    ],
+    "kcal": 340,
+    "proteinG": 26,
+    "carbsG": 32,
+    "fatsG": 10
+   },
+   {
+    "slot": "dinner",
+    "nameAr": "عدس مع بطاطا",
+    "nameEn": "Lentils with sweet potato",
+    "itemsAr": [
+     "200 جم عدس",
+     "150 جم بطاطا",
+     "سلطة"
+    ],
+    "itemsEn": [
+     "200 g lentils",
+     "150 g sweet potato",
+     "Salad"
+    ],
+    "kcal": 600,
+    "proteinG": 26,
+    "carbsG": 86,
+    "fatsG": 12
+   }
+  ]
+ },
+ {
+  "slug": "budget",
+  "nameAr": "نظام اقتصادي",
+  "nameEn": "Budget plan",
+  "goalAr": "تغذية كاملة بأقل تكلفة",
+  "goalEn": "Complete nutrition at the lowest cost",
+  "descriptionAr": "نظام بيعتمد على أرخص مصادر البروتين والكارب المتاحة (بيض، عدس، فول، أرز، بطاطس، خضار موسمية) مع الحفاظ على التوازن.",
+  "descriptionEn": "Built on the cheapest protein and carb sources available (eggs, lentils, fava beans, rice, potato, seasonal vegetables) while keeping balance.",
+  "audience": "all",
+  "budget": "low",
+  "proteinAr": [
+   "بيض",
+   "عدس",
+   "فول",
+   "حمص",
+   "زبادي"
+  ],
+  "proteinEn": [
+   "Eggs",
+   "Lentils",
+   "Fava beans",
+   "Chickpeas",
+   "Yoghurt"
+  ],
+  "carbsAr": [
+   "أرز",
+   "خبز بلدي",
+   "بطاطس",
+   "شوفان"
+  ],
+  "carbsEn": [
+   "Rice",
+   "Baladi bread",
+   "Potato",
+   "Oats"
+  ],
+  "fatsAr": [
+   "زيت زيتون",
+   "طحينة",
+   "فول سوداني"
+  ],
+  "fatsEn": [
+   "Olive oil",
+   "Tahini",
+   "Peanuts"
+  ],
+  "produceAr": [
+   "خضار موسمية",
+   "بصل",
+   "طماطم",
+   "فاكهة موسمية"
+  ],
+  "produceEn": [
+   "Seasonal vegetables",
+   "Onion",
+   "Tomato",
+   "Seasonal fruit"
+  ],
+  "swapsAr": [
+   "الزبادي ↔ لبن",
+   "الفول ↔ عدس"
+  ],
+  "swapsEn": [
+   "Yoghurt ↔ milk",
+   "Fava beans ↔ lentils"
+  ],
+  "hydrationAr": [
+   "2 لتر مياه",
+   "مياه الحنفية آمنة لو مصدرها مضمون"
+  ],
+  "hydrationEn": [
+   "2 L of water",
+   "Tap water if the source is safe"
+  ],
+  "meals": [
+   {
+    "slot": "breakfast",
+    "nameAr": "فول بالطحينة وخبز",
+    "nameEn": "Fava beans with tahini and bread",
+    "itemsAr": [
+     "200 جم فول",
+     "10 جم طحينة",
+     "خبز بلدي"
+    ],
+    "itemsEn": [
+     "200 g fava beans",
+     "10 g tahini",
+     "Baladi bread"
+    ],
+    "kcal": 480,
+    "proteinG": 22,
+    "carbsG": 62,
+    "fatsG": 14
+   },
+   {
+    "slot": "lunch",
+    "nameAr": "عدس مع أرز",
+    "nameEn": "Lentils with rice",
+    "itemsAr": [
+     "200 جم عدس",
+     "150 جم أرز",
+     "خضار مطبوخة"
+    ],
+    "itemsEn": [
+     "200 g lentils",
+     "150 g rice",
+     "Cooked vegetables"
+    ],
+    "kcal": 620,
+    "proteinG": 26,
+    "carbsG": 96,
+    "fatsG": 10
+   },
+   {
+    "slot": "snack",
+    "nameAr": "بيضة مسلوقة وخبز",
+    "nameEn": "Boiled egg and bread",
+    "itemsAr": [
+     "بيضتين",
+     "خبز بلدي"
+    ],
+    "itemsEn": [
+     "Two eggs",
+     "Baladi bread"
+    ],
+    "kcal": 280,
+    "proteinG": 16,
+    "carbsG": 26,
+    "fatsG": 12
+   },
+   {
+    "slot": "dinner",
+    "nameAr": "بطاطس بالبيض وسلطة",
+    "nameEn": "Potato with egg and salad",
+    "itemsAr": [
+     "200 جم بطاطس",
+     "بيضة",
+     "سلطة"
+    ],
+    "itemsEn": [
+     "200 g potato",
+     "An egg",
+     "Salad"
+    ],
+    "kcal": 460,
+    "proteinG": 18,
+    "carbsG": 56,
+    "fatsG": 16
+   }
+  ]
+ }
+]
