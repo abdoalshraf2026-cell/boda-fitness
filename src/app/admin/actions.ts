@@ -5,6 +5,7 @@ import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/db";
 import { getCurrentUser } from "@/lib/session";
 import { getEntity } from "@/lib/admin-config";
+import { hashPassword } from "@/lib/password";
 
 async function guard() {
   const user = await getCurrentUser();
@@ -51,6 +52,22 @@ export async function saveEntity(entityKey: string, id: string | null, fd: FormD
   revalidatePath(`/admin/${entityKey}`);
   revalidatePath("/");
   redirect(`/admin/${entityKey}`);
+}
+
+export type SetPasswordResult = { ok?: true; error?: "weak" | "missing" };
+
+/** Set a student's password from the admin panel. Works with no email provider. */
+export async function adminSetPassword(userId: string, fd: FormData): Promise<SetPasswordResult> {
+  await guard();
+  const password = String(fd.get("password") || "");
+  if (!userId) return { error: "missing" };
+  if (password.length < 8) return { error: "weak" };
+  await prisma.user.update({ where: { id: userId }, data: { passwordHash: hashPassword(password) } });
+  // A new password signs the student out everywhere, and any pending reset link dies with it.
+  await prisma.session.deleteMany({ where: { userId } });
+  await prisma.passwordReset.updateMany({ where: { userId, used: false }, data: { used: true } });
+  revalidatePath(`/admin/users/${userId}`);
+  return { ok: true };
 }
 
 export async function deleteEntity(entityKey: string, id: string) {
