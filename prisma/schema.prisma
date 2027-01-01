@@ -349,3 +349,13 @@ model Setting {
   key   String @id
   value String
 }
+
+// Present in the production database from an earlier version of the site and
+// still holding rows. Declared here so the schema matches reality and a deploy
+// never proposes dropping it. Nothing in this codebase reads or writes it.
+model RateHit {
+  id     String   @id
+  key    String   @unique
+  count  Int      @default(0)
+  seenAt DateTime @default(now())
+}
