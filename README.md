@@ -63,6 +63,26 @@ Production: `npm run build && npm start`.
 
 Environment variables are documented in `.env.example`. Nothing in the repo is a real secret.
 
+## Training sessions (new)
+
+- **Start a session from a program day.** Every non-rest day on a program page has «ابدأ التمرين».
+  The session screen shows one exercise at a time with a checkbox per set, a rest timer you can start,
+  pause, add 15 seconds to or skip, and next/previous between exercises.
+- **It survives a reload.** The checked sets are saved to the server as you tap (plus a `sendBeacon` on
+  tab hide), so closing the tab, locking the phone or reloading returns to the same place. An unfinished
+  session shows as «كمّل التمرين» on the dashboard and on the program day.
+- **Finishing writes a real record.** `WorkoutSession` keeps the user, the program, the day, a snapshot
+  of the exercises, which sets were completed, the start and finish time and the duration. It also writes
+  an `Activity` row of kind `training`, the same kind the dashboard already reads, so the weekly minutes
+  chart moves with no extra wiring.
+- **Activity history** under the chart: date, type, minutes, the session note, and a delete button per row.
+
+## Email (placeholder, not wired)
+
+Password reset and signup verification are hooked but send nothing: the sending account has to be created
+by the site owner. See `docs/email-setup.md` and `src/lib/email.ts`. Signup is not gated on verification,
+so accounts behave exactly as before.
+
 ## Where the content lives
 
 `content/*.json` holds the exercises, diets, programs and articles, and `prisma/seed.mjs` reads those

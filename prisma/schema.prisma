@@ -33,6 +33,7 @@ model User {
   activities    Activity[]
   notifications Notification[]
   resetTokens   PasswordReset[]
+  workoutSessions WorkoutSession[]
 }
 
 model Session {
@@ -273,8 +274,41 @@ model Activity {
   noteEn    String?
   createdAt DateTime @default(now())
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  workoutSession WorkoutSession?
 
   @@index([userId])
+}
+
+// A training session started from a program day. The exercise list and the
+// checked sets are snapshotted here, so editing the program later never rewrites
+// a session the user already trained.
+model WorkoutSession {
+  id            String    @id @default(cuid())
+  userId        String
+  programId     String
+  programDayId  String
+  programSlug   String
+  programNameAr String
+  programNameEn String
+  dayIndex      Int
+  dayTitleAr    String
+  dayTitleEn    String
+  status        String    @default("active")
+  startedAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  finishedAt    DateTime?
+  durationSec   Int?
+  totalSets     Int       @default(0)
+  doneSets      Int       @default(0)
+  exercises     Json      @default("[]")
+  progress      Json      @default("[]")
+  activityId    String?   @unique
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  activity      Activity? @relation(fields: [activityId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([userId, status])
+  @@index([programDayId])
 }
 
 model Notification {

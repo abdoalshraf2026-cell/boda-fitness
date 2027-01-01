@@ -6,6 +6,7 @@ import { createHash, randomBytes } from "crypto";
 import { prisma } from "@/lib/db";
 import { hashPassword, verifyPassword } from "@/lib/password";
 import { createSession, destroySession, getCurrentUser } from "@/lib/session";
+import { resetEmail, sendEmail, siteUrl } from "@/lib/email";
 
 export type ActionState = { error?: string; ok?: string; link?: string } | null;
 
@@ -98,6 +99,11 @@ export async function forgotAction(_prev: ActionState, fd: FormData): Promise<Ac
     await prisma.passwordReset.create({
       data: { userId: user.id, tokenHash: createHash("sha256").update(token).digest("hex"), expiresAt: new Date(Date.now() + 60 * 60 * 1000) },
     });
+    // EMAIL PLACEHOLDER: the token is created and the message is composed, but
+    // nothing is sent until a provider is configured (see src/lib/email.ts and
+    // docs/email-setup.md). The flow behaves exactly as before: the same "sent"
+    // answer, no account enumeration, no mail.
+    await sendEmail(resetEmail(user.email, user.name, `${siteUrl()}/reset-password/${token}`));
   }
   return { ok: "sent" };
 }

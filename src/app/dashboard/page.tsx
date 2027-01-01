@@ -4,21 +4,32 @@ import { prisma } from "@/lib/db";
 import { getLang, t } from "@/lib/i18n";
 import { getCurrentUser } from "@/lib/session";
 import { logoutAction } from "@/app/actions";
+import { deleteActivityAction } from "@/app/workout/actions";
 import { calcTargets, mealSplit } from "@/lib/nutrition";
 import { ProfileForm } from "./profile-form";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "لوحة التحكم" };
 
-export default async function Dashboard() {
+const BAR_AREA = 128;
+
+/** Pixel height for a bar, so a value always has a visible, proportional bar. */
+function barHeight(minutes: number, max: number) {
+  if (!minutes) return 3;
+  return Math.max(6, Math.round((minutes / max) * BAR_AREA));
+}
+
+export default async function Dashboard({ searchParams }: { searchParams: Promise<{ done?: string }> }) {
+  const { done } = await searchParams;
   const lang = await getLang();
   const user = await getCurrentUser();
   if (!user) redirect("/login");
 
-  const [favorites, activities, notifications] = await Promise.all([
+  const [favorites, activities, notifications, activeSession] = await Promise.all([
     prisma.favorite.findMany({ where: { userId: user.id }, orderBy: { createdAt: "desc" } }),
     prisma.activity.findMany({ where: { userId: user.id }, orderBy: { date: "desc" }, take: 30 }),
     prisma.notification.findMany({ where: { userId: user.id }, orderBy: { createdAt: "desc" }, take: 10 }),
+    prisma.workoutSession.findFirst({ where: { userId: user.id, status: "active" }, orderBy: { startedAt: "desc" } }),
   ]);
 
   const exIds = favorites.filter((f) => f.kind === "exercise").map((f) => f.itemId);
@@ -39,7 +50,7 @@ export default async function Dashboard() {
     const minutes = activities.filter((a) => new Date(a.date).toDateString() === d.toDateString()).reduce((s, a) => s + a.minutes, 0);
     return { day: d.toLocaleDateString(lang === "ar" ? "ar-EG" : "en-US", { weekday: "short" }), minutes };
   });
-  const maxMin = Math.max(60, ...week.map((w) => w.minutes));
+  const maxMin = Math.max(30, ...week.map((w) => w.minutes));
 
   const targets =
     user.weightKg && user.heightCm && user.age
@@ -55,7 +66,7 @@ export default async function Dashboard() {
 
   return (
     <div className="container-x py-10">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="font-display text-3xl font-extrabold">{t.dash.welcome[lang]}، {user.name}</h1>
           <p className="mt-1 text-xs text-[#9aa3af]">{user.email}</p>
@@ -66,14 +77,41 @@ export default async function Dashboard() {
         </div>
       </div>
 
+      {done === "1" && (
+        <div className="mt-5 rounded-xl border border-[#39d98a]/40 bg-[#39d98a]/10 px-4 py-3 text-sm text-[#39d98a]">
+          {lang === "ar" ? "تم تسجيل التمرين في سجل النشاط. كمّل بكرة إن شاء الله." : "Session logged in your activity history. Keep going tomorrow."}
+        </div>
+      )}
+
+      {activeSession && (
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#ff9f43]/40 bg-[#ff9f43]/10 px-4 py-3">
+          <div className="text-sm">
+            <span className="font-semibold text-[#ff9f43]">{lang === "ar" ? "عندك تمرين مفتوح" : "Session in progress"}</span>
+            <span className="ms-2 text-xs text-[#c7ccd4]">
+              {lang === "ar" ? activeSession.programNameAr : activeSession.programNameEn} — {lang === "ar" ? "اليوم" : "Day"} {activeSession.dayIndex} · {activeSession.doneSets}/{activeSession.totalSets}
+            </span>
+          </div>
+          <Link href={`/workout/${activeSession.id}`} className="btn-amber !px-4 !py-2 text-xs">
+            {lang === "ar" ? "كمّل التمرين" : "Continue session"}
+          </Link>
+        </div>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-3">
         <div className="card p-5 lg:col-span-2">
           <h2 className="font-display text-base font-bold">{t.dash.weekChart[lang]}</h2>
-          <div className="mt-5 flex h-36 items-end gap-2">
+          <div className="mt-5 flex h-40 items-end gap-2">
             {week.map((w, i) => (
-              <div key={i} className="flex flex-1 flex-col items-center gap-2">
-                <div className="flex w-full flex-1 items-end">
-                  <div className="w-full rounded-t-lg bg-[#39d98a]" style={{ height: `${Math.max(4, (w.minutes / maxMin) * 100)}%`, opacity: w.minutes ? 1 : 0.25 }} />
+              <div key={i} className="flex min-w-0 flex-1 flex-col items-center justify-end gap-1.5">
+                <span className={`text-[10px] font-semibold tabular-nums ${w.minutes ? "text-[#39d98a]" : "text-[#6b7280]"}`}>
+                  {w.minutes || ""}
+                </span>
+                <div className="flex w-full items-end" style={{ height: BAR_AREA }}>
+                  <div
+                    className="w-full rounded-t-lg bg-[#39d98a]"
+                    style={{ height: barHeight(w.minutes, maxMin), opacity: w.minutes ? 1 : 0.22 }}
+                    title={`${w.minutes} ${t.dash.minutes[lang]}`}
+                  />
                 </div>
                 <span className="text-[10px] text-[#6b7280]">{w.day}</span>
               </div>
@@ -98,6 +136,50 @@ export default async function Dashboard() {
             </p>
           )}
         </div>
+      </div>
+
+      <div className="mt-6 card p-5">
+        <div className="flex items-center justify-between">
+          <h2 className="font-display text-base font-bold">{t.dash.activity[lang]}</h2>
+          <Link href="/programs" className="text-xs font-semibold text-[#39d98a]">
+            {lang === "ar" ? "ابدأ تمرين جديد ←" : "← Start a new session"}
+          </Link>
+        </div>
+        {activities.length === 0 ? (
+          <p className="mt-3 text-xs leading-6 text-[#9aa3af]">
+            {lang === "ar"
+              ? "لسه مفيش نشاط مسجل. افتح أي يوم في جدول تدريبي واضغط «ابدأ التمرين»، والجلسة تتسجل هنا أول ما تخلص."
+              : "Nothing logged yet. Open any program day, tap Start session, and the session lands here when you finish."}
+          </p>
+        ) : (
+          <ul className="mt-3 divide-y divide-[#2c3038]">
+            {activities.map((a) => (
+              <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 py-2.5">
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-2 text-sm">
+                    <span className="font-semibold text-white">
+                      {a.kind === "training" ? (lang === "ar" ? "تمرين" : "Training") : a.kind}
+                    </span>
+                    <span className="text-[#9aa3af]">·</span>
+                    <span className="tabular-nums text-[#39d98a]">{a.minutes} {t.dash.minutes[lang]}</span>
+                    <span className="text-[11px] text-[#6b7280]">
+                      {new Date(a.date).toLocaleDateString(lang === "ar" ? "ar-EG" : "en-US", { day: "2-digit", month: "short", year: "numeric" })}
+                    </span>
+                  </div>
+                  {(lang === "ar" ? a.noteAr : a.noteEn) && (
+                    <p className="mt-0.5 truncate text-[11px] text-[#6b7280]">{lang === "ar" ? a.noteAr : a.noteEn}</p>
+                  )}
+                </div>
+                <form action={deleteActivityAction}>
+                  <input type="hidden" name="activityId" value={a.id} />
+                  <button className="rounded-full border border-[#2c3038] px-3 py-1.5 text-[11px] text-[#9aa3af] transition hover:border-[#ff6b6b]/60 hover:text-[#ff6b6b]">
+                    {lang === "ar" ? "حذف" : "Delete"}
+                  </button>
+                </form>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
 
       <div className="mt-6 grid gap-4 lg:grid-cols-3">
