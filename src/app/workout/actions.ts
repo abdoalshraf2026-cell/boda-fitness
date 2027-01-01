@@ -11,6 +11,7 @@ import {
   minutesFromSeconds,
   normalizeProgress,
   countDone,
+  volumeKg,
 } from "@/lib/workout";
 
 const MAX_SESSION_SECONDS = 6 * 60 * 60;
@@ -86,6 +87,7 @@ export async function finishWorkoutAction(fd: FormData) {
   const exercises = (session.exercises as unknown as SessionExercise[]) || [];
   const progress = normalizeProgress(session.progress, exercises);
   const done = countDone(progress);
+  const volume = volumeKg(progress);
   const seconds = Math.min(
     MAX_SESSION_SECONDS,
     Math.max(0, Math.round((Date.now() - session.startedAt.getTime()) / 1000)),
@@ -98,8 +100,8 @@ export async function finishWorkoutAction(fd: FormData) {
       kind: "training",
       minutes,
       date: new Date(),
-      noteAr: `${session.programNameAr} — اليوم ${session.dayIndex}: ${session.dayTitleAr} (${done}/${session.totalSets} مجموعة)`,
-      noteEn: `${session.programNameEn} — day ${session.dayIndex}: ${session.dayTitleEn} (${done}/${session.totalSets} sets)`,
+      noteAr: `${session.programNameAr} — اليوم ${session.dayIndex}: ${session.dayTitleAr} (${done}/${session.totalSets} مجموعة${volume ? ` · ${volume.toLocaleString("ar-EG")} كجم` : ""})`,
+      noteEn: `${session.programNameEn} — day ${session.dayIndex}: ${session.dayTitleEn} (${done}/${session.totalSets} sets${volume ? ` · ${volume.toLocaleString("en-US")} kg` : ""})`,
     },
   });
 

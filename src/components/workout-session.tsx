@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { finishWorkoutAction, abandonWorkoutAction } from "@/app/workout/actions";
-import { type SessionExercise, countDone, mmss, setCount } from "@/lib/workout";
+import { type Progress, type SessionExercise, countDone, mmss, repCount, setCount, volumeKg } from "@/lib/workout";
 
 type Props = {
   sessionId: string;
@@ -15,7 +15,7 @@ type Props = {
   startedAtIso: string;
   totalSets: number;
   exercises: SessionExercise[];
-  initialProgress: boolean[][];
+  initialProgress: Progress;
 };
 
 export function WorkoutRunner({
@@ -31,7 +31,7 @@ export function WorkoutRunner({
   initialProgress,
 }: Props) {
   const ar = lang === "ar";
-  const [progress, setProgress] = useState<boolean[][]>(initialProgress);
+  const [progress, setProgress] = useState<Progress>(initialProgress);
   const [idx, setIdx] = useState(0);
   const [elapsed, setElapsed] = useState(() => Math.max(0, Math.round((Date.now() - new Date(startedAtIso).getTime()) / 1000)));
   const [rest, setRest] = useState<{ left: number; running: boolean; total: number } | null>(null);
@@ -41,14 +41,11 @@ export function WorkoutRunner({
   const dirty = useRef(false);
   const startedMs = useMemo(() => new Date(startedAtIso).getTime(), [startedAtIso]);
 
-  // Session clock, measured from the moment the session was created on the server,
-  // so a reload shows the real elapsed time instead of restarting at zero.
   useEffect(() => {
     const t = setInterval(() => setElapsed(Math.max(0, Math.round((Date.now() - startedMs) / 1000))), 1000);
     return () => clearInterval(t);
   }, [startedMs]);
 
-  // Rest countdown.
   useEffect(() => {
     if (!rest || !rest.running) return;
     const t = setInterval(() => {
@@ -62,6 +59,7 @@ export function WorkoutRunner({
   }, [rest]);
 
   const done = countDone(progress);
+  const volume = volumeKg(progress);
   const ex = exercises[idx];
 
   const flush = useCallback(async () => {
@@ -76,20 +74,18 @@ export function WorkoutRunner({
       });
       dirty.current = false;
     } catch {
-      // keep dirty so the next change (or the finish step) retries
+      // stay dirty; the next change or the finish step retries
     } finally {
       setSaving(false);
     }
   }, [progress, sessionId]);
 
-  // Save the checked sets to the server shortly after each change.
   useEffect(() => {
     if (!dirty.current) return;
     const t = setTimeout(() => void flush(), 700);
     return () => clearTimeout(t);
   }, [progress, flush]);
 
-  // Last-chance save if the tab is closed or hidden mid-session.
   useEffect(() => {
     const onHide = () => {
       if (!dirty.current) return;
@@ -103,18 +99,24 @@ export function WorkoutRunner({
     return () => document.removeEventListener("visibilitychange", onHide);
   }, [progress, sessionId]);
 
-  function toggleSet(i: number, s: number) {
+  function patchSet(i: number, s: number, patch: Partial<{ done: boolean; w: number | null; r: number | null }>) {
     setProgress((prev) => {
-      const next = prev.map((row, ri) => (ri === i ? row.map((v, si) => (si === s ? !v : v)) : row));
+      const next = prev.map((row, ri) => (ri === i ? row.map((cell, si) => (si === s ? { ...cell, ...patch } : cell)) : row));
       dirty.current = true;
-      const row = next[i];
-      const wasChecked = prev[i]?.[s] === true;
-      const nowChecked = row[s] === true;
-      if (!wasChecked && nowChecked && !row.every(Boolean) && exercises[i].restSec > 0) {
+      const wasChecked = prev[i]?.[s]?.done === true;
+      const nowChecked = next[i][s].done === true;
+      const rowDone = next[i].every((c) => c.done);
+      if (!wasChecked && nowChecked && !rowDone && exercises[i].restSec > 0) {
         setRest({ left: exercises[i].restSec, running: true, total: exercises[i].restSec });
       }
       return next;
     });
+  }
+
+  function onNumber(i: number, s: number, field: "w" | "r", raw: string) {
+    const clean = raw.replace(/[^\d.]/g, "");
+    const value = clean === "" ? null : Number(clean);
+    patchSet(i, s, { [field]: Number.isFinite(value as number) ? (value as number) : null });
   }
 
   async function onFinish() {
@@ -143,28 +145,31 @@ export function WorkoutRunner({
       </div>
 
       <div className="mt-5 card p-4">
-        <div className="flex items-center justify-between text-xs text-[#9aa3af]">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#9aa3af]">
           <span>
             {ar ? "المجموعات المكتملة" : "Sets done"} {done} / {totalSets}
           </span>
-          <span>{saving ? (ar ? "بيتحفظ..." : "Saving...") : ar ? "محفوظ" : "Saved"}</span>
+          <span>
+            {volume > 0 && (
+              <span className="me-3 text-[#39d98a]">
+                {ar ? "الحجم" : "Volume"} {volume.toLocaleString(ar ? "ar-EG" : "en-US")} {ar ? "كجم" : "kg"}
+              </span>
+            )}
+            {saving ? (ar ? "بيتحفظ..." : "Saving...") : ar ? "محفوظ" : "Saved"}
+          </span>
         </div>
         <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-[#2c3038]">
           <div className="h-full rounded-full bg-[#39d98a] transition-all duration-300" style={{ width: `${progressPct}%` }} />
         </div>
         <div className="mt-3 flex flex-wrap gap-1.5">
           {exercises.map((e, i) => {
-            const rowDone = progress[i]?.every(Boolean);
+            const rowDone = progress[i]?.every((c) => c.done);
             return (
               <button
                 key={i}
                 onClick={() => setIdx(i)}
                 className={`h-7 w-7 rounded-lg text-[11px] font-bold transition ${
-                  i === idx
-                    ? "bg-[#39d98a] text-[#0b0c0e]"
-                    : rowDone
-                      ? "bg-[#39d98a]/20 text-[#39d98a]"
-                      : "bg-[#202329] text-[#9aa3af] hover:text-white"
+                  i === idx ? "bg-[#39d98a] text-[#0b0c0e]" : rowDone ? "bg-[#39d98a]/20 text-[#39d98a]" : "bg-[#202329] text-[#9aa3af] hover:text-white"
                 }`}
                 aria-label={`${ar ? "تمرين" : "Exercise"} ${i + 1}`}
               >
@@ -194,30 +199,51 @@ export function WorkoutRunner({
             )}
           </div>
 
-          <div className="mt-4 grid gap-2 sm:grid-cols-2">
+          <div className="mt-4 space-y-2">
             {Array.from({ length: setCount(ex.sets) }).map((_, s) => {
-              const checked = progress[idx]?.[s] === true;
+              const log = progress[idx]?.[s] ?? { done: false, w: null, r: null };
               return (
-                <button
+                <div
                   key={s}
-                  onClick={() => toggleSet(idx, s)}
-                  className={`flex items-center justify-between rounded-xl border px-4 py-3 text-sm font-semibold transition ${
-                    checked
-                      ? "border-[#39d98a] bg-[#39d98a]/10 text-[#39d98a]"
-                      : "border-[#2c3038] bg-[#15171b] text-[#c7ccd4] hover:border-[#39d98a]/50"
+                  className={`flex flex-wrap items-center gap-2 rounded-xl border px-3 py-2.5 transition ${
+                    log.done ? "border-[#39d98a] bg-[#39d98a]/10" : "border-[#2c3038] bg-[#15171b]"
                   }`}
                 >
-                  <span>
-                    {ar ? "المجموعة" : "Set"} {s + 1} · {ex.reps}
+                  <button
+                    onClick={() => patchSet(idx, s, { done: !log.done })}
+                    className={`grid h-8 w-8 shrink-0 place-items-center rounded-lg border ${
+                      log.done ? "border-[#39d98a] bg-[#39d98a] text-[#0b0c0e]" : "border-[#3a3f48] text-transparent"
+                    }`}
+                    aria-label={`${ar ? "المجموعة" : "Set"} ${s + 1}`}
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
+                      <path d="m5 13 4 4L19 7" />
+                    </svg>
+                  </button>
+                  <span className="min-w-[72px] flex-1 text-sm font-semibold">
+                    {ar ? "المجموعة" : "Set"} {s + 1}
                   </span>
-                  <span className={`grid h-6 w-6 place-items-center rounded-md border ${checked ? "border-[#39d98a] bg-[#39d98a] text-[#0b0c0e]" : "border-[#3a3f48]"}`}>
-                    {checked ? (
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
-                        <path d="m5 13 4 4L19 7" />
-                      </svg>
-                    ) : null}
-                  </span>
-                </button>
+                  <label className="flex items-center gap-1.5 text-[11px] text-[#9aa3af]">
+                    <span>{ar ? "كجم" : "kg"}</span>
+                    <input
+                      inputMode="decimal"
+                      value={log.w ?? ""}
+                      onChange={(e) => onNumber(idx, s, "w", e.target.value)}
+                      placeholder="—"
+                      className="w-16 rounded-lg border border-[#2c3038] bg-[#101114] px-2 py-1.5 text-center text-sm text-white placeholder:text-[#4b5563] focus:border-[#39d98a] focus:outline-none"
+                    />
+                  </label>
+                  <label className="flex items-center gap-1.5 text-[11px] text-[#9aa3af]">
+                    <span>{ar ? "تكرار" : "reps"}</span>
+                    <input
+                      inputMode="numeric"
+                      value={log.r ?? ""}
+                      onChange={(e) => onNumber(idx, s, "r", e.target.value)}
+                      placeholder={String(repCount(ex.reps) ?? "—")}
+                      className="w-14 rounded-lg border border-[#2c3038] bg-[#101114] px-2 py-1.5 text-center text-sm text-white placeholder:text-[#4b5563] focus:border-[#39d98a] focus:outline-none"
+                    />
+                  </label>
+                </div>
               );
             })}
           </div>
@@ -230,16 +256,10 @@ export function WorkoutRunner({
                   <p className="mt-1 font-display text-3xl font-extrabold tabular-nums">{mmss(rest.left)}</p>
                 </div>
                 <div className="flex flex-wrap items-center justify-end gap-2">
-                  <button
-                    onClick={() => setRest((r) => (r ? { ...r, running: !r.running } : r))}
-                    className="btn-primary !px-4 !py-2 text-xs"
-                  >
+                  <button onClick={() => setRest((r) => (r ? { ...r, running: !r.running } : r))} className="btn-primary !px-4 !py-2 text-xs">
                     {rest.running ? (ar ? "إيقاف مؤقت" : "Pause") : ar ? "استئناف" : "Resume"}
                   </button>
-                  <button
-                    onClick={() => setRest((r) => (r ? { ...r, left: Math.min(r.total + 300, r.left + 15) } : r))}
-                    className="btn-secondary !px-3 !py-2 text-xs"
-                  >
+                  <button onClick={() => setRest((r) => (r ? { ...r, left: Math.min(r.total + 300, r.left + 15) } : r))} className="btn-secondary !px-3 !py-2 text-xs">
                     +15s
                   </button>
                   <button onClick={() => setRest(null)} className="btn-ghost !px-3 !py-2 text-xs">
@@ -248,10 +268,7 @@ export function WorkoutRunner({
                 </div>
               </div>
               <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-[#2c3038]">
-                <div
-                  className="h-full rounded-full bg-[#ff9f43] transition-all duration-1000"
-                  style={{ width: `${rest.total ? (rest.left / rest.total) * 100 : 0}%` }}
-                />
+                <div className="h-full rounded-full bg-[#ff9f43] transition-all duration-1000" style={{ width: `${rest.total ? (rest.left / rest.total) * 100 : 0}%` }} />
               </div>
             </div>
           )}
@@ -260,11 +277,7 @@ export function WorkoutRunner({
 
       <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
         <div className="flex gap-2">
-          <button
-            onClick={() => setIdx((i) => Math.max(0, i - 1))}
-            disabled={idx === 0}
-            className="btn-secondary !px-4 !py-2.5 text-xs disabled:opacity-40"
-          >
+          <button onClick={() => setIdx((i) => Math.max(0, i - 1))} disabled={idx === 0} className="btn-secondary !px-4 !py-2.5 text-xs disabled:opacity-40">
             {ar ? "السابق" : "Previous"}
           </button>
           <button
@@ -291,8 +304,8 @@ export function WorkoutRunner({
 
       <p className="mt-4 text-center text-[11px] leading-6 text-[#6b7280]">
         {ar
-          ? "الجلسة بتتحفظ تلقائيًا. لو قفلت الصفحة أو التليفون قفل الشاشة، ارجع لنفس اللينك وكمّل من نفس المكان."
-          : "The session saves itself. Close the tab or lock the phone and come back to this link to continue where you stopped."}{" "}
+          ? "اكتب الوزن والتكرار اللي عملتهم فعلًا. الجلسة بتتحفظ تلقائيًا، ولو قفلت الصفحة ارجع لنفس اللينك وكمّل من نفس المكان."
+          : "Write the weight and reps you actually did. The session saves itself; close the tab and come back to this link to continue."}{" "}
         <Link href={`/programs/${programSlug}`} className="text-[#39d98a]">
           {ar ? "الرجوع للجدول" : "Back to program"}
         </Link>
