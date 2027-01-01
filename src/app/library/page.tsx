@@ -78,7 +78,7 @@ export default async function LibraryPage() {
                     {(() => {
                       const poster = e.images.find((im: any) => im.kind === "poster");
                       return poster ? (
-                        <a href={poster.url} target="_blank" rel="noopener noreferrer" onClick={(ev) => ev.stopPropagation()} className="mt-2 inline-block text-[11px] font-semibold text-[#39d98a]">
+                        <a href={poster.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-[11px] font-semibold text-[#39d98a]">
                           {lang === "ar" ? "بوستر التمرين" : "Poster"} ↗
                         </a>
                       ) : null;
