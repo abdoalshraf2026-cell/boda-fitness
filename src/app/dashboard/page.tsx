@@ -8,6 +8,8 @@ import { deleteActivityAction, startWorkoutAction } from "@/app/workout/actions"
 import { currentDay, nextDay, positionLabel } from "@/lib/enrollment";
 import { calcTargets, mealSplit } from "@/lib/nutrition";
 import { ProfileForm } from "./profile-form";
+import { LogActivity } from "./log-activity";
+import { activityLabel } from "@/lib/activity";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "لوحة التحكم" };
@@ -234,9 +236,12 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       <div className="mt-6 card p-5">
         <div className="flex items-center justify-between">
           <h2 className="font-display text-base font-bold">{t.dash.activity[lang]}</h2>
-          <Link href="/programs" className="text-xs font-semibold text-[#39d98a]">
-            {lang === "ar" ? "ابدأ تمرين جديد ←" : "← Start a new session"}
-          </Link>
+          <div className="flex flex-wrap items-center gap-2">
+            <LogActivity lang={lang} />
+            <Link href="/programs" className="text-xs font-semibold text-[#39d98a]">
+              {lang === "ar" ? "ابدأ تمرين جديد ←" : "← Start a new session"}
+            </Link>
+          </div>
         </div>
         {activities.length === 0 ? (
           <p className="mt-3 text-xs leading-6 text-[#9aa3af]">
@@ -251,7 +256,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2 text-sm">
                     <span className="font-semibold text-white">
-                      {a.kind === "training" ? (lang === "ar" ? "تمرين" : "Training") : a.kind}
+                      {activityLabel(a.kind, lang)}
                     </span>
                     <span className="text-[#9aa3af]">·</span>
                     <span className="tabular-nums text-[#39d98a]">{a.minutes} {t.dash.minutes[lang]}</span>
