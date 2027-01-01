@@ -28,6 +28,7 @@ export default function ForgotPage() {
           href={SUPPORT_TELEGRAM_URL}
           target="_blank"
           rel="noopener noreferrer"
+          dir="ltr"
           className="mt-3 inline-block font-display text-lg font-extrabold text-[#39d98a] hover:underline"
         >
           {SUPPORT_TELEGRAM_DISPLAY}
