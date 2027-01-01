@@ -54,6 +54,15 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         }))),
   );
 
+  const sessionsByActivity = new Map(
+    (
+      await prisma.workoutSession.findMany({
+        where: { userId: user.id, activityId: { in: activities.map((a) => a.id) } },
+        select: { id: true, activityId: true },
+      })
+    ).map((s) => [s.activityId as string, s.id]),
+  );
+
   const exIds = favorites.filter((f) => f.kind === "exercise").map((f) => f.itemId);
   const dietIds = favorites.filter((f) => f.kind === "diet").map((f) => f.itemId);
   const progIds = favorites.filter((f) => f.kind === "program").map((f) => f.itemId);
@@ -246,6 +255,11 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
                     </span>
                     <span className="text-[#9aa3af]">·</span>
                     <span className="tabular-nums text-[#39d98a]">{a.minutes} {t.dash.minutes[lang]}</span>
+                    {sessionsByActivity.get(a.id) && (
+                      <Link href={`/workout/${sessionsByActivity.get(a.id)}`} className="text-[11px] font-semibold text-[#39d98a] hover:underline">
+                        {lang === "ar" ? "تفاصيل الجلسة" : "session detail"}
+                      </Link>
+                    )}
                     <span className="text-[11px] text-[#6b7280]">
                       {new Date(a.date).toLocaleDateString(lang === "ar" ? "ar-EG" : "en-US", { day: "2-digit", month: "short", year: "numeric" })}
                     </span>
