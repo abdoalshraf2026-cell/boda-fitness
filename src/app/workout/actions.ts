@@ -13,6 +13,7 @@ import {
   countDone,
   volumeKg,
 } from "@/lib/workout";
+import { cursorAfter, trainingDays } from "@/lib/enrollment";
 
 const MAX_SESSION_SECONDS = 6 * 60 * 60;
 
@@ -117,8 +118,58 @@ export async function finishWorkoutAction(fd: FormData) {
     },
   });
 
+  // If this day belongs to the program the student is following, move the plan on.
+  const enrollment = await prisma.programEnrollment.findFirst({
+    where: { userId: user.id, programId: session.programId, active: true },
+    include: { program: { include: { days: { orderBy: { dayIndex: "asc" } } } } },
+  });
+  if (enrollment) {
+    const days = trainingDays(enrollment.program.days);
+    const current = days[Math.min(Math.max(enrollment.cursor, 0), Math.max(0, days.length - 1))];
+    if (current && current.id === session.programDayId) {
+      await prisma.programEnrollment.update({
+        where: { id: enrollment.id },
+        data: { cursor: cursorAfter(enrollment.cursor, enrollment.program.days), lastSessionAt: new Date() },
+      });
+    }
+  }
+
   revalidatePath("/dashboard");
   redirect("/dashboard?done=1");
+}
+
+/** Follow a program: one active plan per student, starting at its first training day. */
+export async function startEnrollmentAction(fd: FormData) {
+  const slug = String(fd.get("programSlug") || "").trim();
+  const user = await getCurrentUser();
+  if (!user) redirect(`/login?next=${encodeURIComponent(`/programs/${slug}`)}`);
+
+  const program = await prisma.program.findUnique({
+    where: { slug },
+    include: { days: { orderBy: { dayIndex: "asc" } } },
+  });
+  if (!program || trainingDays(program.days).length === 0) redirect(`/programs/${slug}`);
+
+  await prisma.programEnrollment.updateMany({ where: { userId: user.id, active: true }, data: { active: false } });
+  const existing = await prisma.programEnrollment.findFirst({ where: { userId: user.id, programId: program.id } });
+  if (existing) {
+    await prisma.programEnrollment.update({ where: { id: existing.id }, data: { active: true, cursor: 0, startedAt: new Date() } });
+  } else {
+    await prisma.programEnrollment.create({ data: { userId: user.id, programId: program.id } });
+  }
+
+  revalidatePath("/dashboard");
+  revalidatePath(`/programs/${slug}`);
+  redirect(`/programs/${slug}`);
+}
+
+/** Stop following a program without deleting the history. */
+export async function stopEnrollmentAction() {
+  const user = await getCurrentUser();
+  if (!user) redirect("/login");
+  await prisma.programEnrollment.updateMany({ where: { userId: user.id, active: true }, data: { active: false } });
+  revalidatePath("/dashboard");
+  redirect("/programs");
 }
 
 /** Throw away an unfinished session. */

@@ -5,7 +5,8 @@ import { getLang, t } from "@/lib/i18n";
 import { getCurrentUser } from "@/lib/session";
 import { Breadcrumb } from "@/components/site";
 import { FavoriteButton } from "@/components/client";
-import { startWorkoutAction } from "@/app/workout/actions";
+import { startWorkoutAction, startEnrollmentAction } from "@/app/workout/actions";
+import { currentDay, positionLabel } from "@/lib/enrollment";
 
 export const dynamic = "force-dynamic";
 
@@ -20,6 +21,11 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
     ? await prisma.workoutSession.findMany({ where: { userId: user.id, programId: p.id, status: "active" }, select: { id: true, programDayId: true } })
     : [];
   const openByDay = new Map(openSessions.map((s) => [s.programDayId, s.id]));
+  const enrollment = user
+    ? await prisma.programEnrollment.findFirst({ where: { userId: user.id, programId: p.id, active: true } })
+    : null;
+  const planDay = enrollment ? currentDay(enrollment.cursor, p.days) : null;
+  const planPos = enrollment ? positionLabel(enrollment.cursor, p.days) : null;
 
   return (
     <div className="container-x py-10">
@@ -34,7 +40,22 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
             <span className="chip">{p.place}</span>
           </div>
         </div>
-        <FavoriteButton kind="program" itemId={p.id} initial={!!fav} labels={{ save: t.cta.save[lang], saved: t.cta.saved[lang] }} loggedIn={!!user} />
+        <div className="flex flex-col items-stretch gap-2">
+          <FavoriteButton kind="program" itemId={p.id} initial={!!fav} labels={{ save: t.cta.save[lang], saved: t.cta.saved[lang] }} loggedIn={!!user} />
+          <form action={startEnrollmentAction}>
+            <input type="hidden" name="programSlug" value={p.slug} />
+            <button className={enrollment ? "btn-secondary w-full !px-4 !py-2 text-xs" : "btn-primary w-full !px-4 !py-2 text-xs"}>
+              {enrollment
+                ? lang === "ar" ? "ابدأ الخطة من الأول" : "Restart this plan"
+                : lang === "ar" ? "ابدأ الخطة" : "Start this plan"}
+            </button>
+          </form>
+          {enrollment && planDay && planPos && (
+            <p className="text-center text-[11px] text-[#39d98a]">
+              {lang === "ar" ? "جدولك الحالي" : "Your current plan"} · {lang === "ar" ? "يوم" : "day"} {planPos.index}/{planPos.total}
+            </p>
+          )}
+        </div>
       </div>
 
       <div className="mt-8 space-y-4">
@@ -44,7 +65,13 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
               <h2 className="font-display text-base font-bold">
                 {t.program.day[lang]} {d.dayIndex} — {lang === "ar" ? d.titleAr : d.titleEn}
               </h2>
-              {d.isRest && <span className="rounded-full bg-[#39d98a]/10 px-2.5 py-1 text-[10px] font-bold text-[#39d98a]">{t.program.restDay[lang]}</span>}
+              {d.isRest ? (
+                <span className="rounded-full bg-[#39d98a]/10 px-2.5 py-1 text-[10px] font-bold text-[#39d98a]">{t.program.restDay[lang]}</span>
+              ) : planDay && planDay.id === d.id ? (
+                <span className="rounded-full bg-[#ff9f43] px-2.5 py-1 text-[10px] font-bold text-[#1a1206]">
+                  {lang === "ar" ? "النهارده" : "today"}
+                </span>
+              ) : null}
             </div>
             {d.isRest ? (
               <p className="mt-2 text-sm leading-7 text-[#9aa3af]">{t.program.restNote[lang]}</p>

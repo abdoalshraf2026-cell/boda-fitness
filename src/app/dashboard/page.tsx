@@ -4,7 +4,8 @@ import { prisma } from "@/lib/db";
 import { getLang, t } from "@/lib/i18n";
 import { getCurrentUser } from "@/lib/session";
 import { logoutAction } from "@/app/actions";
-import { deleteActivityAction } from "@/app/workout/actions";
+import { deleteActivityAction, startWorkoutAction } from "@/app/workout/actions";
+import { currentDay, nextDay, positionLabel } from "@/lib/enrollment";
 import { calcTargets, mealSplit } from "@/lib/nutrition";
 import { ProfileForm } from "./profile-form";
 
@@ -25,12 +26,33 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const user = await getCurrentUser();
   if (!user) redirect("/login");
 
-  const [favorites, activities, notifications, activeSession] = await Promise.all([
+  const [favorites, activities, notifications, activeSession, enrollment] = await Promise.all([
     prisma.favorite.findMany({ where: { userId: user.id }, orderBy: { createdAt: "desc" } }),
     prisma.activity.findMany({ where: { userId: user.id }, orderBy: { date: "desc" }, take: 30 }),
     prisma.notification.findMany({ where: { userId: user.id }, orderBy: { createdAt: "desc" }, take: 10 }),
     prisma.workoutSession.findFirst({ where: { userId: user.id, status: "active" }, orderBy: { startedAt: "desc" } }),
+    prisma.programEnrollment.findFirst({
+      where: { userId: user.id, active: true },
+      include: { program: { include: { days: { orderBy: { dayIndex: "asc" } } } } },
+    }),
   ]);
+
+  const planDays = enrollment ? enrollment.program.days : [];
+  const planDay = enrollment ? currentDay(enrollment.cursor, planDays) : null;
+  const planNext = enrollment ? nextDay(enrollment.cursor, planDays) : null;
+  const planPos = enrollment ? positionLabel(enrollment.cursor, planDays) : null;
+  const todayStart = new Date();
+  todayStart.setHours(0, 0, 0, 0);
+  // Did they already train today? If so the plan waits for tomorrow instead of
+  // pushing another session the same day.
+  const trainedToday = Boolean(
+    (enrollment?.lastSessionAt && new Date(enrollment.lastSessionAt) >= todayStart) ||
+      (planDay &&
+        (await prisma.workoutSession.findFirst({
+          where: { userId: user.id, programDayId: planDay.id, status: "completed", finishedAt: { gte: todayStart } },
+          select: { id: true },
+        }))),
+  );
 
   const exIds = favorites.filter((f) => f.kind === "exercise").map((f) => f.itemId);
   const dietIds = favorites.filter((f) => f.kind === "diet").map((f) => f.itemId);
@@ -96,6 +118,68 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           </Link>
         </div>
       )}
+
+      <div className="mt-6 card p-5">
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <p className="label">{lang === "ar" ? "خطتي" : "My plan"}</p>
+            {enrollment && planDay && planPos ? (
+              <>
+                <h2 className="mt-1 font-display text-lg font-bold">
+                  {lang === "ar" ? enrollment.program.nameAr : enrollment.program.nameEn}
+                </h2>
+                <p className="mt-1 text-xs text-[#9aa3af]">
+                  {trainedToday ? (
+                    <>
+                      {lang === "ar" ? "التمرين الجاي" : "Next up"}: {lang === "ar" ? "يوم" : "day"} {planPos.index} / {planPos.total} ·{" "}
+                      {lang === "ar" ? planDay.titleAr : planDay.titleEn}
+                    </>
+                  ) : (
+                    <>
+                      {lang === "ar" ? "يوم" : "Day"} {planPos.index} / {planPos.total} · {lang === "ar" ? planDay.titleAr : planDay.titleEn}
+                      {planNext && (
+                        <span className="ms-2 text-[#6b7280]">
+                          · {lang === "ar" ? "بعده" : "next"}: {lang === "ar" ? planNext.titleAr : planNext.titleEn}
+                        </span>
+                      )}
+                    </>
+                  )}
+                </p>
+              </>
+            ) : (
+              <p className="mt-1 max-w-xl text-xs leading-6 text-[#9aa3af]">
+                {lang === "ar"
+                  ? "لسه مش متابع جدول. افتح أي جدول تدريبي واضغط «ابدأ الخطة»، وكل يوم هيجيلك هنا لوحده."
+                  : "You are not following a program yet. Open any program, press Start this plan, and each day shows up here."}
+              </p>
+            )}
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {enrollment && planDay ? (
+              trainedToday ? (
+                <span className="rounded-full bg-[#39d98a]/10 px-3 py-2 text-xs font-semibold text-[#39d98a]">
+                  {lang === "ar" ? "خلصت تمرين النهارده ✓" : "Today's session is done ✓"}
+                </span>
+              ) : (
+                <form action={startWorkoutAction}>
+                  <input type="hidden" name="programSlug" value={enrollment.program.slug} />
+                  <input type="hidden" name="dayIndex" value={planDay.dayIndex} />
+                  <button className="btn-primary !px-4 !py-2.5 text-xs">{lang === "ar" ? "ابدأ تمرين النهارده" : "Start today's session"}</button>
+                </form>
+              )
+            ) : (
+              <Link href="/programs" className="btn-secondary !px-4 !py-2.5 text-xs">
+                {lang === "ar" ? "اختار جدول" : "Pick a program"}
+              </Link>
+            )}
+            {enrollment && (
+              <Link href={`/programs/${enrollment.program.slug}`} className="btn-ghost !px-3 !py-2 text-xs text-[#9aa3af]">
+                {lang === "ar" ? "الجدول" : "Program"}
+              </Link>
+            )}
+          </div>
+        </div>
+      </div>
 
       <div className="mt-6 grid gap-4 lg:grid-cols-3">
         <div className="card p-5 lg:col-span-2">
