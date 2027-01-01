@@ -1,5 +1,11 @@
 # Password recovery and email
 
+> **Current behaviour (changed 2026-01-01):** the forgot-password page no longer asks for an email.
+> It shows «تواصل مع الإدارة» and a tappable handle that opens the admin's Telegram
+> (`src/lib/support.ts`, one value: `NEXT_PUBLIC_SUPPORT_TELEGRAM`). Students get a new password from
+> the admin panel, which needs no provider. The email path below is dormant: the code is complete and
+> nothing on the site mentions email.
+
 There are two ways a student gets back into their account, and only one of them needs anything from you.
 
 ## 1. The admin path (works today, no email provider)

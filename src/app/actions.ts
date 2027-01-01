@@ -91,6 +91,12 @@ export async function updateProfileAction(_prev: ActionState, fd: FormData): Pro
   return { ok: "saved" };
 }
 
+/**
+ * DORMANT: no page calls this since password recovery moved to the admin's
+ * Telegram (see src/lib/support.ts and /forgot-password). Kept, with the Resend
+ * transport in src/lib/email.ts, so the email path stays complete if it is ever
+ * switched back on. Nothing in the UI promises email.
+ */
 export async function forgotAction(_prev: ActionState, fd: FormData): Promise<ActionState> {
   const email = str(fd, "email").toLowerCase();
   const configured = emailConfigured();
